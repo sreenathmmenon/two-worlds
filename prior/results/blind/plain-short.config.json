@@ -1,0 +1,16 @@
+{
+  "name": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "gpu": "NVIDIA L4",
+  "precision": "torch.bfloat16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "thinking": false,
+  "sampling": false,
+  "condition": "plain",
+  "batch": 12,
+  "limit": 12,
+  "mode": "short",
+  "demos": [],
+  "run_hash": "3e4e19c3114b81d1b60bfd5d3a50bea066a83ae906937e304abfea2f5d8d823a"
+}

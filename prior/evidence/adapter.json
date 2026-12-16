@@ -1,0 +1,27 @@
+{
+  "settings": {
+    "base_model_name_or_path": "togethercomputer/Qwen3.5-4B",
+    "peft_type": "LORA",
+    "r": 64,
+    "lora_alpha": 128,
+    "target_modules": [
+      "k_proj",
+      "o_proj",
+      "q_proj",
+      "down_proj",
+      "gate_proj",
+      "v_proj",
+      "up_proj"
+    ],
+    "task_type": "CAUSAL_LM"
+  },
+  "adapter_config.json": "2007169620110784b3a5356ba2a86d048142c6ad1695c9c5a5593366de572705",
+  "tensor_count": 256,
+  "sample_keys": [
+    "base_model.model.model.language_model.layers.0.mlp.down_proj.lora_A.weight",
+    "base_model.model.model.language_model.layers.0.mlp.down_proj.lora_B.weight"
+  ],
+  "adapter_model.safetensors": "f0dd2a0d3c6478eef85e6e1639a075ddd0bd10f62a607c8f258c15b57488a484",
+  "archive_hash": "9d83463557d6c0e30af9543fa65c64b8f1de5de04ef23840a6cc8a63526eabd4",
+  "archive_name": "adaption_qwen3_5_4b_fact_check_claims_eviden_70648e80.tgz"
+}

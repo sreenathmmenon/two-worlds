@@ -1,0 +1,712 @@
+{
+  "project": "Two Worlds",
+  "model": "Qwen3.5-4B Adaption C",
+  "precision": "MLX 4-bit, greedy",
+  "training_rows": 1069,
+  "adapter_sha256": "d487227bce74abf34c9bec69ceff91d98fe1152754aa8811514bec636475e8ae",
+  "training_csv_sha256": "ddfe53ed1b8b9f9fe5ae629cbf9abf631d636781f78963fc145f2cbbc8ad4bf5",
+  "platform_preference_percent": {
+    "base": 23,
+    "specialist": 77,
+    "chart": "newsroom/specialist77/Platform.png",
+    "meaning": "Platform preference on the training task, separate from independent correctness."
+  },
+  "heldout": {
+    "plain": {
+      "n": 204,
+      "correct": 31,
+      "exact": 18,
+      "invalid": 134,
+      "proof": 8,
+      "false_approval": 9,
+      "missed": 64,
+      "positive": 72,
+      "unknown": 60,
+      "groups": 60,
+      "perfect": 3,
+      "controls": 2
+    },
+    "three": {
+      "n": 204,
+      "correct": 114,
+      "exact": 94,
+      "invalid": 55,
+      "proof": 28,
+      "false_approval": 17,
+      "missed": 33,
+      "positive": 72,
+      "unknown": 60,
+      "groups": 60,
+      "perfect": 17,
+      "controls": 11
+    },
+    "specialist": {
+      "n": 204,
+      "correct": 200,
+      "exact": 200,
+      "invalid": 4,
+      "proof": 60,
+      "false_approval": 0,
+      "missed": 1,
+      "positive": 72,
+      "unknown": 60,
+      "groups": 60,
+      "perfect": 60,
+      "controls": 20
+    }
+  },
+  "switch36": {
+    "plain": {
+      "n": 36,
+      "correct": 8,
+      "exact": 0,
+      "invalid": 22,
+      "proof": 0,
+      "false_approval": 0,
+      "missed": 11,
+      "positive": 12,
+      "unknown": 12,
+      "groups": 12,
+      "perfect": 0
+    },
+    "three": {
+      "n": 36,
+      "correct": 12,
+      "exact": 8,
+      "invalid": 16,
+      "proof": 2,
+      "false_approval": 5,
+      "missed": 7,
+      "positive": 12,
+      "unknown": 12,
+      "groups": 12,
+      "perfect": 0
+    },
+    "specialist": {
+      "n": 36,
+      "correct": 33,
+      "exact": 33,
+      "invalid": 3,
+      "proof": 9,
+      "false_approval": 0,
+      "missed": 0,
+      "positive": 12,
+      "unknown": 12,
+      "groups": 12,
+      "perfect": 9
+    }
+  },
+  "unseen_pairs_only": {
+    "plain": {
+      "n": 30,
+      "correct": 8,
+      "exact": 0,
+      "invalid": 16,
+      "proof": 0,
+      "false_approval": 0,
+      "missed": 9,
+      "positive": 10,
+      "unknown": 10,
+      "groups": 10,
+      "perfect": 0,
+      "controls": 0
+    },
+    "three": {
+      "n": 30,
+      "correct": 11,
+      "exact": 8,
+      "invalid": 13,
+      "proof": 2,
+      "false_approval": 3,
+      "missed": 6,
+      "positive": 10,
+      "unknown": 10,
+      "groups": 10,
+      "perfect": 0,
+      "controls": 0
+    },
+    "specialist": {
+      "n": 30,
+      "correct": 28,
+      "exact": 28,
+      "invalid": 2,
+      "proof": 8,
+      "false_approval": 0,
+      "missed": 0,
+      "positive": 10,
+      "unknown": 10,
+      "groups": 10,
+      "perfect": 8,
+      "controls": 0
+    }
+  },
+  "paired_groups_vs_three": {
+    "heldout": {
+      "groups": 60,
+      "gained": 43,
+      "lost": 0,
+      "unchanged": 17,
+      "descriptive_two_sided_sign_p": 2.2737367544323206e-13
+    },
+    "switch36": {
+      "groups": 12,
+      "gained": 9,
+      "lost": 0,
+      "unchanged": 3,
+      "descriptive_two_sided_sign_p": 0.00390625
+    }
+  },
+  "numeric_overlap": {
+    "heldout": {
+      "rows": 204,
+      "identical_text": 0,
+      "numeric_rows": 0,
+      "numeric_ids": []
+    },
+    "switch36": {
+      "rows": 36,
+      "identical_text": 0,
+      "numeric_rows": 6,
+      "numeric_ids": [
+        "d1ba2b2a75baf8d1",
+        "d0b95f2ca9dbe390",
+        "20e96cd48591face",
+        "128407db8dc5bb3f",
+        "4589942b98896f7d",
+        "e8e79d12788ee9c4"
+      ]
+    },
+    "sources": {
+      "rows": 36,
+      "identical_text": 0,
+      "numeric_rows": 0,
+      "numeric_ids": []
+    },
+    "tables": {
+      "rows": 48,
+      "identical_text": 0,
+      "numeric_rows": 0,
+      "numeric_ids": []
+    },
+    "signed": {
+      "rows": 120,
+      "identical_text": 0,
+      "numeric_rows": 0,
+      "numeric_ids": []
+    },
+    "bls": {
+      "rows": 51,
+      "identical_text": 0,
+      "numeric_rows": 0,
+      "numeric_ids": []
+    },
+    "forward51": {
+      "rows": 51,
+      "identical_text": 0,
+      "numeric_rows": 0,
+      "numeric_ids": []
+    }
+  },
+  "later_vs_first_source": {
+    "rows": 51,
+    "identical_text": 0,
+    "numeric_rows": 0,
+    "numeric_ids": []
+  },
+  "protocols": {
+    "training": "newsroom/specialist77/README.md",
+    "same_checker": "newsroom/specialist77/Protocol.md",
+    "new_stories": "newsroom/switch36/Protocol.md",
+    "tables": "newsroom/transfer84/Protocol.md",
+    "ambiguity": "newsroom/bls51/Protocol.md",
+    "balanced": "newsroom/forward51/Protocol.md",
+    "matched_retry": "newsroom/second51/Protocol.md"
+  },
+  "sources": {
+    "US_2021_2022": "https://www.bls.gov/news.release/archives/union2_01192023.htm",
+    "US_2023_2024": "https://www.bls.gov/news.release/archives/union2_01282025.htm"
+  },
+  "bls51": {
+    "specialist": {
+      "verified": 38,
+      "exact": 38,
+      "invalid": 12
+    },
+    "plain": {
+      "verified": 0,
+      "exact": 0,
+      "invalid": 23
+    },
+    "three": {
+      "verified": 14,
+      "exact": 14,
+      "invalid": 13
+    },
+    "reversals": 8,
+    "resolved": 46,
+    "ties": 0
+  },
+  "forward51": {
+    "plain": {
+      "original": {
+        "correct": 14,
+        "exact": 11,
+        "invalid": 13,
+        "false_approval": 9,
+        "proof": 0
+      },
+      "reviewed": {
+        "correct": 16,
+        "exact": 13,
+        "invalid": 13,
+        "false_approval": 8,
+        "proof": 0
+      },
+      "changed": 2,
+      "regressed": 0
+    },
+    "three": {
+      "original": {
+        "correct": 24,
+        "exact": 5,
+        "invalid": 6,
+        "false_approval": 8,
+        "proof": 3
+      },
+      "reviewed": {
+        "correct": 26,
+        "exact": 13,
+        "invalid": 6,
+        "false_approval": 7,
+        "proof": 3
+      },
+      "changed": 8,
+      "regressed": 0
+    },
+    "specialist": {
+      "original": {
+        "correct": 42,
+        "exact": 40,
+        "invalid": 9,
+        "false_approval": 0,
+        "proof": 15
+      },
+      "reviewed": {
+        "correct": 44,
+        "exact": 44,
+        "invalid": 7,
+        "false_approval": 0,
+        "proof": 17
+      },
+      "changed": 4,
+      "regressed": 0
+    }
+  },
+  "review_replay": {
+    "jurisdictions": {
+      "plain": {
+        "original": {
+          "correct": 0,
+          "exact": 0,
+          "invalid": 23,
+          "false_approval": 3,
+          "proof": 0
+        },
+        "reviewed": {
+          "correct": 0,
+          "exact": 0,
+          "invalid": 23,
+          "false_approval": 3,
+          "proof": 0
+        },
+        "changed": 0,
+        "regressed": 0,
+        "verified_after_review": 0
+      },
+      "three": {
+        "original": {
+          "correct": 20,
+          "exact": 14,
+          "invalid": 13,
+          "false_approval": 5,
+          "proof": 16
+        },
+        "reviewed": {
+          "correct": 20,
+          "exact": 14,
+          "invalid": 13,
+          "false_approval": 5,
+          "proof": 16
+        },
+        "changed": 0,
+        "regressed": 0,
+        "verified_after_review": 14
+      },
+      "specialist": {
+        "original": {
+          "correct": 39,
+          "exact": 38,
+          "invalid": 12,
+          "false_approval": 0,
+          "proof": 38
+        },
+        "reviewed": {
+          "correct": 51,
+          "exact": 50,
+          "invalid": 0,
+          "false_approval": 0,
+          "proof": 50
+        },
+        "changed": 12,
+        "regressed": 0,
+        "verified_after_review": 50
+      }
+    },
+    "stories": {
+      "plain": {
+        "original": {
+          "correct": 8,
+          "exact": 0,
+          "invalid": 22,
+          "false_approval": 0,
+          "proof": 0
+        },
+        "reviewed": {
+          "correct": 8,
+          "exact": 0,
+          "invalid": 22,
+          "false_approval": 0,
+          "proof": 0
+        },
+        "changed": 0,
+        "regressed": 0
+      },
+      "three": {
+        "original": {
+          "correct": 12,
+          "exact": 8,
+          "invalid": 16,
+          "false_approval": 5,
+          "proof": 2
+        },
+        "reviewed": {
+          "correct": 12,
+          "exact": 8,
+          "invalid": 16,
+          "false_approval": 5,
+          "proof": 2
+        },
+        "changed": 0,
+        "regressed": 0
+      },
+      "specialist": {
+        "original": {
+          "correct": 33,
+          "exact": 33,
+          "invalid": 3,
+          "false_approval": 0,
+          "proof": 9
+        },
+        "reviewed": {
+          "correct": 36,
+          "exact": 36,
+          "invalid": 0,
+          "false_approval": 0,
+          "proof": 12
+        },
+        "changed": 3,
+        "regressed": 0
+      }
+    },
+    "original": {
+      "plain": {
+        "original": {
+          "correct": 31,
+          "exact": 18,
+          "invalid": 134,
+          "false_approval": 9,
+          "proof": 8
+        },
+        "reviewed": {
+          "correct": 31,
+          "exact": 18,
+          "invalid": 134,
+          "false_approval": 9,
+          "proof": 8
+        },
+        "changed": 0,
+        "regressed": 0
+      },
+      "three": {
+        "original": {
+          "correct": 114,
+          "exact": 94,
+          "invalid": 55,
+          "false_approval": 17,
+          "proof": 28
+        },
+        "reviewed": {
+          "correct": 114,
+          "exact": 94,
+          "invalid": 55,
+          "false_approval": 17,
+          "proof": 28
+        },
+        "changed": 0,
+        "regressed": 0
+      },
+      "specialist": {
+        "original": {
+          "correct": 200,
+          "exact": 200,
+          "invalid": 4,
+          "false_approval": 0,
+          "proof": 60
+        },
+        "reviewed": {
+          "correct": 204,
+          "exact": 204,
+          "invalid": 0,
+          "false_approval": 0,
+          "proof": 60
+        },
+        "changed": 4,
+        "regressed": 0
+      }
+    }
+  },
+  "transfer": {
+    "specialist": {
+      "sources": {
+        "n": 36,
+        "correct": 32,
+        "exact": 26,
+        "invalid": 1,
+        "false_approvals": 0,
+        "groups": 12,
+        "complete": 8
+      },
+      "tables": {
+        "n": 48,
+        "correct": 48,
+        "exact": 48,
+        "invalid": 0,
+        "false_approvals": 0,
+        "groups": 24,
+        "complete": 24
+      }
+    },
+    "plain": {
+      "sources": {
+        "n": 36,
+        "correct": 11,
+        "exact": 5,
+        "invalid": 14,
+        "false_approvals": 2,
+        "groups": 12,
+        "complete": 0
+      },
+      "tables": {
+        "n": 48,
+        "correct": 17,
+        "exact": 6,
+        "invalid": 12,
+        "false_approvals": 6,
+        "groups": 24,
+        "complete": 3
+      }
+    },
+    "three": {
+      "sources": {
+        "n": 36,
+        "correct": 21,
+        "exact": 20,
+        "invalid": 9,
+        "false_approvals": 3,
+        "groups": 12,
+        "complete": 0
+      },
+      "tables": {
+        "n": 48,
+        "correct": 45,
+        "exact": 45,
+        "invalid": 0,
+        "false_approvals": 0,
+        "groups": 24,
+        "complete": 21
+      }
+    },
+    "native": {
+      "tables": {
+        "n": 48,
+        "correct": 38,
+        "exact": null,
+        "invalid": 0,
+        "false_approvals": 0,
+        "groups": 24,
+        "complete": 14
+      }
+    }
+  },
+  "direction": {
+    "plain": {
+      "old": 38,
+      "new": 56,
+      "changed": 23,
+      "exact": 55,
+      "before": 10,
+      "after": 2,
+      "invalid": 61,
+      "n": 120,
+      "fixed": 18,
+      "regressed": 0,
+      "all_correct_groups": 56
+    },
+    "three": {
+      "old": 80,
+      "new": 100,
+      "changed": 34,
+      "exact": 81,
+      "before": 19,
+      "after": 10,
+      "invalid": 0,
+      "n": 120,
+      "fixed": 20,
+      "regressed": 0,
+      "all_correct_groups": 100
+    },
+    "specialist": {
+      "old": 50,
+      "new": 71,
+      "changed": 27,
+      "exact": 67,
+      "before": 9,
+      "after": 0,
+      "invalid": 48,
+      "n": 120,
+      "fixed": 21,
+      "regressed": 0,
+      "all_correct_groups": 71
+    }
+  },
+  "retry": {
+    "heldout": {
+      "total": 204,
+      "retries": 4,
+      "correct": 204,
+      "exact": 204,
+      "recovered": 4,
+      "new_errors": 0,
+      "unusable": 0,
+      "new_false_approvals": 0
+    },
+    "switch": {
+      "total": 36,
+      "retries": 3,
+      "correct": 36,
+      "exact": 36,
+      "recovered": 3,
+      "new_errors": 0,
+      "unusable": 0,
+      "new_false_approvals": 0
+    },
+    "direction": {
+      "total": 120,
+      "retries": 48,
+      "correct": 75,
+      "exact": 47,
+      "recovered": 25,
+      "new_errors": 23,
+      "unusable": 0,
+      "new_false_approvals": 0,
+      "direction_rule": {
+        "old": 75,
+        "new": 113,
+        "changed": 59,
+        "exact": 106,
+        "before": 9,
+        "after": 0,
+        "invalid": 0,
+        "n": 120,
+        "fixed": 38,
+        "regressed": 0,
+        "all_correct_groups": 113
+      }
+    }
+  },
+  "optional_retry": {
+    "specialist": {
+      "retried": 9,
+      "original": {
+        "correct": 47,
+        "exact": 42,
+        "invalid": 0,
+        "false_approval": 0,
+        "proof": 17
+      },
+      "reviewed": {
+        "correct": 51,
+        "exact": 51,
+        "invalid": 0,
+        "false_approval": 0,
+        "proof": 17
+      },
+      "changed": 9,
+      "regressed": 0
+    },
+    "plain": {
+      "retried": 13,
+      "original": {
+        "correct": 22,
+        "exact": 15,
+        "invalid": 0,
+        "false_approval": 13,
+        "proof": 0
+      },
+      "reviewed": {
+        "correct": 24,
+        "exact": 17,
+        "invalid": 0,
+        "false_approval": 12,
+        "proof": 0
+      },
+      "changed": 2,
+      "regressed": 0
+    },
+    "three": {
+      "retried": 6,
+      "original": {
+        "correct": 26,
+        "exact": 6,
+        "invalid": 0,
+        "false_approval": 8,
+        "proof": 5
+      },
+      "reviewed": {
+        "correct": 28,
+        "exact": 14,
+        "invalid": 0,
+        "false_approval": 7,
+        "proof": 5
+      },
+      "changed": 8,
+      "regressed": 0
+    }
+  },
+  "production_replay": {
+    "n": 51,
+    "retried": 9,
+    "interventions": 11,
+    "correct": 51,
+    "exact": 51
+  },
+  "scope": [
+    "Each study is separate. Do not pool rows or rank entrants from these scores.",
+    "Reused synthetic holdout includes 24 controls beyond the 60 triples. Invalid outputs are counted as errors.",
+    "The 36 new questions reuse two numeric pairs. The sensitivity check excludes those six claims.",
+    "The original table test gives the external model its native interface. Equal-tool comparisons use only the three Qwen3.5 runs.",
+    "All 51 BLS inputs withhold totals. Only exact fields with verified proofs earn credit. Rounding is assessed separately.",
+    "The 2023–24 follow-up uses 17 instances of each verdict. Raw outputs and rule-assisted proposals are separate.",
+    "The retry is retrospective. It is excluded from all primary scores. Sign tests are descriptive and assume independent groups."
+  ]
+}

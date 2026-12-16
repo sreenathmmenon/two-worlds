@@ -1,0 +1,280 @@
+{
+  "jurisdictions": {
+    "plain": {
+      "original": {
+        "correct": 0,
+        "exact": 0,
+        "invalid": 23,
+        "false_approval": 3,
+        "proof": 0
+      },
+      "reviewed": {
+        "correct": 0,
+        "exact": 0,
+        "invalid": 23,
+        "false_approval": 3,
+        "proof": 0
+      },
+      "changed": 0,
+      "regressed": 0,
+      "verified_after_review": 0,
+      "changes": []
+    },
+    "three": {
+      "original": {
+        "correct": 20,
+        "exact": 14,
+        "invalid": 13,
+        "false_approval": 5,
+        "proof": 16
+      },
+      "reviewed": {
+        "correct": 20,
+        "exact": 14,
+        "invalid": 13,
+        "false_approval": 5,
+        "proof": 16
+      },
+      "changed": 0,
+      "regressed": 0,
+      "verified_after_review": 14,
+      "changes": []
+    },
+    "specialist": {
+      "original": {
+        "correct": 39,
+        "exact": 38,
+        "invalid": 12,
+        "false_approval": 0,
+        "proof": 38
+      },
+      "reviewed": {
+        "correct": 51,
+        "exact": 50,
+        "invalid": 0,
+        "false_approval": 0,
+        "proof": 50
+      },
+      "changed": 12,
+      "regressed": 0,
+      "verified_after_review": 50,
+      "changes": [
+        {
+          "id": "Alaska",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":15.8,\"after\":16.0,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "Delaware",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":9.7,\"after\":8.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "Florida",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":5.2,\"after\":4.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "Hawaii",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":22.4,\"after\":21.9,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "Illinois",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":13.9,\"after\":13.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "Maine",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":12.4,\"after\":9.2,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "Michigan",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":13.3,\"after\":14.0,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"
+        },
+        {
+          "id": "Missouri",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":9.0,\"after\":9.6,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "New Mexico",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":7.5,\"after\":8.8,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "Oregon",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":17.8,\"after\":15.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "Texas",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":3.8,\"after\":4.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "Wisconsin",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":7.9,\"after\":7.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        }
+      ]
+    }
+  },
+  "stories": {
+    "plain": {
+      "original": {
+        "correct": 8,
+        "exact": 0,
+        "invalid": 22,
+        "false_approval": 0,
+        "proof": 0
+      },
+      "reviewed": {
+        "correct": 8,
+        "exact": 0,
+        "invalid": 22,
+        "false_approval": 0,
+        "proof": 0
+      },
+      "changed": 0,
+      "regressed": 0,
+      "changes": []
+    },
+    "three": {
+      "original": {
+        "correct": 12,
+        "exact": 8,
+        "invalid": 16,
+        "false_approval": 5,
+        "proof": 2
+      },
+      "reviewed": {
+        "correct": 12,
+        "exact": 8,
+        "invalid": 16,
+        "false_approval": 5,
+        "proof": 2
+      },
+      "changed": 0,
+      "regressed": 0,
+      "changes": []
+    },
+    "specialist": {
+      "original": {
+        "correct": 33,
+        "exact": 33,
+        "invalid": 3,
+        "false_approval": 0,
+        "proof": 9
+      },
+      "reviewed": {
+        "correct": 36,
+        "exact": 36,
+        "invalid": 0,
+        "false_approval": 0,
+        "proof": 12
+      },
+      "changed": 3,
+      "regressed": 0,
+      "changes": [
+        {
+          "id": "4589942b98896f7d",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":62,\"after\":71,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "41eb478d42fe9fcb",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":29,\"after\":21,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "4ac290a3921e6a8d",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":56,\"after\":64,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        }
+      ]
+    }
+  },
+  "original": {
+    "plain": {
+      "original": {
+        "correct": 31,
+        "exact": 18,
+        "invalid": 134,
+        "false_approval": 9,
+        "proof": 8
+      },
+      "reviewed": {
+        "correct": 31,
+        "exact": 18,
+        "invalid": 134,
+        "false_approval": 9,
+        "proof": 8
+      },
+      "changed": 0,
+      "regressed": 0,
+      "changes": []
+    },
+    "three": {
+      "original": {
+        "correct": 114,
+        "exact": 94,
+        "invalid": 55,
+        "false_approval": 17,
+        "proof": 28
+      },
+      "reviewed": {
+        "correct": 114,
+        "exact": 94,
+        "invalid": 55,
+        "false_approval": 17,
+        "proof": 28
+      },
+      "changed": 0,
+      "regressed": 0,
+      "changes": []
+    },
+    "specialist": {
+      "original": {
+        "correct": 200,
+        "exact": 200,
+        "invalid": 4,
+        "false_approval": 0,
+        "proof": 60
+      },
+      "reviewed": {
+        "correct": 204,
+        "exact": 204,
+        "invalid": 0,
+        "false_approval": 0,
+        "proof": 60
+      },
+      "changed": 4,
+      "regressed": 0,
+      "changes": [
+        {
+          "id": "65cf3a453ef9e5d6",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":0,\"after\":11.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "5f9ed0c55ef8ca4f",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":0,\"after\":5.6,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "69882311b2d627a6",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":4.7,\"after\":0,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        },
+        {
+          "id": "7a75dc5d908dd333",
+          "rule": "count type",
+          "proposed": "{\"kind\":\"count\",\"before\":0,\"after\":2.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+        }
+      ]
+    }
+  }
+}

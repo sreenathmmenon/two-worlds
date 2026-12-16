@@ -1,0 +1,3 @@
+# Optional retry on the balanced comparison
+
+After observing the specialist's first-pass totals, run the existing one-retry policy on every unusable translation from each of the three models. Retain the original 51-case experiment unchanged. Only failed arithmetic validation triggers a retry. The task text is the same training instruction used in the 55-case engineering study. Keep each system's original number of demonstrations. Use the same 4-bit base, greedy 160 tokens and batches of six. Report the cost, failures, accuracy and false approvals before and after review, separately from the first pass. Keep any replacement flagged for a human. This is an exploratory system test.

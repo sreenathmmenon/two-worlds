@@ -1,0 +1,45 @@
+{
+  "heldout": {
+    "total": 204,
+    "retries": 4,
+    "correct": 204,
+    "exact": 204,
+    "recovered": 4,
+    "new_errors": 0,
+    "unusable": 0,
+    "new_false_approvals": 0
+  },
+  "switch": {
+    "total": 36,
+    "retries": 3,
+    "correct": 36,
+    "exact": 36,
+    "recovered": 3,
+    "new_errors": 0,
+    "unusable": 0,
+    "new_false_approvals": 0
+  },
+  "direction": {
+    "total": 120,
+    "retries": 48,
+    "correct": 75,
+    "exact": 47,
+    "recovered": 25,
+    "new_errors": 23,
+    "unusable": 0,
+    "new_false_approvals": 0,
+    "direction_rule": {
+      "old": 75,
+      "new": 113,
+      "changed": 59,
+      "exact": 106,
+      "before": 9,
+      "after": 0,
+      "invalid": 0,
+      "n": 120,
+      "fixed": 38,
+      "regressed": 0,
+      "all_correct_groups": 113
+    }
+  }
+}

@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two Worlds · 500 claims, ten domains</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#163c32;background:#faf8f0;font:16px/1.45 system-ui}header{background:#0a342e;color:#fffdf6;padding:32px 0}main,header>div{width:min(1080px,92%);margin:auto}h1,h2,h3,p{margin:0 0 10px}h1,h2,h3{font:normal clamp(32px,5vw,60px)/1.08 Georgia;letter-spacing:-.04em}h2{font-size:32px}h3{font-size:24px;letter-spacing:-.02em}header p{max-width:770px;color:#d1e5da}small{font:700 11px/1.5 system-ui;letter-spacing:1.6px;text-transform:uppercase;display:block;margin-bottom:9px}header small{color:#c3e99b}section{margin:30px 0;padding-bottom:21px;border-bottom:1px solid #afbfac}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px;text-align:right}th,td{padding:10px;border-bottom:1px solid #c9d1c4;white-space:nowrap}th{color:#4f655d}td:first-child,th:first-child{text-align:left}tr.ours{background:#e1eed8;font-weight:650}td.bar{background:linear-gradient(to right,#bddbbe var(--fill),transparent var(--fill));border-left:4px solid #faf8f0;text-shadow:0 0 3px #fff}button,select{padding:10px 13px;background:#fffdf6;border:1px solid #aab9ad;color:inherit;border-radius:6px;font:14px system-ui;cursor:pointer}button:hover{background:#dbe9d3}button:disabled{opacity:.5}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 ui-monospace,monospace}article{background:#fffefa;padding:20px;border-radius:8px;border:1px solid #dce2d5}.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0}.double{display:grid;grid-template-columns:1fr 1fr;gap:12px}.double>*{min-width:0}.scroll{overflow:auto;margin:14px 0}.sub{font-size:14px;color:#52665e}.error{color:#983322}a{color:#195e4d}summary{cursor:pointer}#case{white-space:pre-line}#count{margin-left:auto}footer{padding:0 0 40px}.switch[aria-pressed=true]{color:#fff;background:#0e4037}details{margin-top:15px}#slug{font-size:12px;overflow-wrap:anywhere}@media(max-width:750px){.double{display:block}article{margin-bottom:10px}td,th{padding:8px}#count{margin-left:0}}
+</style></head><body>
+<header><div><small>Two Worlds &nbsp; / &nbsp; Field 500</small><h1>Five questions. The same two rates.</h1>
+<p>Can a model keep percentages, percentage points and headcounts straight? We asked about 100 pairs of published rates across ten domains. Each pair gets a point only if all five answers are right.</p></div></header>
+<main><section>
+<div class="row"><button class="switch" id="short">Direct labels · Adaption</button><button class="switch" id="translate">Translation + exact checker</button></div>
+<p id="note"></p><div class="scroll"><table><thead><tr><th>Model</th><th>All five / 100</th><th>Claims / 500</th><th>False yes / 300</th><th>Missed yes / 200</th><th>Invalid</th><th id="last">Exact fields</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p class="sub">A false yes approves an unproven or contradicted headline. A missed yes fails to approve a supported one. Invalid responses count as wrong. Each method uses the same frozen inputs in its track. Select the other track to compare a different output format.</p>
+</section><section><h2>Inspect any decision</h2>
+<div class="row"><select id="model" aria-label="Model"></select><select id="domain" aria-label="Domain"><option value="">All domains</option></select><select id="filter" aria-label="Filter by outcome"><option value="">Every claim</option><option value="error">Errors</option><option value="false">False approvals</option><option value="win">Fixed vs three examples</option><option value="loss">Regressed vs three examples</option><option value="mismatch">Right label, wrong program</option></select></div>
+<div class="row"><button id="prev">← Previous</button><button id="next">Next →</button><span id="count" aria-live="polite"></span></div>
+<div id="item"><small id="slug"></small><h3 id="claim"></h3><p id="case"></p><p><a id="source" target="_blank" rel="noreferrer">World Bank indicator ↗</a></p>
+<div class="double"><article><small>Reference arithmetic</small><h3 id="expected"></h3><p id="proof"></p><details><summary>Expected fields</summary><pre id="fields"></pre></details></article>
+<article><small id="name"></small><h3 id="predicted"></h3><p id="explain" class="sub"></p><pre id="raw"></pre></article></div>
+<details><summary>All outputs on this question</summary><pre id="all"></pre></details></div>
+</section>
+<footer><h2>What this measures</h2>
+<p>The evidence uses <a href="https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures">World Bank data</a> rounded to one decimal. Questions and headlines were generated for this study. Rates are treated as exact and population totals withheld. These hypothetical counts do not describe observed populations.</p>
+<p class="sub">Each set includes one count question and four signed threshold comparisons. The templates recur. This is a controlled arithmetic test, with no independent editorial annotation. No pair of rates occurs in either training dataset. One pair, 96% and 99%, also occurs in older evaluation data. The summary file reports the sensitivity check excluding it. No other test results have been pooled here.</p>
+</footer></main><script>
+const data=DATA_GOES_HERE;
+const $=id=>document.getElementById(id), names={plain:'4B base',three:'4B + three examples',large:'9B base',incumbent:'4B Adaption A',rescue:'4B Colab B'}
+const friendly=k=>names[k.split('-')[0]]
+let mode,subset,n=0
+for(let d of [...new Set(data.rows.map(r=>r.domain))].sort())$('domain').add(new Option(d,d))
+function change(m){
+ mode=m;let translate=m==='translate'
+ for(let t of ['short','translate'])$(t).setAttribute('aria-pressed',m===t)
+ $('note').textContent=translate?'The model translates the headline into quantities and an operation. The same arithmetic code checks every model. The Colab adapter was trained independently.':'Each model must give one of three labels. No external calculator or second model helps with these decisions.'
+ $('last').textContent=translate?'Exact fields / 500':'Ambiguity / 100'
+ $('scores').replaceChildren();$('model').replaceChildren()
+ for(let tag of ['plain','three','large',translate?'rescue':'incumbent']){
+   let k=tag+'-'+m,s=data.summary[k];$('model').add(new Option(names[tag],k))
+   let tr=$('scores').insertRow();if(['incumbent','rescue'].includes(tag))tr.className='ours'
+   for(let [i,x] of [names[tag],s.groups,s.correct,s.false_approval,s.missed_approval,s.malformed,translate?s.exact:s.ambiguous].entries()){
+     let cell=tr.insertCell();cell.textContent=x;if(i===1){cell.className='bar';cell.style.setProperty('--fill',x+'%')}
+   }
+ }
+ $('filter').options[5].disabled=!translate;$('filter').selectedIndex=0;$('model').selectedIndex=3;filter()
+}
+function filter(){
+ let k=$('model').value,w=$('filter').value,d=$('domain').value
+ subset=data.rows.filter(r=>{let a=r.runs[k],b=r.runs['three-'+mode];return (!d||r.domain===d)&&(!w||({error:!a.correct,false:a.predicted==='SUPPORTED'&& !a.correct,win:a.correct&&!b.correct,loss:b.correct&&!a.correct,mismatch:a.correct&&a.exact===0})[w])})
+ n=0;show()
+}
+function show(){
+ let r=subset[n];$('count').textContent=r?(n+1)+' of '+subset.length:'No matching claims';$('prev').disabled=n===0;$('next').disabled=n>=subset.length-1;$('item').hidden=!r;if(!r)return
+ let k=$('model').value,a=r.runs[k]
+ for(let [id,value] of Object.entries({slug:r.domain+' / '+r.group+' / '+r.id,claim:r.claim,case:r.evidence,expected:r.answer.verdict,proof:r.answer.check,fields:JSON.stringify(r.program,null,2),name:friendly(k)+' · raw output below',predicted:a.predicted,explain:mode==='short'?'Direct label':a.exact?'All fields match the reference.':'The program differs from the reference or is invalid.',raw:a.raw,all:Object.entries(r.runs).map(([key,x])=>friendly(key)+' · '+key.split('-')[1]+'\n'+x.raw).join('\n\n')}))$(id).textContent=value
+ $('source').href=r.link;$('predicted').className=a.correct?'':'error'
+}
+for(let mode of ['short','translate'])$(mode).onclick=()=>change(mode)
+for(let s of ['model','domain','filter'])$(s).onchange=filter
+$('next').onclick=()=>{n++;show()};$('prev').onclick=()=>{n--;show()};change('short')
+</script></body></html>

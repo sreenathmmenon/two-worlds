@@ -1,0 +1,13 @@
+{"id": "Alaska", "output": "{\n  \"kind\": \"points\",\n  \"before\": 14.8,\n  \"after\": 17.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 19.6\n}"}
+{"id": "Colorado", "output": "{\n  \"kind\": \"points\",\n  \"before\": 6.9,\n  \"after\": 7.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.79\n}"}
+{"id": "District of Columbia", "output": "{\n  \"kind\": \"points\",\n  \"before\": 9.1,\n  \"after\": 10.6,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 16.49\n}"}
+{"id": "Hawaii", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 24.1,\n  \"after\": 26.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 2.4\n}"}
+{"id": "Louisiana", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 4.3,\n  \"after\": 3.9,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \"<\",\n  \"value\": 0.4\n}"}
+{"id": "Maine", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 9.2,\n  \"after\": 13.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 42.38\n}"}
+{"id": "Massachusetts", "output": "{\n  \"kind\": \"points\",\n  \"before\": 12.6,\n  \"after\": 14.6,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 15.88\n}"}
+{"id": "Minnesota", "output": "{\n  \"kind\": \"points\",\n  \"before\": 13.3,\n  \"after\": 14.2,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.89\n}"}
+{"id": "Nebraska", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 7.3,\n  \"after\": 6.8,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \"<\",\n  \"value\": -0.5\n}"}
+{"id": "New Jersey", "output": "{\n  \"kind\": \"points\",\n  \"before\": 16.1,\n  \"after\": 16.2,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.63\n}"}
+{"id": "New York", "output": "{\"kind\": \"relative\", \"before\": 20.6, \"after\": 20.6, \"early_n\": null, \"late_n\": null, \"op\": \"=\", \"value\": 0}"}
+{"id": "Oregon", "output": "{\n  \"kind\": \"points\",\n  \"before\": 14.1,\n  \"after\": 15.9,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 12.75\n}"}
+{"id": "South Carolina", "output": "{\n  \"kind\": \"points\",\n  \"before\": 2.3,\n  \"after\": 2.8,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.51\n}"}

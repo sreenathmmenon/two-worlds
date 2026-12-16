@@ -1,0 +1,56 @@
+{
+  "review": true,
+  "status": "agreement",
+  "facts": {
+    "kind": "count",
+    "before": 62,
+    "after": 71,
+    "early_n": null,
+    "late_n": null,
+    "op": "<",
+    "value": null
+  },
+  "decision": {
+    "check": "With totals 1000 and 100, counts go from 620 to 71. With totals 100 and 100, they go from 62 to 71. Both preserve the rates.",
+    "missing": "Request both population totals.",
+    "worlds": [
+      [
+        1000,
+        100,
+        620,
+        71
+      ],
+      [
+        100,
+        100,
+        62,
+        71
+      ]
+    ],
+    "verdict": "INSUFFICIENT",
+    "rewrite": "The share moved from 62% to 71%."
+  },
+  "proof_source": "exact checker",
+  "audit": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 62 to 71, making the draft true. In another they move from 62 to 71, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total pears in each season.\", \"worlds\": [[100, 100, 62, 71], [100, 100, 62, 71]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of pears that were sold locally was 62% then 71%.\"}",
+  "translation": "{\"kind\":\"count\",\"before\":62,\"after\":71,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}",
+  "translator": "independent",
+  "rejected_specialist": "{\"kind\":\"count\",\"before\":62,\"after\":71,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-1.0}",
+  "fallback_reason": "Translation did not pass arithmetic checks",
+  "hashes": {
+    "specialist": "d487227bce74abf34c9bec69ceff91d98fe1152754aa8811514bec636475e8ae",
+    "adaption": "f0dd2a0d3c6478eef85e6e1639a075ddd0bd10f62a607c8f258c15b57488a484",
+    "independent": "c8b8eee7f11936b30b08b58cb0a70d92f7577948c8265070a24a56ab69e59103"
+  },
+  "concerns": [
+    "The first translation failed validation. This calculation uses the independent Colab adapter. Check its fields.",
+    "Rates may be rounded. Ask for the original figures before relying on exact arithmetic."
+  ],
+  "request": {
+    "evidence": "The orchard sold 62% of its pears locally in the first season. In the second season it sold 71% locally. Neither total was reported.",
+    "claim": "The number of pears sold locally fell.",
+    "exact": false
+  },
+  "precision": "Local MLX 4-bit Qwen3.5-4B, greedy, thinking off",
+  "scope": "Conditional arithmetic only. Check dates, population, units and wording before use.",
+  "seconds": 9.7
+}

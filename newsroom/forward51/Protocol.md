@@ -1,0 +1,9 @@
+# Forward check on a later release
+
+Use the 2023 and 2024 union membership rates for all jurisdictions in [BLS Table 5](https://www.bls.gov/news.release/archives/union2_01282025.htm). This is a different release from the diagnostic table. The jurisdiction names repeat. Treat displayed rates as exact arithmetic inputs. These are original exercise claims. No inference about significance is intended.
+
+Place equal-rate pairs in the count task. Assign the remaining rows by deterministic hash of jurisdiction to complete 17 count, 17 percentage-point and 17 relative-change questions. Of the latter 34, half overstate the magnitude, half understate it. Use a strict greater-than-magnitude comparison, alternating whether the phrasing uses “over” or “more than”. Avoid any rounding to a zero threshold. Hide the underlying population counts in every input. Do not select rows by output.
+
+Primary outcome is exact program recovery from each unmodified response. Also report correct labels, invalid outputs and false approvals. The three runs use the original schema, greedy MLX four-bit inference, 160 tokens with six inputs per batch, and identical arithmetic checks. Separately, replay each response through the same optional type review and signed-direction check. Count review only proposes removal of an extraneous numeric threshold or a date misread as a population on an unquantified count claim. It requires the model's original rates, type, order and comparison. A changed reading always needs a person. Publish unchanged and review-assisted figures together. No retry, alternate adapter or gold labels are used to choose a reading.
+
+The design follows earlier error analysis. Lock inputs, reference answers, review rules and model before generation. Each label occurs 17 times. This is an internal transfer test on related wording, separate from the 51 original ambiguity proofs.

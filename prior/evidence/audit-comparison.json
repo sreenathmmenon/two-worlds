@@ -1,0 +1,245 @@
+{
+  "cases": {
+    "plain": {
+      "mode": "audit",
+      "complete_groups": {
+        "count": 0,
+        "total": 30,
+        "percent": 0.0
+      },
+      "accuracy": {
+        "count": 27,
+        "total": 90,
+        "percent": 30.0
+      },
+      "answerable_accuracy": {
+        "count": 1,
+        "total": 60,
+        "percent": 1.67
+      },
+      "false_approvals": {
+        "count": 0,
+        "total": 60,
+        "percent": 0.0
+      },
+      "missed_approvals": {
+        "count": 30,
+        "total": 30,
+        "percent": 100.0
+      },
+      "invalid_or_missing": {
+        "count": 53,
+        "total": 90,
+        "percent": 58.89
+      },
+      "family_accuracy": {
+        "counts": {
+          "count": 18,
+          "total": 54,
+          "percent": 33.33
+        },
+        "units": {
+          "count": 8,
+          "total": 21,
+          "percent": 38.1
+        },
+        "overlap": {
+          "count": 1,
+          "total": 15,
+          "percent": 6.67
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "INVALID": 25,
+          "INSUFFICIENT": 5
+        },
+        "CONTRADICTED": {
+          "INVALID": 24,
+          "INSUFFICIENT": 5,
+          "CONTRADICTED": 1
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 26,
+          "INVALID": 4
+        }
+      },
+      "opposite_worlds": {
+        "count": 2,
+        "total": 30,
+        "percent": 6.67
+      }
+    },
+    "three": {
+      "mode": "audit",
+      "complete_groups": {
+        "count": 20,
+        "total": 30,
+        "percent": 66.67
+      },
+      "accuracy": {
+        "count": 75,
+        "total": 90,
+        "percent": 83.33
+      },
+      "answerable_accuracy": {
+        "count": 50,
+        "total": 60,
+        "percent": 83.33
+      },
+      "false_approvals": {
+        "count": 2,
+        "total": 60,
+        "percent": 3.33
+      },
+      "missed_approvals": {
+        "count": 7,
+        "total": 30,
+        "percent": 23.33
+      },
+      "invalid_or_missing": {
+        "count": 8,
+        "total": 90,
+        "percent": 8.89
+      },
+      "family_accuracy": {
+        "counts": {
+          "count": 44,
+          "total": 54,
+          "percent": 81.48
+        },
+        "units": {
+          "count": 16,
+          "total": 21,
+          "percent": 76.19
+        },
+        "overlap": {
+          "count": 15,
+          "total": 15,
+          "percent": 100.0
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "INVALID": 4,
+          "SUPPORTED": 23,
+          "INSUFFICIENT": 1,
+          "CONTRADICTED": 2
+        },
+        "CONTRADICTED": {
+          "CONTRADICTED": 27,
+          "INSUFFICIENT": 1,
+          "SUPPORTED": 1,
+          "INVALID": 1
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 25,
+          "INVALID": 3,
+          "SUPPORTED": 1,
+          "CONTRADICTED": 1
+        }
+      },
+      "opposite_worlds": {
+        "count": 6,
+        "total": 30,
+        "percent": 20.0
+      }
+    },
+    "adapted": {
+      "mode": "audit",
+      "complete_groups": {
+        "count": 26,
+        "total": 30,
+        "percent": 86.67
+      },
+      "accuracy": {
+        "count": 85,
+        "total": 90,
+        "percent": 94.44
+      },
+      "answerable_accuracy": {
+        "count": 55,
+        "total": 60,
+        "percent": 91.67
+      },
+      "false_approvals": {
+        "count": 2,
+        "total": 60,
+        "percent": 3.33
+      },
+      "missed_approvals": {
+        "count": 3,
+        "total": 30,
+        "percent": 10.0
+      },
+      "invalid_or_missing": {
+        "count": 0,
+        "total": 90,
+        "percent": 0.0
+      },
+      "family_accuracy": {
+        "counts": {
+          "count": 51,
+          "total": 54,
+          "percent": 94.44
+        },
+        "units": {
+          "count": 19,
+          "total": 21,
+          "percent": 90.48
+        },
+        "overlap": {
+          "count": 15,
+          "total": 15,
+          "percent": 100.0
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "SUPPORTED": 27,
+          "CONTRADICTED": 3
+        },
+        "CONTRADICTED": {
+          "CONTRADICTED": 28,
+          "SUPPORTED": 2
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 30
+        }
+      },
+      "opposite_worlds": {
+        "count": 18,
+        "total": 30,
+        "percent": 60.0
+      }
+    }
+  },
+  "versus": {
+    "plain": {
+      "sources": 30,
+      "groups": 30,
+      "gained": 26,
+      "lost": 0,
+      "tied": 4,
+      "gain_points": 86.67,
+      "bootstrap_95_points": [
+        73.33,
+        96.67
+      ],
+      "draws": 10000
+    },
+    "three": {
+      "sources": 30,
+      "groups": 30,
+      "gained": 7,
+      "lost": 1,
+      "tied": 22,
+      "gain_points": 20.0,
+      "bootstrap_95_points": [
+        3.33,
+        36.67
+      ],
+      "draws": 10000
+    }
+  }
+}

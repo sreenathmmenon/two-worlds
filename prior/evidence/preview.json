@@ -1,0 +1,13 @@
+{
+  "source": "Adaption View, first displayed page during processing",
+  "sample": 100,
+  "full_checklist": 92,
+  "short_original": 11,
+  "short_unchanged": 11,
+  "structured_requests": 44,
+  "enhanced_rendered_json": 44,
+  "enhanced_rendered_with_expected_keys_worlds_array_and_missing_type": 7,
+  "one_distinct_uppercase_label_in_both_answers": 65,
+  "changed_label_among_comparable_pairs": 0,
+  "limitations": "Convenience sample. Rendered cells can hide code fences. No extrapolation to the full dataset."
+}

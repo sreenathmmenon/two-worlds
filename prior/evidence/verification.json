@@ -1,0 +1,65 @@
+{
+  "train": {
+    "examples": 1500,
+    "groups": 500,
+    "labels": {
+      "INSUFFICIENT": 500,
+      "SUPPORTED": 500,
+      "CONTRADICTED": 500
+    },
+    "families": {
+      "overlap": 240,
+      "counts": 900,
+      "units": 360
+    },
+    "modes": {
+      "audit": 1200,
+      "short": 300
+    },
+    "worlds": 1000
+  },
+  "dev": {
+    "examples": 180,
+    "groups": 60,
+    "labels": {
+      "SUPPORTED": 60,
+      "INSUFFICIENT": 60,
+      "CONTRADICTED": 60
+    },
+    "families": {
+      "counts": 108,
+      "units": 36,
+      "overlap": 36
+    },
+    "modes": {
+      "audit": 180
+    },
+    "worlds": 120
+  },
+  "holdout": {
+    "examples": 300,
+    "groups": 100,
+    "labels": {
+      "SUPPORTED": 100,
+      "INSUFFICIENT": 100,
+      "CONTRADICTED": 100
+    },
+    "families": {
+      "counts": 180,
+      "overlap": 48,
+      "units": 72
+    },
+    "modes": {
+      "audit": 300
+    },
+    "worlds": 200
+  },
+  "sha256": {
+    "data/dev/inputs.jsonl": "b8c37be78147f8ad9ab0762447792b7e84340cab2a13d8369cca2c65203a00ad",
+    "data/dev/records.jsonl": "537313a31280565cf48856f10b9560a8893c7fe63601bec1d3ee74445c9409cd",
+    "data/holdout/inputs.jsonl": "09ac282bd3eb21e488e9fa9eb11bc6bd2f619b9469039aa6f9e29c802c6c7e67",
+    "data/holdout/records.jsonl": "8f86bdfcd432844532e83f988907d8a00080ad46f21b7f38612fb839cdf41a18",
+    "data/train/TwoWorlds-v1.csv": "d6289d7f917fafa72ad1cfaf839eef30469f19e2ce3c271a0305cab3b7880961",
+    "data/train/records.jsonl": "993443e482817af500edc64c0251b217217fcf68eaa32473f74cab86cfb863e0"
+  }
+}

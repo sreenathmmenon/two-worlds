@@ -1,0 +1,6 @@
+{"id": "Hawaii", "output": "{\"kind\":\"count\",\"before\":24.1,\"after\":26.5,\"early_n\":null,\"late_n\":null,\"op\":\">=\",\"value\":null}"}
+{"id": "Idaho", "output": "{\"kind\":\"points\",\"before\":4.5,\"after\":5.0,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.5}"}
+{"id": "Maryland", "output": "{\"kind\":\"count\",\"before\":10.7,\"after\":11.4,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Montana", "output": "{\"kind\":\"points\",\"before\":11.8,\"after\":11.9,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":0.1}"}
+{"id": "Tennessee", "output": "{\"kind\":\"points\",\"before\":6.0,\"after\":4.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-1.3}"}
+{"id": "Virginia", "output": "{\"kind\":\"points\",\"before\":4.3,\"after\":5.2,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.9}"}

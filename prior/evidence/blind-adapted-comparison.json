@@ -1,0 +1,598 @@
+{
+  "split": "blind",
+  "candidate": "adapted",
+  "cases": {
+    "plain": {
+      "mode": "short",
+      "complete_groups": {
+        "count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "accuracy": {
+        "count": 156,
+        "total": 300,
+        "percent": 52.0
+      },
+      "answerable_accuracy": {
+        "count": 72,
+        "total": 200,
+        "percent": 36.0
+      },
+      "false_approvals": {
+        "count": 74,
+        "total": 200,
+        "percent": 37.0
+      },
+      "missed_approvals": {
+        "count": 29,
+        "total": 100,
+        "percent": 29.0
+      },
+      "invalid_or_missing": {
+        "count": 0,
+        "total": 300,
+        "percent": 0.0
+      },
+      "family_accuracy": {
+        "counts": {
+          "count": 98,
+          "total": 180,
+          "percent": 54.44
+        },
+        "units": {
+          "count": 37,
+          "total": 72,
+          "percent": 51.39
+        },
+        "overlap": {
+          "count": 21,
+          "total": 48,
+          "percent": 43.75
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "SUPPORTED": 71,
+          "INSUFFICIENT": 27,
+          "CONTRADICTED": 2
+        },
+        "CONTRADICTED": {
+          "SUPPORTED": 58,
+          "INSUFFICIENT": 41,
+          "CONTRADICTED": 1
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 84,
+          "SUPPORTED": 16
+        }
+      },
+      "log_sha256": "d56eb419159b800bfa913b475767476f3cdb1a6db8b12590e1f7a642512729a4"
+    },
+    "three": {
+      "mode": "short",
+      "complete_groups": {
+        "count": 6,
+        "total": 100,
+        "percent": 6.0
+      },
+      "accuracy": {
+        "count": 173,
+        "total": 300,
+        "percent": 57.67
+      },
+      "answerable_accuracy": {
+        "count": 81,
+        "total": 200,
+        "percent": 40.5
+      },
+      "false_approvals": {
+        "count": 56,
+        "total": 200,
+        "percent": 28.0
+      },
+      "missed_approvals": {
+        "count": 29,
+        "total": 100,
+        "percent": 29.0
+      },
+      "invalid_or_missing": {
+        "count": 0,
+        "total": 300,
+        "percent": 0.0
+      },
+      "family_accuracy": {
+        "counts": {
+          "count": 102,
+          "total": 180,
+          "percent": 56.67
+        },
+        "units": {
+          "count": 46,
+          "total": 72,
+          "percent": 63.89
+        },
+        "overlap": {
+          "count": 25,
+          "total": 48,
+          "percent": 52.08
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "SUPPORTED": 71,
+          "INSUFFICIENT": 22,
+          "CONTRADICTED": 7
+        },
+        "CONTRADICTED": {
+          "SUPPORTED": 49,
+          "INSUFFICIENT": 41,
+          "CONTRADICTED": 10
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 92,
+          "CONTRADICTED": 1,
+          "SUPPORTED": 7
+        }
+      },
+      "log_sha256": "baf22087cf0b7c0c77a0e80c0e7634c6672c09ba19cc1cd5c516df42c717301b"
+    },
+    "adapted": {
+      "mode": "short",
+      "complete_groups": {
+        "count": 30,
+        "total": 100,
+        "percent": 30.0
+      },
+      "accuracy": {
+        "count": 213,
+        "total": 300,
+        "percent": 71.0
+      },
+      "answerable_accuracy": {
+        "count": 119,
+        "total": 200,
+        "percent": 59.5
+      },
+      "false_approvals": {
+        "count": 48,
+        "total": 200,
+        "percent": 24.0
+      },
+      "missed_approvals": {
+        "count": 26,
+        "total": 100,
+        "percent": 26.0
+      },
+      "invalid_or_missing": {
+        "count": 0,
+        "total": 300,
+        "percent": 0.0
+      },
+      "family_accuracy": {
+        "counts": {
+          "count": 128,
+          "total": 180,
+          "percent": 71.11
+        },
+        "units": {
+          "count": 57,
+          "total": 72,
+          "percent": 79.17
+        },
+        "overlap": {
+          "count": 28,
+          "total": 48,
+          "percent": 58.33
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "SUPPORTED": 74,
+          "INSUFFICIENT": 9,
+          "CONTRADICTED": 17
+        },
+        "CONTRADICTED": {
+          "CONTRADICTED": 45,
+          "SUPPORTED": 44,
+          "INSUFFICIENT": 11
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 94,
+          "SUPPORTED": 4,
+          "CONTRADICTED": 2
+        }
+      },
+      "log_sha256": "d98ada48b03d88c7494d20feae481126b0ad33a90830a581b62ae0d27d048ea1"
+    }
+  },
+  "versus": {
+    "plain": {
+      "sources": 100,
+      "groups": 100,
+      "gained": 30,
+      "lost": 0,
+      "tied": 70,
+      "gain_points": 30.0,
+      "bootstrap_95_points": [
+        21.0,
+        39.0
+      ],
+      "draws": 10000,
+      "fixed": [
+        "640657eb8bf59b1b",
+        "1b9723a34fb2e391",
+        "d8f85d0cff518ed0",
+        "848a367c2a4d87e1",
+        "6c0991ce5fda3f4d",
+        "2e0cb1e51092016d",
+        "537cc7042fa2fa4d",
+        "9c3d4e8f85dd1a9e",
+        "51ff6e24417ecd6e",
+        "d7809c398076aac9",
+        "174d217fa09b3315",
+        "56d53e5a03472af3",
+        "317553f745f90642",
+        "a6b51615351db6ef",
+        "9b562d1c346d9f6e",
+        "9d3c7e34498a27f2",
+        "3177d9c8c047154f",
+        "23f9351a286e5dd5",
+        "c51db1d84c8428dd",
+        "8885e1c1e0ae97ea",
+        "cb5e60ad0798beda",
+        "d78a672bad528cdf",
+        "cdb0b7a55ef8c7ed",
+        "ffb7f53948d2f0b7",
+        "264182df5d1cdbf9",
+        "31f13aac9ffe6f66",
+        "e1c036c683e9a4b9",
+        "f648850ed97663c2",
+        "851ac4747487e903",
+        "d0e15dd88af38b86",
+        "294ee75e7b5a07a1",
+        "51ed39447045f2ce",
+        "bcb4b85aaddbf78a",
+        "6bfb1059e671e7d6",
+        "828872a9d92e18d2",
+        "6f74514b66873644",
+        "80f5ed655e9efbf0",
+        "5725124fef23aa37",
+        "0e3f8829f279822f",
+        "7ed57371c45d9dde",
+        "8c55c37a7f04940a",
+        "61f186b2d4a95db3",
+        "5ddebc0ee892cda5",
+        "a5dba0d8eca7579e",
+        "581e91994a2d9832",
+        "d3a1075a0fa25e89",
+        "53d8df0ebe2c4d2b",
+        "444d8651b7e1f5b4",
+        "6a41bf733c8a1631",
+        "376169fccdc0004e",
+        "805dd55b9a732496",
+        "6208f19f066b59f5",
+        "8b5e184e8e48ae74",
+        "19e3f03c89e93860",
+        "d88f048ea81dbaa3",
+        "16f19967119d35a7",
+        "8c9732dc99b62c09",
+        "ace87bc9394426f8",
+        "f713c33d53eb1bdd",
+        "eef911056ed0bdf9",
+        "edcf7b1bb138ec27",
+        "d9d4b653b30361b3",
+        "1ed1350c2d4fd700",
+        "dbbc1e50ce442b24",
+        "52f54ab821f8661f",
+        "1a11e7bc500efc1b",
+        "aab9202ccf01208b",
+        "9303b1d896bbf908",
+        "f417c7d32e0b8ac7"
+      ],
+      "regressed": [
+        "41d34604c68d92cc",
+        "8b5dd82a38f0e242",
+        "6495f88f6c0b05ee",
+        "1f7ed48655609b81",
+        "bda74270f94a3c34",
+        "77a5bebfbdba04cf",
+        "a314ddbd0758b693",
+        "1c96ababc0de18b8",
+        "32da02cb11e11782",
+        "2852770fd8173567",
+        "b56eafd06684d6b8",
+        "9ccacd77c94baf73"
+      ]
+    },
+    "three": {
+      "sources": 100,
+      "groups": 100,
+      "gained": 26,
+      "lost": 2,
+      "tied": 72,
+      "gain_points": 24.0,
+      "bootstrap_95_points": [
+        15.0,
+        33.0
+      ],
+      "draws": 10000,
+      "fixed": [
+        "640657eb8bf59b1b",
+        "1b9723a34fb2e391",
+        "848a367c2a4d87e1",
+        "6c0991ce5fda3f4d",
+        "537cc7042fa2fa4d",
+        "9c3d4e8f85dd1a9e",
+        "51ff6e24417ecd6e",
+        "d7809c398076aac9",
+        "174d217fa09b3315",
+        "56d53e5a03472af3",
+        "6eb5b894d54fc4a2",
+        "a6b51615351db6ef",
+        "54609108b88c1992",
+        "9d3c7e34498a27f2",
+        "1a0478c9e46ce335",
+        "23f9351a286e5dd5",
+        "8885e1c1e0ae97ea",
+        "cb5e60ad0798beda",
+        "11a7c96edd558499",
+        "bdae9ae3eedd84b4",
+        "264182df5d1cdbf9",
+        "31f13aac9ffe6f66",
+        "e1c036c683e9a4b9",
+        "d437c6ca0339eb57",
+        "d0e15dd88af38b86",
+        "a3f3cae7e2797b02",
+        "bcb4b85aaddbf78a",
+        "6bfb1059e671e7d6",
+        "80f5ed655e9efbf0",
+        "0e3f8829f279822f",
+        "61f186b2d4a95db3",
+        "d4cc4a60f8500586",
+        "5ddebc0ee892cda5",
+        "a5dba0d8eca7579e",
+        "581e91994a2d9832",
+        "444d8651b7e1f5b4",
+        "6a41bf733c8a1631",
+        "13b36fee353693af",
+        "805dd55b9a732496",
+        "41d571ced351ea38",
+        "8b5e184e8e48ae74",
+        "19e3f03c89e93860",
+        "d88f048ea81dbaa3",
+        "16f19967119d35a7",
+        "8c9732dc99b62c09",
+        "ace87bc9394426f8",
+        "f713c33d53eb1bdd",
+        "eef911056ed0bdf9",
+        "edcf7b1bb138ec27",
+        "d9d4b653b30361b3",
+        "65dcc97d2a177b34",
+        "1ed1350c2d4fd700",
+        "52f54ab821f8661f",
+        "aab9202ccf01208b",
+        "9303b1d896bbf908",
+        "f417c7d32e0b8ac7"
+      ],
+      "regressed": [
+        "fb0a38809606e9a1",
+        "57d2820a3e0ed043",
+        "285a157acf21f2d9",
+        "6495f88f6c0b05ee",
+        "1f7ed48655609b81",
+        "e925f59cc7d1c7b4",
+        "bda74270f94a3c34",
+        "77a5bebfbdba04cf",
+        "cd73cdd9c746203d",
+        "cc1497ab29f17546",
+        "f1301ea474b0d9fc",
+        "2fb644b054bfa0e6",
+        "a314ddbd0758b693",
+        "ca8ab96f8af10ef5",
+        "b56eafd06684d6b8",
+        "9ccacd77c94baf73"
+      ]
+    }
+  },
+  "prose": {
+    "plain": {
+      "mode": "short",
+      "complete_groups": {
+        "count": 0,
+        "total": 20,
+        "percent": 0.0
+      },
+      "accuracy": {
+        "count": 30,
+        "total": 60,
+        "percent": 50.0
+      },
+      "answerable_accuracy": {
+        "count": 13,
+        "total": 40,
+        "percent": 32.5
+      },
+      "false_approvals": {
+        "count": 11,
+        "total": 40,
+        "percent": 27.5
+      },
+      "missed_approvals": {
+        "count": 8,
+        "total": 20,
+        "percent": 40.0
+      },
+      "invalid_or_missing": {
+        "count": 0,
+        "total": 60,
+        "percent": 0.0
+      },
+      "family_accuracy": {
+        "overlap": {
+          "count": 4,
+          "total": 9,
+          "percent": 44.44
+        },
+        "counts": {
+          "count": 22,
+          "total": 39,
+          "percent": 56.41
+        },
+        "units": {
+          "count": 4,
+          "total": 12,
+          "percent": 33.33
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "SUPPORTED": 12,
+          "INSUFFICIENT": 6,
+          "CONTRADICTED": 2
+        },
+        "CONTRADICTED": {
+          "INSUFFICIENT": 11,
+          "SUPPORTED": 8,
+          "CONTRADICTED": 1
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 17,
+          "SUPPORTED": 3
+        }
+      }
+    },
+    "three": {
+      "mode": "short",
+      "complete_groups": {
+        "count": 2,
+        "total": 20,
+        "percent": 10.0
+      },
+      "accuracy": {
+        "count": 37,
+        "total": 60,
+        "percent": 61.67
+      },
+      "answerable_accuracy": {
+        "count": 20,
+        "total": 40,
+        "percent": 50.0
+      },
+      "false_approvals": {
+        "count": 8,
+        "total": 40,
+        "percent": 20.0
+      },
+      "missed_approvals": {
+        "count": 5,
+        "total": 20,
+        "percent": 25.0
+      },
+      "invalid_or_missing": {
+        "count": 0,
+        "total": 60,
+        "percent": 0.0
+      },
+      "family_accuracy": {
+        "overlap": {
+          "count": 5,
+          "total": 9,
+          "percent": 55.56
+        },
+        "counts": {
+          "count": 26,
+          "total": 39,
+          "percent": 66.67
+        },
+        "units": {
+          "count": 6,
+          "total": 12,
+          "percent": 50.0
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "SUPPORTED": 15,
+          "CONTRADICTED": 4,
+          "INSUFFICIENT": 1
+        },
+        "CONTRADICTED": {
+          "INSUFFICIENT": 10,
+          "SUPPORTED": 5,
+          "CONTRADICTED": 5
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 17,
+          "SUPPORTED": 3
+        }
+      }
+    },
+    "adapted": {
+      "mode": "short",
+      "complete_groups": {
+        "count": 5,
+        "total": 20,
+        "percent": 25.0
+      },
+      "accuracy": {
+        "count": 40,
+        "total": 60,
+        "percent": 66.67
+      },
+      "answerable_accuracy": {
+        "count": 22,
+        "total": 40,
+        "percent": 55.0
+      },
+      "false_approvals": {
+        "count": 9,
+        "total": 40,
+        "percent": 22.5
+      },
+      "missed_approvals": {
+        "count": 7,
+        "total": 20,
+        "percent": 35.0
+      },
+      "invalid_or_missing": {
+        "count": 0,
+        "total": 60,
+        "percent": 0.0
+      },
+      "family_accuracy": {
+        "overlap": {
+          "count": 4,
+          "total": 9,
+          "percent": 44.44
+        },
+        "counts": {
+          "count": 28,
+          "total": 39,
+          "percent": 71.79
+        },
+        "units": {
+          "count": 8,
+          "total": 12,
+          "percent": 66.67
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "SUPPORTED": 13,
+          "CONTRADICTED": 5,
+          "INSUFFICIENT": 2
+        },
+        "CONTRADICTED": {
+          "CONTRADICTED": 9,
+          "SUPPORTED": 7,
+          "INSUFFICIENT": 4
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 18,
+          "SUPPORTED": 2
+        }
+      }
+    }
+  }
+}

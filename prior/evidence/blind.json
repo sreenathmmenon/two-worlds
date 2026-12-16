@@ -1,0 +1,35 @@
+{
+  "rows": 300,
+  "prose_rows": 60,
+  "excluded_collision": [
+    "holdout-counts-004",
+    "holdout-counts-005",
+    "holdout-counts-020",
+    "holdout-counts-021",
+    "holdout-counts-025",
+    "holdout-counts-027",
+    "holdout-counts-035",
+    "holdout-counts-040",
+    "holdout-counts-043",
+    "holdout-counts-045",
+    "holdout-counts-050",
+    "holdout-counts-054",
+    "holdout-counts-056"
+  ],
+  "other_replacements": [
+    "holdout-overlap-000",
+    "holdout-overlap-001",
+    "holdout-overlap-002",
+    "holdout-units-000",
+    "holdout-units-001",
+    "holdout-units-002",
+    "holdout-units-003"
+  ],
+  "sha256": {
+    "data/blind/inputs.jsonl": "9e7b97a3df1593d116232ea4e2c852cc3ff31c2867cc9c31f03bf44be7d323e9",
+    "data/blind/records.jsonl": "dffe198175090addc3b48fb48b1ca64911194deb9b0c0d9371bef64ac126a1ef",
+    "twoworlds/score.py": "e75da60386db5b520687cae0698975567b5ea20b06240c8a60c91f5351c82c88",
+    "twoworlds/verify.py": "a37f058a1f114faec52728f98d08ee142b3ccda932b4b837e921798b13e14d3e",
+    "data/editorial/TwoWorlds-Editorial.csv": "08358c4f77f2e814236a1fc38527d42e69a25e4ac5b26dd175306c47a89e71a1"
+  }
+}

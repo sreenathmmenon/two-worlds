@@ -1,0 +1,73 @@
+{
+  "specialist": {
+    "sources": {
+      "n": 36,
+      "correct": 32,
+      "exact": 26,
+      "invalid": 1,
+      "false_approvals": 0,
+      "groups": 12,
+      "complete": 8
+    },
+    "tables": {
+      "n": 48,
+      "correct": 48,
+      "exact": 48,
+      "invalid": 0,
+      "false_approvals": 0,
+      "groups": 24,
+      "complete": 24
+    }
+  },
+  "plain": {
+    "sources": {
+      "n": 36,
+      "correct": 11,
+      "exact": 5,
+      "invalid": 14,
+      "false_approvals": 2,
+      "groups": 12,
+      "complete": 0
+    },
+    "tables": {
+      "n": 48,
+      "correct": 17,
+      "exact": 6,
+      "invalid": 12,
+      "false_approvals": 6,
+      "groups": 24,
+      "complete": 3
+    }
+  },
+  "three": {
+    "sources": {
+      "n": 36,
+      "correct": 21,
+      "exact": 20,
+      "invalid": 9,
+      "false_approvals": 3,
+      "groups": 12,
+      "complete": 0
+    },
+    "tables": {
+      "n": 48,
+      "correct": 45,
+      "exact": 45,
+      "invalid": 0,
+      "false_approvals": 0,
+      "groups": 24,
+      "complete": 21
+    }
+  },
+  "native": {
+    "tables": {
+      "n": 48,
+      "correct": 38,
+      "exact": null,
+      "invalid": 0,
+      "false_approvals": 0,
+      "groups": 24,
+      "complete": 14
+    }
+  }
+}

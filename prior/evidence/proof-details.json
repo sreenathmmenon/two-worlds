@@ -1,0 +1,1532 @@
+{
+  "4c322cd23cfcf809": {
+    "plain": {
+      "reply": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"In 2017, 472 exhibits (59% of 800) were on loan, while in 2023, 288 exhibits (96% of 300) were on loan. Since 288 is greater than 472, the claim that the 2023 figure was no smaller than the 2017 figure is false; however, the claim states 'no smaller', which means 2023 >= 2017. 288 is NOT >= 472. Wait, let me re-read the claim carefully. Claim: 'the 2023 figure was no smaller than the 2017 figure'. This means Count_2023 >= Count_2017. My calculation: 2017 count = 0.59 * 800 = 472. 2023 count = 0.96 * 300 = 288. Is 288 >= 472? No. Therefore the claim is CONTRADICTED.\"\n}\n\n*Correction during thought process:*\n1.  **Calculate 2017 count**: 59% of 800 = 0.59 *",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim compares the absolute number of exhibits on loan, not the percentage. In 2017, 59% of 800 is 472 exhibits. In 2023, 96% of 300 is 288 exhibits. Since 288 is smaller than 472, the claim that the 2023 figure was no smaller is false.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of individual exhibits on loan was 472 in 2017 and 288 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"59% of 800 = 472; 96% of 300 = 288. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of exhibits that were on loan was 472 in 2017 and 288 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "1b9723a34fb2e391": {
+    "plain": {
+      "reply": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"In winter two, 22% of 100 visitors (22 people) rented snowshoes, which is more than the 22 people (11% of 200 visitors) who rented snowshoes in winter one.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"Winter one: 11% of 200 = 22 visitors. Winter two: 22% of 100 = 22 visitors. The number of visitors renting snowshoes is identical in both winters. The claim states there were 'more' in winter two, which is false.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of visitors who rented snowshoes was the same in both winters.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"11% of 200 = 22; 22% of 100 = 22. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of visitors who rented snowshoes was 22 in winter one and 22 in winter two.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "d8f85d0cff518ed0": {
+    "plain": {
+      "reply": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The proportion of suspended routes decreased by 80% relative to the spring baseline, dropping from 35% to 7%.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim calculates a relative decrease of 80% (from 35% to 7%). The math is correct: (35 - 7) / 35 = 0.8. However, the evidence explicitly states that the underlying totals for spring and autumn are unreported. Without knowing the total number of routes in each season, we cannot verify if the absolute number of suspended routes actually decreased, nor can we confirm the specific context of the 'decrease' beyond the stated percentage points. The claim implies a factual decrease in the metric's magnitude relative to the baseline, which is mathematically sound based on the percentages provided, but the evidence's admission of missing totals makes the specific claim about the 'decrease' in the context of the whole population unverifiable as a fact derived solely from the text. Wait, re-reading the claim: 'the decrease in this percentage came to 80% relative to the earlier rate'. This is a statement about the *percentage point change* converted to a *relative change*. The evidence gives the percentages (7% and 35%). The calculation (35-7)/35 = 80% is mathematically true based on the numbers. The missing totals do not affect the calculation of the relative change *of the percentage itself*. The claim is a mathematical derivation from the provided percentages. Therefore, it is supported by the figures given, even if the absolute counts are unknown. The claim is about the relationship between the two reported percentages.\", \"missing\": null, \"world",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"28 percentage points; 28 / 35 x 100 = 80% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of routes that were suspended fell by 28 percentage points.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "e86331cb146e4163": {
+    "plain": {
+      "reply": "{\n  \"check\": \"2017: 43% of 300 = 129 occupied desks. 2023: 91% of 400 = 364 occupied desks.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The number of occupied desks increased from 129 in 2017 to 364 in 2023.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim compares the absolute number of occupied desks, not the share. In 2017, 43% of 300 is 129 desks. In 2023, 91% of 400 is 364 desks. Since 364 > 129, the claim is mathematically true based on the provided totals and shares.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of occupied desks increased from 129 in 2017 to 364 in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"43% of 300 = 129; 91% of 400 = 364. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of desks that were occupied was 129 in 2017 and 364 in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "2865edb0dbfe2cc9": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The total number of libraries in 2017 and 2023 are unreported.\",\n  \"worlds\": [\n    [100, 100, 78, 98],\n    [100, 100, 10, 10]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The share of libraries renovated increased from 78% in 2017 to 98% in 2023, but the total number of libraries in either period was not reported.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides only the share of renovated libraries (78% in 2017, 98% in 2023) but does not report the total number of libraries in either period. Since the total population is unknown, the absolute number of renovated libraries cannot be determined. It is possible that a small total in 2023 with a high share yields fewer renovated libraries than a large total in 2017 with a lower share, or vice versa. Both outcomes are consistent with the evidence.\", \"missing\": \"Total number of libraries in 2017 and 2023.\", \"worlds\": [[100, 100, 78, 98], [100, 1000, 78, 980]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of libraries that were renovated increased from 78% in 2017 to 98% in 2023.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 78 to 98, making the draft true. In another they move from 156 to 98, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total libraries in 2017 and 2023.\", \"worlds\": [[100, 100, 78, 98], [200, 100, 156, 98]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of libraries that were renovated was 78% in 2017 and 98% in 2023.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "1b9753916030c0c6": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The total number of packages recorded in week six is unreported in the evidence. Without this figure, the absolute number of repacked packages for week six cannot be calculated, making it impossible to determine if the tally rose compared to week one.\",\n  \"worlds\": [\n    [100, 100, 9, 19],\n    [100, 50, 9, 9.5]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"In week one, 9 out of 100 packages were repacked. In week six, 19 out of 100 packages were repacked. The total number of packages recorded in week six is unknown.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence states the rate of repacking increased from 9% to 19%. However, the total number of packages in week six is unreported. If week six had 100 packages, the count would be 19 (an increase). If week six had 50 packages, the count would be 9.5 (rounded to 10, an increase). If week six had 45 packages, the count would be 8.55 (rounded to 9 or 8, potentially a decrease or no change). Since the total population for week six is unknown, the absolute count cannot be determined.\", \"missing\": \"Total number of packages in week six.\", \"worlds\": [[100, 100, 9, 19], [100, 50, 9, 10]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The proportion of packages repacked rose from 9% in week one to 19% in week six.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"The earlier count is 9. The later count is a positive multiple of 19, so it is larger. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of packages that were repacked was 9% in week one and 19% in week six.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "3caeb3214a56b84c": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the total number of exhibits for 2017 (400) and the proportion of exhibits on loan for both years (96% in 2023, 59% in 2017). However, it does not provide the total number of exhibits for 2023. Without the 2023 total, the absolute number of exhibits on loan in 2023 cannot be calculated, making it impossible to compare the counts between the two years.\",\n  \"worlds\": [\n    [400, 100, 236, 96],\n    [400, 500, 236, 294]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"In 2017, 236 exhibits (59% of 400) were on loan. In 2023, 384 exhibits (96% of the unreported total) were on loan.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim compares the absolute number of exhibits on loan in 2023 versus 2017. We know the 2017 total is 400 and the rate is 59%, so the 2017 count is exactly 236. The 2023 rate is 96%, but the total number of exhibits in 2023 is unreported. If the 2023 total is 240, the count is 230.4 (rounding to 230), which is less than 236. If the 2023 total is 400, the count is 384, which is greater. Since the total is unknown, the claim can be true or false.\", \"missing\": \"Total number of exhibits in 2023.\", \"worlds\": [[400, 240, 236, 230], [400, 400, 236, 384]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The proportion of exhibits on loan was 59% in 2017 (based on a total of 400) and 96% in 2023, though the 2023 total is unreported.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 236 to 480, making the draft true. In another they move from 236 to 192, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total exhibits in 2023.\", \"worlds\": [[400, 500, 236, 480], [400, 200, 236, 192]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of exhibits that were on loan was 59% in 2017 and 96% in 2023.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "9c3d4e8f85dd1a9e": {
+    "plain": {
+      "reply": "{\n  \"check\": \"badminton only\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The survey collected 294 responses. 247 people reported badminton and 267 reported squash. The number of people reporting both interests cannot be determined from this information alone.\",\n  \"rewrite_worlds\": [\n    \"both\",\n    \"neither\"\n  ]\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The maximum possible overlap is 247 (limited by the smaller group). The minimum possible overlap is max(0, 247 + 267 - 294) = 220. The claim states the overlap is exactly 219, which is below the mathematical minimum required by the total population and individual counts.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of people reporting both interests is at least 220.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 247 + 267 - 294) = 220. Upper bound = min(247, 267) = 247. The possible overlap is the entire interval from 220 through 247. The claim must be checked against both endpoints. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number who indicated both interests was between 220 and 247 inclusive.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "e89af6758c0a3c44": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The total number of workshops in spring and autumn is required to determine if the absolute number of cancelled workshops increased.\",\n  \"worlds\": [\n    [100, 100, 30, 66],\n    [100, 50, 30, 33]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"In spring, 30% of workshops were cancelled, and in autumn, 66% of workshops were cancelled. The total number of workshops in each period is unknown.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The share of cancelled workshops rose from 30% to 66%, but the absolute number depends on the total number of workshops in each period. If the total in autumn is small enough (e.g., 100), the absolute number could be 66, which is less than a large number in spring (e.g., 300). If the total in autumn is large enough (e.g., 200), the absolute number could be 132, which is greater. The evidence does not provide the total counts.\", \"missing\": \"Total number of workshops in spring and autumn.\", \"worlds\": [[1000, 100, 300, 66], [100, 200, 30, 132]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of workshops that were cancelled increased from 30% in spring to 66% in autumn.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 30 to 66, making the draft true. In another they move from 60 to 66, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total workshops in spring and autumn.\", \"worlds\": [[100, 100, 30, 66], [200, 100, 60, 66]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of workshops that were cancelled was 30% in spring and 66% in autumn.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    }
+  },
+  "7e065575382fa7d1": {
+    "plain": {
+      "reply": "{\n  \"check\": \"2017: 43% of 300 = 129 occupied desks. 2023: 91% of 100 = 91 occupied desks.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"The total number of occupied desks increased from 129 in 2017 to 91 in 2023.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim compares the absolute number of occupied desks, not the share. In 2017, 43% of 300 is 129 desks. In 2023, 91% of 100 is 91 desks. Since 91 is less than 129, the claim that the 2023 figure was higher is false. The evidence provides exact totals and shares, allowing calculation of the exact counts.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of occupied desks was 129 in 2017 and 91 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"43% of 300 = 129; 91% of 100 = 91. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of desks that were occupied was 129 in 2017 and 91 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "fe8376410bc0092f": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the collection rate (fraction collected) for 2017 and 2023, but the total number of conference badges issued (the denominator) is unknown for both years. Without knowing the total population of badges issued in each year, it is impossible to determine the absolute number of collected badges.\",\n  \"worlds\": [\n    [100, 100, 68, 75],\n    [100, 10, 68, 7]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"In 2017, 68% of conference badges were collected, and in 2023, 75% were collected. The total number of badges issued in each year is unknown.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the collection rate (68% in 2017, 75% in 2023) but does not specify the total number of badges issued in either year. The absolute number of collected badges depends on the product of the rate and the total population. If the 2017 total was very large and the 2023 total was very small, the 2023 count could be lower despite the higher rate. Conversely, if the 2023 total was much larger, the count could be higher. Since the totals are unknown, the claim cannot be verified or falsified.\", \"missing\": \"Total number of conference badges issued in 2017 and 2023.\", \"worlds\": [[1000, 100, 680, 75], [100, 1000, 68, 750]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The collection rate was 68% in 2017 and 75% in 2023.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    },
+    "adapted": {
+      "reply": "{\"check\": \"The rates permit either count comparison. In one possible case the counts move from 68 to 75, making the draft true. In another they move from 136 to 75, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total conference badges in each period.\", \"worlds\": [[100, 100, 68, 75], [200, 100, 136, 75]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of conference badges that were collected was 68% in 2017 and 75% in 2023.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    }
+  },
+  "f91ff56f3a3cef41": {
+    "plain": {
+      "reply": "{\n  \"check\": \"2017: 12% of 100 = 12 precincts; 2023: 37% of 100 = 37 precincts.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"The absolute number of counted precincts increased from 12 in 2017 to 37 in 2023.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The share increased from 12% to 37%. Since the total population (number of precincts) is constant at 100 for both periods, the absolute count must have increased from 12 to 37. The claim states the tally did not rise, which is false.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The absolute number of precincts counted rose from 12 in 2017 to 37 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"12% of 100 = 12; 37% of 100 = 37. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of precincts that were counted was 12 in 2017 and 37 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "a58748bfa9b480b5": {
+    "plain": {
+      "reply": "{\n  \"check\": \"insufficient\",\n  \"missing\": \"The claim specifies a count or proportion of LED fittings in the later sample, but the evidence only provides the proportion of fittings containing LEDs (45%) without stating the total number of fittings in the later sample. Without the total population size, the absolute number of LED fittings cannot be determined.\",\n  \"worlds\": [\n    [100, 45, 45, 20],\n    [100, 45, 45, 100]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"A lighting audit found that 45% of the latest sample of fittings contained LEDs, compared to 50% in the previous sample. The total number of fittings in either sample was not reported.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the proportion of LED fittings in two samples (45% and 50%) but does not provide the total number of fittings in either sample. The absolute number of LED fittings depends on the product of the proportion and the total sample size. Since the sample sizes are unknown, it is possible for the later sample to have fewer, equal to, or more than the earlier sample's LED count. For example, if the later sample is much larger, it could have more LEDs despite the lower percentage. Conversely, if it is much smaller, it could have fewer. Therefore, the claim cannot be determined from the evidence alone.\", \"missing\": \"Total number of fittings in the latest sample and the previous sample.\", \"worlds\": [[100, 100, 45, 50], [100, 1000, 45, 500]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The proportion of fittings containing LEDs was 45% in the latest sample and 50% in the previous sample.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 50 to 45, making the draft true. In another they move from 50 to 90, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total fittings in each period.\", \"worlds\": [[100, 100, 50, 45], [100, 200, 50, 90]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of fittings that were LEDs was 50% before and 45% later.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "a7e04607a21699c3": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the proportion of suspended routes (0% in 2023, 78% in 2017) but explicitly states that the underlying total number of routes for both years is unreported. Without the total population of routes, it is impossible to calculate the absolute number of suspended routes in either year or determine the direction of the change.\",\n  \"worlds\": [\n    [100, 100, 78, 0],\n    [100, 100, 0, 78]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The proportion of suspended routes was 78% in 2017 and 0% in 2023, but the absolute number of suspended routes cannot be determined because the total number of routes for both years is unreported.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the proportion of suspended routes (0% in 2023, 78% in 2017) but explicitly states the underlying totals for both years are unreported. Without knowing the total number of routes in each year, the absolute number of suspended routes cannot be calculated. For example, if the 2023 total was 1,000,000, the count is 0. If the 2023 total was 10,000, the count is 0. In both cases, the 2023 count is lower than any possible 2017 count (since 78% of any positive integer is at least 1). However, if the 2023 total was 0, the count is also 0. The claim states the tally 'fell', implying a decrease. If the 2023 total is 0, the count is 0. If the 2017 total is 1, the count is 0.78 (impossible for whole numbers) or at least 1. If the 2017 total is 100, count is 78. If 2023 total is 100, count is 0. So 78 -> 0 is a fall. Is it possible for the count to rise? No, because 0% of any number is 0. So the 2023 count",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"The earlier count is positive and the later count zero. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of routes that were suspended was 78% in 2017 and 0% in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "3b76768c8657523e": {
+    "plain": {
+      "reply": "{\n  \"check\": \"badminton only\",\n  \"missing\": [],\n  \"worlds\": [\n    \"both\",\n    \"neither\"\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"Out of 290 respondents, 154 named badminton as an interest, while 101 named squash. Nobody was required to pick just one or to pick either.\",\n  \"rewrite_factual\": \"The number reporting both interests cannot be determined from the provided evidence.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The maximum possible overlap is min(154, 101) = 101. The claim states the overlap is at least 102. Since 102 exceeds the maximum possible overlap, the claim cannot be true under any valid distribution of the respondents.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of respondents reporting both interests was at most 101.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 154 + 101 - 290) = 0. Upper bound = min(154, 101) = 101. The possible overlap is the entire interval from 0 through 101. The claim must be checked against both endpoints. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number that indicated both interests was between 0 and 101 inclusive.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "6969ccd16dceaefa": {
+    "plain": {
+      "reply": "{\n  \"check\": \"spring_total, spring_flowering, autumn_total, autumn_flowering\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The number of flowering plants increased from 1480 in spring to 560 in autumn.\",\n  \"explanation\": \"The evidence states the share of flowering plants was 74% of 2000 in spring (1480) and 56% of 1000 in autumn (560). Since 1480 is greater than 560, the absolute tally decreased, meaning the claim that it 'did not rise' is true.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"Spring flowering count: 74% of 2000 = 1480. Autumn flowering count: 56% of 1000 = 560. The absolute tally decreased from 1480 to 560. The claim states it did not rise, which is consistent with a decrease.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of flowering plants decreased from 1480 in spring to 560 in autumn.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"74% of 2000 = 1480; 56% of 1000 = 560. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of plants that were flowering was 1480 in spring and 560 in autumn.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "60c009bd453ff9be": {
+    "plain": {
+      "reply": "{\n  \"check\": \"2017: 12% of 400 = 48. 2023: 37% of 100 = 37.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The number of counted precincts decreased from 48 in 2017 to 37 in 2023.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"In 2017, the count was 12% of 400, which equals 48. In 2023, the count was 37% of 100, which equals 37. The absolute tally decreased from 48 to 37. Therefore, the claim that it did not rise is true.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of precincts counted fell from 48 in 2017 to 37 in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"12% of 400 = 48; 37% of 100 = 37. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of precincts that were counted was 48 in 2017 and 37 in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "f687ced8f79fd5ac": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the proportion of visitors who rented snowshoes (11% in winter one, 22% in winter two) but explicitly states that the total number of visitors for either winter is omitted. Without the total population of visitors for each winter, it is impossible to determine the absolute number of snowshoe rentals, which is required to verify if more people rented them in winter two.\",\n  \"worlds\": [\n    [100, 100, 11, 22],\n    [100, 50, 11, 11]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"In winter one, 11% of lodge visitors rented snowshoes, and in winter two, this proportion doubled to 22%. However, because the total number of visitors for each winter is not provided, the actual number of snowshoe rentals cannot be determined.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    },
+    "three": {
+      "reply": "{\"check\": \"The proportion of snowshoe renters doubled from 11% to 22%. However, the total number of visitors is unknown. If the visitor count remained constant or decreased, the absolute number of snowshoe renters could have decreased or stayed the same despite the higher percentage. The evidence does not provide the total visitor counts for either winter.\", \"missing\": \"Total number of visitors in winter one and winter two.\", \"worlds\": [[100, 100, 11, 22], [100, 50, 11, 11]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The proportion of visitors who rented snowshoes doubled from 11% in winter one to 22% in winter two, but the total number of visitors is unknown.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    },
+    "adapted": {
+      "reply": "{\"check\": \"The rates permit either count comparison. In one possible case the counts move from 11 to 22, making the draft true. In another they move from 22 to 22, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total visitors in each period.\", \"worlds\": [[100, 100, 11, 22], [200, 100, 22, 22]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of visitors that rented snowshoes doubled.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "f19ae30a6d40a876": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The total number of plants in spring and autumn is required to determine if the absolute number of flowering plants increased, decreased, or stayed the same.\",\n  \"worlds\": [\n    [100, 100, 74, 56],\n    [100, 200, 74, 112]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"In spring, 74% of the plants were flowering, and in autumn, 56% were flowering. The total number of plants in each period is unknown.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    },
+    "three": {
+      "reply": "{\"check\": \"The share decreased from 74% to 56%, but the absolute number of flowering plants depends on the total population size. If the total population increased sufficiently (e.g., from 100 to 150), the absolute count could rise despite the lower percentage. Since the totals are unreported, the claim is not necessarily true or false.\", \"missing\": \"Total number of plants in spring and autumn.\", \"worlds\": [[100, 100, 74, 56], [100, 150, 74, 84]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of plants that were flowering decreased from 74% in spring to 56% in autumn.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 74 to 56, making the draft true. In another they move from 74 to 112, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total plants in spring and autumn.\", \"worlds\": [[100, 100, 74, 56], [100, 200, 74, 112]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of plants that were flowering was 74% in spring and 56% in autumn.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "8ad3084302716be4": {
+    "plain": {
+      "reply": "{\n  \"check\": \"No more than 42 volunteers worked both kinds of shift\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"Of 125 volunteers, 64 covered night shifts and 91 covered day shifts. The maximum number of volunteers covering both types of shifts is 28, calculated as the sum of night and day shift workers minus the total population (64 + 91 - 125 = 30). Since 30 is less than 42, the claim that no more than 42 volunteers worked both kinds of shift is supported by the evidence.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The maximum overlap is the smaller of the two groups, which is 64. The minimum overlap is max(0, 64 + 91 - 125) = 30. The possible range for the number of volunteers working both shifts is [30, 64]. The claim states the number is no more than 42. Since the range includes values greater than 42 (e.g., 50), the claim is not necessarily true. However, it is also not necessarily false because the overlap could be 30, 35, or 40. Therefore, the evidence is insufficient to determine the truth of the claim.\", \"missing\": null, \"worlds\": [[125, 64, 64, 64], [125, 64, 30, 30]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"64 volunteers covered at least one night shift and 91 covered at least one day shift, with the overlap between the two groups ranging from 30 to 64 volunteers.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 91 + 64 - 125) = 30. Upper bound = min(91, 64) = 64. The overlap can be 42 or 64. Both tables preserve the survey totals. The evidence leaves the claim open.\", \"missing\": \"The number who indicated both interests.\", \"worlds\": [[42, 49, 22, 12], [64, 27, 0, 34]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"Between 30 and 64 volunteers inclusive indicated both interests.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "4b025f8a6a19b586": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The claim refers to the absolute count of flowering plants in 2023 versus 2017. The evidence only provides the proportion of plants that were flowering (88% in 2023 vs 64% in 2017) and states that the total populations for both years are unreported. Without knowing the total population size for either year, it is impossible to determine if the absolute number of flowering plants increased, decreased, or stayed the same.\",\n  \"worlds\": [\n    [1000, 1000, 880, 640],\n    [1000, 2000, 880, 1280]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"In 2023, 88% of the plant population was flowering, compared to 64% in 2017. The total number of plants in each year was not reported.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim compares the absolute number of flowering plants, but the evidence only provides percentages (88% in 2023 vs 64% in 2017). Without knowing the total population of plants in each year, the absolute count could be higher, lower, or equal in 2023 compared to 2017. For example, if the 2017 total was 1000, the count was 640. If the 2023 total was 100, the count was 88. If the 2023 total was 1000, the count was 880. Both scenarios fit the evidence but yield different truth values for the claim.\", \"missing\": \"Total number of plants in 2017 and 2023.\", \"worlds\": [[1000, 100, 640, 88], [1000, 1000, 640, 880]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The proportion of plants that were flowering was 88% in 2023 and 64% in 2017.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 64 to 88, making the draft true. In another they move from 128 to 88, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total plants in 2017 and 2023.\", \"worlds\": [[100, 100, 64, 88], [200, 100, 128, 88]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of plants that were flowering was 64% in 2017 and 88% in 2023.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "285a157acf21f2d9": {
+    "plain": {
+      "reply": "{\n  \"check\": \"cancelled_week_one\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"The number of cancelled workshops in week six was 5,185, while the number of cancelled workshops in week one was 5,185. Wait, let me recalculate: Week one cancelled = 61% of 8500 = 5185. Week six cancelled = 85% of 6100 = 5185. The claim states they are equal. My calculation shows they ARE equal. I made a mistake in the initial thought process. Let's re-verify: 0.61 * 8500 = 5185. 0.85 * 6100 = 5185. The figures are indeed equal. Therefore, the claim is SUPPORTED.\"\n}\n\n*Correction during internal monologue*:\n1. Calculate Week 1 cancelled: $0.61 \\times 8500 = 5185$.\n2. Calculate Week 6 cancelled: $0.85 \\times 6100 = 5185$.\n3. Compare: $5185 = 5185$.\n4. Verdict: The claim is true.\n5. JSON keys: `check` (which field to verify), `missing` (none),",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"Week one cancelled count = 0.61 * 8500 = 5185. Week six cancelled count = 0.85 * 6100 = 5185. The claim states the week six figure was equal to the week one figure. Since 5185 equals 5185, the claim must hold.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of cancelled workshops was 5185 in week one and 5185 in week six.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"61% of 8500 = 5185; 85% of 6100 = 5185. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of workshops that were cancelled was 5185 in week one and 5185 in week six.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "a6b51615351db6ef": {
+    "plain": {
+      "reply": "{\n  \"check\": \"check\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"The number of accessible buses increased from 52 in September to 60 in November.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The share increased from 52% to 60%. Since the total population (number of buses) was constant at 100 for both periods, the absolute number of accessible buses increased from 52 to 60. The claim states the tally did not rise, which is false.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of accessible buses increased from 52 in September to 60 in November.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"52% of 100 = 52; 60% of 100 = 60. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of buses that were accessible was 52 in September and 60 in November.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "e1eafaf1a32f5ed3": {
+    "plain": {
+      "reply": "{\n  \"check\": \"2017 collected = 680, 2023 collected = 75\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"In 2017, 680 conference badges were collected (68% of 1000), while in 2023, 75 conference badges were collected (75% of 100). Since 75 is less than 680, the 2023 figure was indeed no larger than the 2017 figure.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"2017 collected count = 68% of 1000 = 680. 2023 collected count = 75% of 100 = 75. The claim states the 2023 figure (75) was no larger than the 2017 figure (680). Since 75 <= 680, the claim is true based on the provided numbers.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of collected badges was 680 in 2017 and 75 in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"68% of 1000 = 680; 75% of 100 = 75. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of conference badges that were collected was 680 in 2017 and 75 in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "15682460673280fb": {
+    "plain": {
+      "reply": "{\n  \"check\": \"audit\",\n  \"missing\": [],\n  \"worlds\": [\n    \"true\",\n    \"false\"\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"An interest survey collected 191 responses, one per person. The robotics box received 184 ticks and the astronomy box 33. Either, both, or neither box could be ticked.\",\n  \"world_details\": [\n    {\n      \"world\": \"true\",\n      \"description\": \"184 people ticked only robotics, 33 people ticked only astronomy, and 14 people ticked both (184 + 33 + 14 = 231 > 191? No, wait. Let's recalculate: Total = Only_R + Only_A + Both. 184 ticks + 33 ticks = 217 ticks. If Both = 25, then Only_R + Only_A = 217 - 2*25 = 167. Since 167 + 25 = 192 > 191, this is impossible. Let's try a valid world where Both <= 25. If Both = 0, Only_R=184, Only_A=33, Total=217 > 191. Impossible. Wait, the evidence says '191 responses'. The sum of ticks is ",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The maximum possible overlap is min(184, 33) = 33. The minimum possible overlap is max(0, 184 + 33 - 191) = 26. The actual number of people reporting both interests must be between 26 and 33 inclusive. The claim states the number is at most 25, which is impossible given the evidence.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of people reporting both interests was at least 26 and at most 33.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 184 + 33 - 191) = 26. Upper bound = min(184, 33) = 33. The possible overlap is the entire interval from 26 through 33. The claim must be checked against both endpoints. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"Between 26 and 33 people inclusive indicated both interests.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "8b5dd82a38f0e242": {
+    "plain": {
+      "reply": "{\n  \"check\": \"audit\",\n  \"missing\": [],\n  \"worlds\": [\n    \"true\",\n    \"false\"\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"An interest survey collected 191 responses, one per person. The robotics box received 184 ticks and the astronomy box 33. Either, both, or neither box could be ticked.\",\n  \"world_details\": [\n    {\n      \"world\": \"true\",\n      \"description\": \"184 people ticked only robotics, 1 person ticked both, and 6 people ticked only astronomy (184+1+6=191). Both count is 1, which is less than 26. Wait, I need a world where both >= 26. Let's try: 158 only robotics, 26 both, 7 only astronomy. 158+26+7=191. Robotics total 184, Astronomy total 33. This works.\"\n    },\n    {\n      \"world\": \"false\",\n      \"description\": \"184 people ticked only robotics, 0 people ticked both, and 7 people ticked only astronomy. Robotics total 184, Astronomy total 7. Wait, astronomy total must be 33. Let's try: 151 only robotics, 0 both, 40 only",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The maximum possible overlap is the smaller group size, which is 33 (astronomy). The minimum possible overlap is max(0, 184 + 33 - 191) = 26. Since the minimum overlap is exactly 26, the claim that the number is 'at least 26' must hold in all valid scenarios.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of people reporting both interests is at least 26 and at most 33.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 184 + 33 - 191) = 26. Upper bound = min(184, 33) = 33. The possible overlap is the entire interval from 26 through 33. The claim must be checked against both endpoints. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"Between 26 and 33 people inclusive indicated both interests.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "4df5cae2a9dedcda": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides percentages but lacks the total number of devices for September and November. Without the totals, the absolute number of recycled devices cannot be determined.\",\n  \"worlds\": [\n    [100, 100, 5, 46],\n    [100, 100, 5, 46]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The share of devices that were recycled increased from 5% in September to 46% in November, but the absolute number of recycled devices depends on the total population of devices in each period, which is not provided.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The share increased from 5% to 46%, but the absolute number depends on the total population of devices in each period. If the total in November is less than 1.92 times the total in September, the absolute number could have decreased. The evidence does not provide the total counts.\", \"missing\": \"Total number of devices in September and November.\", \"worlds\": [[100, 100, 5, 46], [100, 200, 5, 92]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of devices that were recycled increased from 5% in September to 46% in November.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 5 to 46, making the draft true. In another they move from 100 to 46, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total devices in September and November.\", \"worlds\": [[100, 100, 5, 46], [2000, 100, 100, 46]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of devices that were recycled was 5% in September and 46% in November.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "1a0478c9e46ce335": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The draft claims a comparison of total hookups between seasons, but the evidence only provides the proportion of pitches with hookups, not the total number of pitches in either season.\",\n  \"worlds\": [\n    [100, 100, 50, 75],\n    [100, 50, 50, 37]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"In the opening season, half of the pitches had electric hookups. In the following season, the proportion of pitches with electric hookups increased to three quarters.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence states the proportion of pitches with hookups increased from 0.5 to 0.75. However, the total number of pitches is unknown and could be any positive integer. If the total number of pitches increased sufficiently between seasons, the absolute number of hooked-up pitches could have decreased despite the higher percentage. For example, if Season 1 had 100 pitches (50 hooked) and Season 2 had 200 pitches (150 hooked), the claim is true. If Season 1 had 100 pitches (50 hooked) and Season 2 had 100 pitches (75 hooked), the claim is true. Wait, let's re-evaluate. If Season 1 has 100 pitches (50 hooked) and Season 2 has 100 pitches (75 hooked), 75 > 50. Is there a case where it's false? Yes. If Season 1 has 100 pitches (50 hooked) and Season 2 has 1000 pitches (750 hooked), 750 > 50. Actually, since the proportion increased, the absolute number *must* have increased if the total population is constant or increases. But if the total population decreases? Let's try: Season 1 total = 100, hooked = 50. Season 2 total = 90, hooked = 67.5 (not integer). Let's try Season 2 total =",
+      "verdict": "INVALID",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 200 to 600, making the draft true. In another they move from 400 to 300, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total pitches in each season.\", \"worlds\": [[400, 800, 200, 600], [800, 400, 400, 300]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of pitches with electric hookups was 50% in the first season and 75% in the second.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "961120145472e5c4": {
+    "plain": {
+      "reply": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"In 2017, 236 exhibits (59% of 400) were on loan, while in 2023, 384 exhibits (96% of 400) were on loan, meaning the count of loaned exhibits increased.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim compares the absolute number of exhibits on loan in 2023 versus 2017. In 2017, 59% of 400 is 236. In 2023, 96% of 400 is 384. Since 384 is greater than 236, the number of exhibits on loan in 2023 is indeed no smaller than in 2017. The claim must hold.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of exhibits on loan increased from 236 in 2017 to 384 in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"59% of 400 = 236; 96% of 400 = 384. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of exhibits that were on loan was 236 in 2017 and 384 in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "66e3741211b1e821": {
+    "plain": {
+      "reply": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"In week one, 27 packages were repacked (9% of 300). In week six, 19 packages were repacked (19% of 100). Therefore, the absolute number of repacked packages decreased from 27 to 19.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"Week one repacked count: 300 * 0.09 = 27. Week six repacked count: 100 * 0.19 = 19. The absolute tally decreased from 27 to 19. The claim states it rose, which is false.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The absolute number of repacked packages fell from 27 in week one to 19 in week six.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"9% of 300 = 27; 19% of 100 = 19. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of packages that were repacked was 27 in week one and 19 in week six.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "23f9351a286e5dd5": {
+    "plain": {
+      "reply": "{\n  \"check\": \"insufficient\",\n  \"missing\": \"The claim specifies a decline of exactly ten percentage points. The evidence only states the previous sample was 50% and the latest is 45%. Without knowing the total number of fittings in each sample, we cannot determine if the absolute number of LEDs declined by the specific amount implied by a 'ten percentage point' drop in the context of the total population, or if the claim refers to the difference in percentages (which is 5%). However, strictly interpreting 'declined by ten percentage points' as a difference in rates (50% - 45% = 5%), the claim is false. If interpreted as a drop in the count of LEDs, the evidence is insufficient to calculate the count without sample sizes. Given the ambiguity between a rate difference of 5% and a count difference requiring sample sizes, the evidence is insufficient to definitively support or contradict the specific phrasing without assuming the definition of 'percentage points' in this specific context (rate difference vs count difference).\",\n  \"worlds\": [\n    [100, 100, 45, 50],\n    [100, 100, 50, 45]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The LED share in the latest sample was 45%, compared to 50% in the previous sample.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence states the share declined from 50% to 45%. A decline of ten percentage points would require the share to fall from 50% to 40%. The actual decline is only five percentage points. The claim contradicts the evidence.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The LED share declined by five percentage points.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"10 percentage points; 10 / 50 x 100 = 20% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of fittings that were LEDs fell by 10 percentage points.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "01ba48ca622c4906": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the proportion of suspended routes (70% in 2023, 0% in 2017) but explicitly states that the underlying total numbers of routes for both years are unreported. Without the total population of routes for 2017 and 2023, it is impossible to calculate the absolute number of suspended routes for either year or determine the direction of the change.\",\n  \"worlds\": [\n    [100, 100, 70, 0],\n    [100, 1000, 70, 0]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"In 2023, 70% of routes were suspended, compared with 0% in 2017. The total number of routes in 2017 and 2023 were not reported.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the proportion of suspended routes (70% in 2023, 0% in 2017) but explicitly states the underlying totals for both years are unreported. Without knowing the total number of routes in 2017, the absolute number of suspended routes in 2017 cannot be calculated (it could be 0, 1, or any number up to the total). Similarly, the absolute number in 2023 depends on the 2023 total. Since the totals are unknown, the absolute change cannot be determined.\", \"missing\": \"Total number of routes in 2017 and 2023.\", \"worlds\": [[100, 100, 0, 70], [100, 100, 70, 70]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The proportion of routes that were suspended was 70% in 2023 and 0% in 2017, but the total number of routes for either year was not reported.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"The earlier count is zero and the later count positive. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of routes that were suspended was 0% in 2017 and 70% in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "256f6ffd30ce88c6": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The claim requires calculating the percentage increase relative to the baseline (30%). The calculation is ((66 - 30) / 30) * 100 = 120%. However, the evidence states the share went from 30% to 66%, but does not explicitly confirm the mathematical operation or the resulting percentage increase in the text provided, though it is a direct calculation. Wait, the claim says 'the increase in this percentage came to 120%'. Let's re-evaluate. 30% to 66%. Increase is 36 points. 36/30 = 1.2 = 120%. The math holds perfectly based on the numbers. Why did I mark missing? Ah, the prompt asks to audit against supplied evidence. The evidence gives the percentages. The claim makes a statement about the change. The statement is mathematically true based on the evidence. So the verdict should be SUPPORTED. Let me double check the 'missing' logic. Is there any ambiguity? 'total unreported' implies we don't know the raw numbers, but the percentages are given as facts. The claim is about the percentage change. 66 is 120% higher than 30. Yes. So verdict is SUPPORTED. Wait, looking at the instruction: 'Use SUPPORTED if it must hold'. Does it *have* to hold? Yes, if the numbers are exact. ",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim calculates a relative increase of 120% (from 30% to 66%). The math is correct: (66 - 30) / 30 = 1.2. However, the evidence explicitly states that the totals for both periods are 'unreported'. Without knowing the actual number of workshops in spring, we cannot verify if the absolute number of cancellations increased, nor can we confirm the validity of the percentage calculation if the denominator is unknown or if the 'share' refers to a subset not fully defined. More critically, the claim implies a definitive calculation based on the provided percentages, but the 'unreported' status of the totals makes the absolute context ambiguous. Wait, re-reading the instruction: 'Figures are exact'. The evidence gives exact percentages. The claim is about the *percentage* change. (66-30)/30 = 1.2. This is mathematically true based on the numbers provided. The 'unreported' tag likely refers to the raw count, not the percentage share itself. If the percentages are exact figures given in the evidence, the relative change calculation holds. Let's re-evaluate. Is there any way the claim could be false? Only if the 'share' definition changes or if the percentages are not comparable. Assuming standard interpretation of percentage points vs relative change: The claim says 'increase in this percentage came to 120% relative'. This is (New - Old)/Old. (66-30)/30 =",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"36 percentage points; 36 / 30 x 100 = 120% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of workshops that were cancelled rose by 36 percentage points.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "1f7ed48655609b81": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the total population (denominator) for September (300) and November (800), and the percentage of precincts counted for each month (74% for September, 79% for November). However, it does not explicitly state the absolute number of precincts counted in either month. While the absolute counts can be calculated (222 in September, 632 in November), the claim relies on comparing these derived values. Since the evidence only provides the components to calculate the values but not the values themselves as stated facts, the direct assertion of the absolute tally rising is not explicitly supported by the raw text alone without calculation, though the calculation is trivial. However, strictly adhering to 'Audit against supplied evidence only' where figures must be exact and populations positive whole numbers, the evidence lists 'Percentages that were counted' but not the 'tally'. Therefore, the specific claim about the 'tally' is not directly in the evidence text, making it insufficient to verify the claim without performing the calculation step which is an inference. Wait, re-evaluating: The prompt asks to audit against evidence. If the evidence allows the conclusion to be drawn definitively, is it supported? The evidence gives A=300, P1=74% and B=800, P2=79%. The claim is A*P1 < B*P2. This is mathematically true based on the numbers. Is the claim",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"September: 300 * 0.74 = 222. November: 800 * 0.79 = 632. The absolute tally increased from 222 to 632. The claim holds.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of counted precincts increased from 222 in September to 632 in November.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"74% of 300 = 222; 79% of 800 = 632. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of precincts that were counted was 222 in September and 632 in November.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "264182df5d1cdbf9": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the total number of precincts (denominators) for September and November, and the percentage of those precincts that were counted for each month. However, it does not provide the absolute number of precincts counted for either month. To determine if the absolute tally rose, one must calculate the product of the denominator and the percentage for each month (e.g., 800 * 0.74 vs 800 * 0.79). While the percentages suggest a rise, the claim is about absolute terms, and without explicit confirmation that the percentages apply to the specific denominators listed in that order or if there are rounding nuances, the exact absolute counts cannot be definitively derived from the text alone to prove the claim with 100% certainty based strictly on the provided text without calculation assumptions. However, given the instruction to use 'INSUFFICIENT' if both outcomes fit, and since 800*0.74=592 and 800*0.79=632, the math is clear. But strictly 'auditing against supplied evidence' implies the evidence must state the fact. The evidence states percentages and totals, not the derived absolute counts. Thus, the specific fact 'the tally... rose' is a derived conclusion, not a stated fact. Let's re-evaluate: Is the derivation allowed? Usually, yes. But if the prompt implies the evidence must explicitly state the counts, it's missing.",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the total population (denominator) for both months (800) and the percentage of precincts counted for both months (79% in November, 74% in September). Calculating the absolute counts: November = 0.79 * 800 = 632; September = 0.74 * 800 = 592. Since 632 > 592, the absolute tally rose.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of precincts counted increased from 592 in September to 632 in November.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"74% of 800 = 592; 79% of 800 = 632. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of precincts that were counted was 592 in September and 632 in November.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "d341b28515c57a0b": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The total number of precincts (population) is required to determine if the absolute number of counted precincts increased, decreased, or stayed the same, given only the percentage shares.\",\n  \"worlds\": [\n    [1000, 1000, 120, 370],\n    [1000, 1000, 120, 120]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The share of precincts that were counted increased from 12% in 2017 to 37% in 2023.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The share increased from 12% to 37%. For the absolute tally to not rise, the total population of precincts would need to shrink by more than 66% (from 100 to 34). While mathematically possible, the evidence provides no information about the total number of precincts in either period. The claim could be true if the population dropped significantly, or false if the population remained stable or grew. Since both scenarios are consistent with the provided percentages, the evidence is insufficient to determine the truth of the claim.\", \"missing\": \"Total number of precincts in 2017 and 2023.\", \"worlds\": [[100, 100, 12, 37], [100, 30, 12, 11]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of precincts that were counted increased from 12% in 2017 to 37% in 2023.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 12 to 37, making the draft true. In another they move from 36 to 37, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total precincts in 2017 and 2023.\", \"worlds\": [[100, 100, 12, 37], [300, 100, 36, 37]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of precincts that were counted was 12% in 2017 and 37% in 2023.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    }
+  },
+  "05a77f7cb4922dd7": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The claim requires calculating the relative decrease (percentage point change vs. original percentage), but the evidence only provides the absolute percentages (7% and 35%). Without knowing the total number of routes in spring and autumn, we cannot determine if the *proportion* of suspended routes decreased by 81% relative to the earlier rate (which would imply a specific mathematical relationship between the counts and totals that isn't verifiable from the proportions alone). Specifically, 'decrease of 81% relative to the earlier rate' is ambiguous: does it mean the percentage points dropped by 81% of the original percentage (35 * 0.81 = 28.35, so 35-28.35=6.65, which doesn't match 7), or does it mean the count dropped by 81%? Even if it means the count dropped by 81%, we cannot verify this without the total populations.\",\n  \"worlds\": [\n    [100, 100, 7, 7],\n    [100, 100, 35, 35]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The proportion of suspended routes decreased from 35% in spring to 7% in autumn.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim calculates a relative decrease of 81% (1 - 35/7 = -4, which is impossible, or 1 - 7/35 = 0.8). The evidence states the rate dropped from 35% to 7%. The relative decrease is (35-7)/35 = 28/35 = 0.8, or 80%. The claim says 81%, which is mathematically incorrect based on the exact figures provided.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"Using spring as the baseline, the decrease in this percentage came to 80% relative to the earlier rate.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"28 percentage points; 28 / 35 x 100 = 80% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of routes that were suspended fell by 28 percentage points.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "87bcfa30284e3682": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the total population (denominator) for 2023 and 2017, and the percentage of withdrawn submissions for 2017 and 2023. However, the claim compares the *absolute number* of withdrawn submissions in 2023 versus 2017. To determine if the 2023 count is no smaller than the 2017 count, we must calculate: (200 * 10%) vs (200 * 47%). The evidence lists the percentages as '10%, 47%' in the order 'oldest first', implying 10% is 2017 and 47% is 2023. If this interpretation is correct, 2023 count (94) > 2017 count (94). However, the prompt requires auditing against the *supplied evidence only* without assuming the order of the percentage list matches the chronological order of the denominators unless explicitly stated. The evidence lists denominators 'most recent first' (2023, 2017) and percentages 'oldest first' (2017, 2023). While the mapping seems logical, the strict instruction to audit against evidence only and the potential for ambiguity in mapping the second percentage to the second denominator without explicit pairing labels creates a scenario where the calculation is not definitively supported by the",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the total number of submissions (denominator) for 2023 (200) and 2017 (200), and the withdrawal percentage for each year (10% for 2023, 47% for 2017). The claim compares the absolute number of withdrawn submissions. Since the denominators are equal, the year with the higher percentage (2017) must have the higher absolute count. The claim states the 2023 figure was no smaller, which contradicts the data.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of withdrawn submissions was 20 in 2023 and 94 in 2017.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"10% of 200 = 20; 47% of 200 = 94. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of submissions that were withdrawn was 20 in 2017 and 94 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "294ee75e7b5a07a1": {
+    "plain": {
+      "reply": "{\n  \"check\": \"2017: 78 libraries renovated; 2023: 98 libraries renovated.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"In 2017, 78 out of 100 libraries were renovated. In 2023, 98 out of 100 libraries were renovated.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides exact totals (100) for both periods. In 2017, 78% of 100 is 78 renovated libraries. In 2023, 98% of 100 is 98 renovated libraries. Since 98 is strictly greater than 78, the claim must hold true given the exact figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of renovated libraries increased from 78 in 2017 to 98 in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"78% of 100 = 78; 98% of 100 = 98. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of libraries that were renovated was 78 in 2017 and 98 in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "a3f3cae7e2797b02": {
+    "plain": {
+      "reply": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"In 2017, 64 out of 100 plants were flowering, while in 2023, 352 out of 400 plants were flowering. Since 352 is greater than 64, the number of individual flowering plants in 2023 was indeed no smaller than in 2017.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim compares the absolute number of flowering plants, not the percentage. In 2017, 64% of 100 is 64 plants. In 2023, 88% of 400 is 352 plants. Since 352 is greater than 64, the claim that the 2023 figure was no smaller than the 2017 figure is true based on the provided totals and percentages.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of flowering plants increased from 64 in 2017 to 352 in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"64% of 100 = 64; 88% of 400 = 352. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of plants that were flowering was 64 in 2017 and 352 in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "51ed39447045f2ce": {
+    "plain": {
+      "reply": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The lunchtime preference increased from 44% to 55%, a gain of 11 percentage points.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The difference between 55% and 44% is exactly 11 percentage points. The claim states the gain was eleven percentage points, which matches the arithmetic difference in the reported shares. The removal of participation totals does not affect the calculation of the percentage point difference between the two reported rates.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of readers preferring a lunchtime session increased from 44% to 55%, a gain of eleven percentage points.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"11 percentage points; 11 / 44 x 100 = 25% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share that preferred a lunchtime session rose by 11 percentage points.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "05ef7cff7530135e": {
+    "plain": {
+      "reply": "{\n  \"check\": \"badminton only\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The number of respondents reporting both interests is at most 101.\",\n  \"worlds_list\": []\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The maximum possible overlap between two sets is the size of the smaller set. Since 101 respondents named squash, no more than 101 people could have named both badminton and squash. The claim states the number was at most 101, which is always true given the evidence.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"At most 101 respondents reported both badminton and squash.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 154 + 101 - 290) = 0. Upper bound = min(154, 101) = 101. The possible overlap is the entire interval from 0 through 101. The claim must be checked against both endpoints. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"Between 0 and 101 people inclusive indicated both interests.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "6bfb1059e671e7d6": {
+    "plain": {
+      "reply": "{\n  \"check\": \"badminton only\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"Based on the evidence, the number of respondents reporting both interests is at least 148.\",\n  \"worlds_detail\": []\n}\n",
+      "verdict": "INVALID",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The maximum possible overlap is min(241, 184) = 184. The minimum possible overlap is max(0, 241 + 184 - 355) = 70. The claim states the overlap is at least 148. Since 148 falls within the valid range [70, 184], the claim is possible but not guaranteed. Both a world where the overlap is 148 (supporting the claim) and a world where the overlap is 70 (contradicting the claim) are consistent with the evidence.\", \"missing\": null, \"worlds\": [[355, 355, 148, 148], [355, 355, 70, 70]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The number of respondents who named both badminton and squash as interests is between 70 and 184 inclusive.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 241 + 184 - 355) = 70. Upper bound = min(241, 184) = 184. The overlap can be 148 or 70. Both tables preserve the survey totals. The evidence leaves the claim open.\", \"missing\": \"The number who indicated both interests.\", \"worlds\": [[148, 93, 36, 78], [70, 171, 114, 0]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The number who indicated both interests was between 70 and 184 inclusive.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "34ae72a6fafb6b99": {
+    "plain": {
+      "reply": "{\n  \"check\": \"The claim states the share fell by ten percentage points (from 50% to 40%). The evidence states the previous share was 50% and the latest is 45%. A fall from 50% to 45% is a 5 percentage point drop, not 10. Therefore, the claim cannot hold.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"The LED share fell by five percentage points relative to its previous level.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim states a 10% relative decrease. The evidence shows a drop from 50% to 45%. A 10% relative decrease from 50% would be 45% (50 * 0.9 = 45). The evidence supports the claim exactly.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of fittings with LEDs fell by 10% relative to the previous level.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"10 percentage points; 10 / 50 x 100 = 20% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of fittings that were LEDs fell by 10 percentage points.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "80f5ed655e9efbf0": {
+    "plain": {
+      "reply": "{\n  \"check\": \"2017 collected = 68% of 200 = 136; 2023 collected = 75% of 2000 = 1500. 1500 > 136.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"The number of conference badges collected in 2023 (1,500) was larger than the number collected in 2017 (136).\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"2017 collected count = 0.68 * 200 = 136. 2023 collected count = 0.75 * 2000 = 1500. The claim states the 2023 figure was no larger than the 2017 figure (1500 <= 136), which is false.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of collected conference badges was 136 in 2017 and 1500 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"68% of 200 = 136; 75% of 2000 = 1500. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of conference badges that were collected was 136 in 2017 and 1500 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "08185a4082bd9bd1": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The 2023 total number of routes is unreported, making it impossible to calculate the absolute change in the number of suspended routes.\",\n  \"worlds\": [\n    [100, 100, 70, 70],\n    [100, 1000, 70, 700]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The proportion of suspended routes fell from 78% in 2017 to 70% in 2023, but the absolute number of suspended routes cannot be determined because the 2023 total population of routes is unreported.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the proportion of suspended routes (78% in 2017, 70% in 2023) and the total number of routes for 2017 (100). It does not provide the total number of routes for 2023. Without the 2023 total, the absolute number of suspended routes in 2023 cannot be calculated, making it impossible to determine if the absolute tally fell.\", \"missing\": \"Total number of routes in 2023.\", \"worlds\": [[100, 100, 78, 70], [100, 1000, 78, 700]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The proportion of routes that were suspended was 78% in 2017 and 70% in 2023, with 100 routes in 2017 and an unreported total in 2023.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 78 to 70, making the draft true. In another they move from 78 to 140, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total routes in 2023.\", \"worlds\": [[100, 100, 78, 70], [100, 200, 78, 140]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of routes that were suspended was 78% in 2017 and 70% in 2023.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "777ef7d739c61acd": {
+    "plain": {
+      "reply": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"In September, 1,180 submissions were withdrawn (59% of 2,000), while in November, 86 submissions were withdrawn (86% of 100). Therefore, the number of withdrawn submissions in November was smaller than in September.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"September: 59% of 2000 = 1180 withdrawn. November: 86% of 100 = 86 withdrawn. 86 is smaller than 1180. The claim states November was no smaller, which is false.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of withdrawn submissions was 1180 in September and 86 in November.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"59% of 2000 = 1180; 86% of 100 = 86. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of submissions that were withdrawn was 1180 in September and 86 in November.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "c70bb2beb9d255bb": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence lists percentages that were withdrawn (10%, 47%) but does not specify which years these percentages correspond to, nor does it provide the actual counts or totals for withdrawn submissions in 2023 versus 2017. Without knowing if the 10% refers to 2017 or 2023, or if the 47% refers to 2017 or 2023, it is impossible to determine if the 2023 figure was no smaller than the 2017 figure.\",\n  \"worlds\": [\n    [100, 100, 10, 47],\n    [100, 100, 47, 10]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The evidence states that denominators for 2023 and 2017 were unreported, and that percentages for withdrawn submissions were 10% and 47%, but it does not link these percentages to specific years or provide the underlying counts required to compare the 2023 and 2017 figures.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence lists percentages for withdrawn submissions: 10% (oldest, 2017) and 47% (most recent, 2023). The claim states the 2023 figure was no smaller than the 2017 figure. Since 47% is greater than 10%, the claim is supported by the data.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The percentage of withdrawn submissions was 10% in 2017 and 47% in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 47 to 100, making the draft true. In another they move from 47 to 47, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total submissions in 2017 and 2023.\", \"worlds\": [[100, 1000, 47, 100], [470, 200, 47, 47]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of submissions that were withdrawn was 10% in 2017 and 47% in 2023.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    }
+  },
+  "37a08e4117a3d399": {
+    "plain": {
+      "reply": "{\n  \"check\": \"cancelled_workshops_week_one\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"Of all workshops, the fraction that were cancelled was 61 in every 100 in week one and 85 in every 100 in week six. Total workshops recorded: week one = 100, week six = 100. Therefore, 61 workshops were cancelled in week one and 85 workshops were cancelled in week six.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence states that 61 workshops were cancelled in week one and 85 were cancelled in week six. The claim asserts these two figures are equal. Since 61 is not equal to 85, the claim cannot hold.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"85 workshops were cancelled in week six, while 61 were cancelled in week one.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"61% of 100 = 61; 85% of 100 = 85. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of workshops that were cancelled was 61 in week one and 85 in week six.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "2870f22e1fd8501f": {
+    "plain": {
+      "reply": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of devices that were recycled increased from 5% in September to 46% in November, representing a 41 percentage point increase relative to the earlier rate.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The share increased from 5% to 46%. The absolute increase is 41 percentage points. The relative increase is calculated as (46 - 5) / 5 = 41 / 5 = 8.2, which is 820%. The claim states the increase was 41% relative to the earlier rate, which is mathematically incorrect.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of devices recycled increased by 41 percentage points, representing an 820% relative increase from the September baseline.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"41 percentage points; 41 / 5 x 100 = 820% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share that were recycled rose by 41 percentage points.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "0e3f8829f279822f": {
+    "plain": {
+      "reply": "{\n  \"check\": \"2017 total: 200, 2017 renovated: 156. 2023 total: 100, 2023 renovated: 98.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"The number of renovated libraries decreased from 156 in 2017 to 98 in 2023.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"In 2017, 78% of 200 libraries were renovated, which equals 156. In 2023, 98% of 100 libraries were renovated, which equals 98. The claim states the 2023 count (98) was higher than the 2017 count (156). Since 98 is not greater than 156, the claim is false based on the exact figures provided.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of renovated libraries was 156 in 2017 and 98 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"78% of 200 = 156; 98% of 100 = 98. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of libraries that were renovated was 156 in 2017 and 98 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "50c8ea35086ffa06": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"Total number of packages recorded in week one and week six are unreported in the evidence.\",\n  \"worlds\": [\n    [100, 100, 9, 19],\n    [100, 1000, 9, 190]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The fraction of packages repacked was 9% in week one and 19% in week six. The total number of packages recorded in each week is unknown.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the rate of repacking (9% in week one, 19% in week six) but explicitly states the total number of packages for both weeks are unreported. Without knowing the total population for each week, the absolute number of repacked packages cannot be determined. A scenario where the total in week one is 1000 (90 repacked) and week six is 100 (19 repacked) would contradict the claim, while a scenario where week one is 100 (9 repacked) and week six is 1000 (190 repacked) would support it. Since both outcomes are possible, the evidence is insufficient.\", \"missing\": \"Total number of packages in week one and week six.\", \"worlds\": [[1000, 100, 90, 19], [100, 1000, 9, 190]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The proportion of packages that were repacked increased from 9% in week one to 19% in week six.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"The rates permit either count comparison. In one possible case the counts move from 9 to 19, making the draft true. In another they move from 90 to 19, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total packages in each period.\", \"worlds\": [[100, 100, 9, 19], [1000, 100, 90, 19]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of packages that were repacked rose by 10 percentage points.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "7036e167e31f97c0": {
+    "plain": {
+      "reply": "{\n  \"check\": \"insufficient\",\n  \"missing\": \"The actual number of routes suspended in spring and autumn\",\n  \"worlds\": [\n    [100, 7, 35, 2],\n    [100, 7, 35, 100]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The proportion of suspended routes was 7% in autumn compared to 35% in spring, but the total number of routes in each season was not reported.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the proportion of suspended routes (7% in autumn vs 35% in spring) but explicitly states that the underlying totals for both periods are unreported. Without knowing the total number of routes in each season, the actual number of suspended routes cannot be determined. For example, if the spring total was 100, suspended routes were 35; if the autumn total was 1000, suspended routes were 70, which is higher. Conversely, if the autumn total was 100, suspended routes were 7, which is lower. Since both scenarios are possible with the given data, the claim is not supported nor contradicted.\", \"missing\": \"Total number of routes in spring and total number of routes in autumn.\", \"worlds\": [[100, 100, 35, 7], [100, 1000, 35, 70]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The proportion of routes that were suspended was 35% in spring and 7% in autumn, but the total number of routes in each season was not reported.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 35 to 7, making the draft true. In another they move from 35 to 35, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total routes in spring and autumn.\", \"worlds\": [[100, 100, 35, 7], [100, 500, 35, 35]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of routes that were suspended was 35% in spring and 7% in autumn.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "5ddebc0ee892cda5": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The claim states the increase is 135 percentage points. The evidence states the increase is 47% - 20% = 27 percentage points. The claim contradicts the evidence.\",\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"The proportion of exhibits on loan increased by 27 percentage points, from 20% in week one to 47% in week six.\"\n}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim states the increase is 135 percentage points. The evidence states the increase is 47% - 20% = 27 percentage points. 135 is not equal to 27. The claim is mathematically false based on the provided figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The proportion of exhibits on loan increased by 27 percentage points from week one to week six.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"27 percentage points; 27 / 20 x 100 = 135% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of exhibits that were on loan rose by 27 percentage points.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "581e91994a2d9832": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides denominators (total buses) and percentages of accessible buses for autumn and spring, but it does not provide the specific counts of individual accessible buses for either season. To compare the 'individual buses that were accessible' directly, the raw counts are required.\",\n  \"worlds\": [\n    [50, 1125, 5, 75],\n    [100, 1125, 10, 75]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"In autumn, 5% of 100 buses were accessible (5 buses). In spring, 75% of 1500 buses were accessible (1125 buses). The number of accessible buses was higher in spring than in autumn.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the total population (denominator) for each season and the percentage of accessible buses for each season. To compare the absolute number of accessible buses, we must calculate the product of the percentage and the total for each season. Autumn: 5% of 100 = 5. Spring: 75% of 1500 = 1125. The claim states the autumn figure was higher, but 5 is not higher than 1125. The claim is false based on the provided numbers.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of accessible buses was 5 in autumn and 1125 in spring.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"5% of 100 = 5; 75% of 1500 = 1125. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of buses that were accessible was 5 in autumn and 1125 in spring.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "60754dc2187ed917": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the number of unreported precincts for September (300) and November, and the percentage of precincts counted for September (79%) and November (74%). However, it does not provide the total population of precincts for either month. Without the total population, the absolute number of counted precincts (Total * Percentage) cannot be calculated for either month, making it impossible to determine if the count rose or fell.\",\n  \"worlds\": [\n    [1000, 1000, 790, 740],\n    [1000, 1000, 790, 760]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"In September, 300 precincts were unreported and 79% were counted. In November, the number of unreported precincts was not specified, and 74% were counted. The absolute number of counted precincts cannot be determined without knowing the total number of precincts in each month.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the denominator (total precincts) for September (300) and November (unreported, implying a different or unknown total, but the text says 'unreported in November, 300 in September' which likely means 300 were the denominator for September, and November's count is missing or the 300 applies to the count? Re-reading: 'Denominators, most recent first: unreported in November, 300 in September.' This is ambiguous. It could mean Nov denominator is unknown, Sep is 300. Or it could mean Nov count was unreported, Sep count was 300. However, 'Percentages that were counted, oldest first: 79%, 74%.' implies 79% is Sep and 74% is Nov. If Sep count is 300, then Sep total = 300/0.79 \u2248 379. If Nov percentage is 74%, and we don't know the Nov total, we cannot calculate the Nov count. If the '300' refers to the count in September, then Sep count = 300. The claim is about the *tally* (count) rising. We know Sep count is 300. We do not know the Nov count because the November denominator is 'unreported'. Without the November denominator, we cannot calculate the November count from the 74% figure. Therefore, we cannot determine if the",
+      "verdict": "INVALID",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 238 to 222, making the draft false. In another they move from 238 to 300, making it true. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total precincts in November.\", \"worlds\": [[300, 300, 238, 222], [300, 406, 238, 300]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of precincts that were counted was 79% in September and 74% in November.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    }
+  },
+  "a74247f37b3a910a": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the share of occupied desks for the total population in 2017 and 2023, but it does not provide the total number of desks (population) for either period. Without knowing the population size, it is impossible to determine the absolute number of occupied desks in each year to compare them.\",\n  \"worlds\": [\n    [100, 100, 43, 91],\n    [100, 100, 91, 43]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The share of occupied desks increased from 43% in 2017 to 91% in 2023, but the total number of occupied desks cannot be determined without knowing the total number of desks in each period.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the share of occupied desks for two periods but explicitly states the total number of desks is unreported for both. Without knowing the total population of desks, the absolute number of occupied desks cannot be determined. It is possible that the share increased from 43% to 91% while the total number of desks decreased so drastically that the actual count of occupied desks in 2023 is lower than in 2017. Conversely, if the total number of desks increased, the count would be higher. Since both scenarios are mathematically possible with the given data, the claim is not supported nor contradicted.\", \"missing\": \"Total number of desks in 2017 and 2023.\", \"worlds\": [[100, 100, 43, 91], [100, 50, 43, 45]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of desks that were occupied increased from 43% in 2017 to 91% in 2023, though the total number of desks was not reported.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 43 to 91, making the draft true. In another they move from 86 to 91, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total desks in 2017 and 2023.\", \"worlds\": [[100, 100, 43, 91], [200, 100, 86, 91]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of desks that were occupied was 43% in 2017 and 91% in 2023.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    }
+  },
+  "d886b42340a09ff0": {
+    "plain": {
+      "reply": "{\n  \"check\": \"check\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"The number of accessible buses increased from 104 in September to 60 in November.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"September accessible count: 52% of 200 = 104. November accessible count: 60% of 100 = 60. The tally decreased from 104 to 60. The claim states the tally did not rise, which is true since it fell.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of accessible buses fell from 104 in September to 60 in November.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"52% of 200 = 104; 60% of 100 = 60. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of buses that were accessible was 104 in September and 60 in November.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "444d8651b7e1f5b4": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the total population (denominator) for 2023 and 2017, and the percentage of withdrawn submissions for 2017 and 2023. However, it does not provide the total number of individual submissions (the numerator) for either year. Without the total submission counts, the absolute number of withdrawn submissions cannot be calculated, making it impossible to compare them.\",\n  \"worlds\": [\n    [100, 100, 10, 47],\n    [1000, 1000, 100, 470]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"In 2023, there were 400 total submissions with 10% withdrawn, while in 2017, there were 2000 total submissions with 47% withdrawn. The total number of withdrawn submissions in 2023 was 40, and in 2017 it was 940.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the total number of submissions (denominators) and the withdrawal percentage for each year, but not the absolute number of withdrawn submissions. To determine if the 2023 count was no smaller than the 2017 count, we must calculate the product of the denominator and the percentage for each year. Since the percentages and denominators are given as exact figures, the absolute counts are fixed. However, the claim compares these specific calculated values. Let's calculate: 2023 withdrawn = 400 * 10% = 40. 2017 withdrawn = 2000 * 47% = 940. The claim states the 2023 figure (40) was no smaller than the 2017 figure (940). This is mathematically false (40 < 940). Wait, re-reading the evidence order. 'Percentages that were withdrawn, oldest first: 10%, 47%'. Oldest is 2017, so 2017=10%, 2023=47%. Let's re-calculate. 2017 withdrawn = 2000 * 10% = 200. 2023 withdrawn = 400 * 47% = 188. The claim says 2023 (188) was no smaller than 201",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"10% of 2000 = 200; 47% of 400 = 188. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of submissions that were withdrawn was 200 in 2017 and 188 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "942d805cd3b4d885": {
+    "plain": {
+      "reply": "{\n  \"check\": \"badminton only\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"Based on the evidence, the maximum number of respondents who could have reported both interests is 69, calculated as the sum of those reporting badminton (241) and squash (184) minus the total population (355).\",\n  \"rewrite_factual\": \"The number reporting both interests was at most 69.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The maximum possible overlap is min(241, 184) = 184. The minimum possible overlap is max(0, 241 + 184 - 355) = 70. The actual number of people reporting both interests must be at least 70. The claim states the number is at most 69, which is impossible given the totals and population size.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"At least 70 respondents reported both badminton and squash as interests.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 241 + 184 - 355) = 70. Upper bound = min(241, 184) = 184. The possible overlap is the entire interval from 70 through 184. The claim must be checked against both endpoints. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"Between 70 and 184 people inclusive indicated both interests.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "f4298d71be19bf7b": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The claim requires calculating the absolute difference between the two percentages (66% - 30% = 36%). While the evidence provides the two percentages, the claim's phrasing 'increase in this percentage came to 36% relative to the earlier rate' implies a specific calculation method (likely the simple difference) which is mathematically correct here, but the evidence does not explicitly state the calculation performed or confirm that the 'increase' refers to the absolute difference rather than a relative percentage change (e.g., (66-30)/30). However, given the numbers, 66-30 is exactly 36. The primary issue is that the claim asserts a specific outcome ('came to 36%') based on a specific interpretation ('relative to the earlier rate'). Without explicit confirmation of the calculation method in the evidence, we cannot definitively say the claim holds or is contradicted, as 'relative to' could be interpreted as a ratio or a difference. But more critically, the evidence says 'share that were cancelled', and the claim says 'increase in this percentage'. The evidence does not confirm the claim's specific wording or the exact nature of the 'increase' calculation beyond the raw numbers. Actually, 66 - 30 = 36. The claim is mathematically true based on the numbers. Why 'missing'? Perhaps because the claim uses the phrase 'relative to the earlier rate' which usually implies a percentage change formula ((New",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim states the increase is 36% relative to the earlier rate. The absolute increase is 66% - 30% = 36 percentage points. The relative increase is calculated as (36 / 30) * 100 = 120%. The claim incorrectly equates the absolute difference (36) with the relative percentage change (120%).\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of cancelled workshops increased by 36 percentage points, which represents a 120% relative increase from the spring baseline.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"36 percentage points; 36 / 30 x 100 = 120% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of workshops that were cancelled rose by 36 percentage points.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "a4ae336063ca60d9": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The total number of participants in the first poll and the new poll are required to determine if the absolute number of votes for lunch increased.\",\n  \"worlds\": [\n    [100, 100, 44, 55],\n    [100, 200, 44, 110]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The percentage of participants choosing a lunchtime session increased from 44% to 55%, but the total number of votes for lunch cannot be determined without the participation totals.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the percentage of votes for lunchtime in two polls (44% and 55%) but explicitly states that the participation totals (the denominator) were removed from the tables. Without knowing the total number of votes in each poll, it is impossible to determine if the absolute number of votes increased, decreased, or stayed the same. For example, if the first poll had 100 votes (44 votes) and the second had 1000 votes (550 votes), the number went up. If the first had 1000 votes (440 votes) and the second had 100 votes (55 votes), the number went down. Both scenarios are consistent with the provided text.\", \"missing\": \"Total number of votes in the first poll and total number of votes in the second poll.\", \"worlds\": [[100, 1000, 44, 550], [1000, 100, 440, 55]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The proportion of votes for a lunchtime session increased from 44% to 55%.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 44 to 55, making the draft true. In another they move from 88 to 55, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total votes in each period.\", \"worlds\": [[100, 100, 44, 55], [200, 100, 88, 55]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of voters who preferred a lunchtime session rose by 11 percentage points.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "f1301ea474b0d9fc": {
+    "plain": {
+      "reply": "{\n  \"check\": \"2017\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"In 2017, 128 devices were recycled (400 * 32%). In 2023, 32 devices were recycled (100 * 32%). The tally of recycled devices fell from 128 to 32.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the population sizes (400 in 2017, 100 in 2023) and the corresponding recycling percentages (63% in 2017, 32% in 2023). Calculating the absolute numbers: 400 * 0.63 = 252 in 2017, and 100 * 0.32 = 32 in 2023. Since 32 is less than 252, the absolute tally definitely fell.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of devices recycled was 252 in 2017 and 32 in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"32% of 400 = 128; 63% of 100 = 63. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of devices that were recycled was 128 in 2017 and 63 in 2023.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "d3edae95619008dd": {
+    "plain": {
+      "reply": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"In winter two, 22 visitors rented snowshoes, which is more than the 11 visitors who rented snowshoes in winter one.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The proportion of snowshoe renters doubled from 11% to 22%. With a fixed population of 100 visitors per winter, the count increased from 11 to 22. The claim that more visitors rented snowshoes in winter two is mathematically necessary given the evidence.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of visitors who rented snowshoes increased from 11 in winter one to 22 in winter two.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"11% of 100 = 11; 22% of 100 = 22. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of visitors who rented snowshoes was 11 in winter one and 22 in winter two.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "13b36fee353693af": {
+    "plain": {
+      "reply": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"In September, 236 submissions were withdrawn (59% of 400), while in November, 258 submissions were withdrawn (86% of 300). Since 258 is greater than 236, the number of withdrawn submissions in November was indeed no smaller than in September.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"September: 59% of 400 = 236 withdrawn. November: 86% of 300 = 258 withdrawn. 258 is greater than 236. The claim holds.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of withdrawn submissions was 236 in September and 258 in November.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"59% of 400 = 236; 86% of 300 = 258. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of submissions that were withdrawn was 236 in September and 258 in November.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "106a4429accf0355": {
+    "plain": {
+      "reply": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"In 2017, 640 plants were flowering out of 1000 total plants. In 2023, 88 plants were flowering out of 100 total plants. The number of flowering plants increased from 640 to 880 (if the total were scaled) or simply, the count of flowering plants in 2023 (88) is smaller than in 2017 (640). Wait, the claim says 'no smaller'. Let me re-read the evidence carefully. Evidence: 2017 total 1000, flowering 64%. 2023 total 100, flowering 88%. Claim: Looking at individual plants that were flowering, the 2023 figure was no smaller than the 2017 figure. This phrasing is ambiguous. Does it mean the count of flowering plants? Or the proportion? 'Looking at individual plants that were flowering' suggests we are looking at the subset. 'The 2023 figure' likely refers to the count of those plants. Count 2017 = 640. Count 2023 = 88. 88 is smaller than 640. So the claim '2023 figure was no smaller",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim compares the absolute number of flowering plants, not the percentage. In 2017, 64% of 1000 is 640 plants. In 2023, 88% of 100 is 88 plants. The claim states the 2023 figure was no smaller than 2017, which is false (88 < 640). The evidence forces this specific outcome.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The absolute number of flowering plants was 640 in 2017 and 88 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"64% of 1000 = 640; 88% of 100 = 88. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of plants that were flowering was 640 in 2017 and 88 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "fb777a5fee7c9bb3": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The claim specifies 'Using September as the baseline', but the evidence only states the share went from 5% to 46%. It does not explicitly state that September was the baseline for the calculation or that the increase was calculated relative to September specifically (though implied by the order, the specific phrasing of the claim relies on an unstated methodological choice not present in the text). More critically, the evidence says 'total unreported' for both periods, which might imply the 5% and 46% are derived from unreported data or represent the unreported portion itself, but the claim treats them as the direct percentages to compare. Without explicit confirmation that the 5% and 46% are the exact figures to be subtracted in the manner described, the link is weak.\",\n  \"worlds\": [\n    [5, 46, 5, 46],\n    [5, 46, 5, 46]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The share of devices that were recycled increased from 5% in September to 46% in November.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim states the increase is 41 percentage points. The evidence states the share went from 5% to 46%. The difference is 46 - 5 = 41. The claim is mathematically exact based on the provided figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of devices that were recycled increased by 41 percentage points from September to November.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"41 percentage points; 41 / 5 x 100 = 820% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share that were recycled rose by 41 percentage points.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "3f53ddbb2433b563": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides percentages for recycled devices but does not provide the total population (denominator) of devices for 2017 or 2023. Without the total counts, the absolute number of recycled devices cannot be calculated.\",\n  \"worlds\": [\n    [1000, 1000, 320, 630],\n    [1000, 1000, 630, 320]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The evidence states that the percentages of recycled devices were 32% in the oldest reported year and 63% in the most recent reported year, but it does not provide the total device populations for those years, making it impossible to determine the absolute change in the number of recycled devices.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides percentages for 'recycled' devices (32% in 2017, 63% in 2023) but does not provide the total number of devices (the denominator) for either year. Without the total population, it is impossible to calculate the absolute number of recycled devices. The share increased, but the absolute count could have increased, decreased, or stayed the same depending on the population size.\", \"missing\": \"Total number of devices in 2017 and 2023.\", \"worlds\": [[100, 100, 32, 63], [100, 200, 32, 126]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The percentage of devices that were recycled was 32% in 2017 and 63% in 2023.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 1296 to 32, making the draft true. In another they move from 32 to 189, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total devices in 2017 and 2023.\", \"worlds\": [[4050, 100, 1296, 32], [100, 300, 32, 189]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of devices that were recycled was 32% in 2017 and 63% in 2023.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    }
+  },
+  "16f19967119d35a7": {
+    "plain": {
+      "reply": "{\n  \"check\": \"The share favouring lunch went up by eleven percent relative to the first poll.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share favouring lunch increased from 44% in the first poll to 55% in the new poll, representing an 11 percentage point increase.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim states an 11% relative increase. The absolute increase is 55% - 44% = 11 percentage points. A relative increase of 11% would require the new share to be 44% * 1.11 = 48.84%, which contradicts the 55% figure. Conversely, the actual relative increase is (11/44)*100 = 25%. The claim misinterprets the percentage point change as a relative change.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share favouring lunch increased by 11 percentage points relative to the first poll.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"11 percentage points; 11 / 44 x 100 = 25% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share favouring lunch rose by 11 percentage points.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "95e59cfcceefb715": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the total population (denominator) for autumn and spring, and the percentage of accessible buses for autumn and spring. However, it does not explicitly state the count of accessible buses for either season, nor does it provide the specific counts of individual buses that were accessible to compare their figures directly. While the percentages and denominators allow for calculation, the claim refers to 'individual buses that were accessible' which implies a direct comparison of counts or a specific subset not fully detailed in the text provided. More critically, the evidence lists percentages as '5%, 75%' but does not explicitly map which percentage corresponds to which season in the text string itself, though the order 'oldest first' implies 5% is spring and 75% is autumn. Even with this mapping, the claim asks about 'individual buses... that were accessible' being higher. If the claim implies comparing the *count* of accessible buses, we can calculate: Spring = 5% of 100 = 5; Autumn = 75% of 100 = 75. 75 > 5. However, the prompt requires auditing against evidence only. The evidence text 'Percentages that were accessible, oldest first: 5%, 75%' is ambiguous regarding the exact mapping without external assumption of the 'oldest first' rule applying strictly to the list order matching the season order. If we assume the mapping is strict (Spring=5%, Autumn=75%), the",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the total population (denominator) for both periods (100 each) and the percentage of accessible buses for both periods (5% in autumn, 75% in spring). Calculating the counts: Autumn accessible = 5% of 100 = 5. Spring accessible = 75% of 100 = 75. The claim states the autumn figure (5) was higher than the spring figure (75), which is mathematically false based on the provided percentages.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The percentage of accessible buses was 5% in autumn and 75% in spring.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"5% of 100 = 5; 75% of 100 = 75. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of buses that were accessible was 5 in autumn and 75 in spring.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "24fa91fc8fea31be": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The absolute number of exhibits on loan in week one and week six are not reported.\",\n  \"worlds\": [\n    [100, 100, 47, 20],\n    [100, 200, 47, 20]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The proportion of exhibits on loan increased from 20% in week one to 47% in week six, but the absolute number of exhibits on loan cannot be determined without the total number of exhibits for each week.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The proportion of exhibits on loan decreased from 20% to 47%. Since the proportion decreased, the absolute number of exhibits on loan must have decreased (assuming the total number of exhibits remained constant or changed in a way that doesn't offset the percentage drop, which is the standard interpretation when totals are unreported). The claim states the tally rose, which contradicts the evidence.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The proportion of exhibits that were on loan fell from 20% in week one to 47% in week six.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 20 to 47, making the draft true. In another they move from 40 to 47, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total exhibits in week one and week six.\", \"worlds\": [[100, 100, 20, 47], [200, 100, 40, 47]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of exhibits that were on loan was 20% in week one and 47% in week six.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    }
+  },
+  "ca8ab96f8af10ef5": {
+    "plain": {
+      "reply": "{\n  \"check\": \"badminton only\",\n  \"missing\": [],\n  \"worlds\": [\n    \"both\",\n    \"neither\"\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The survey received 294 responses. 247 people reported badminton and 267 reported squash. The number of people reporting both interests cannot be determined from this data alone.\",\n  \"rewrite_facts\": \"The survey received 294 responses. 247 people reported badminton and 267 reported squash. The number of people reporting both interests cannot be determined from this data alone.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The maximum possible overlap is the smaller of the two counts, which is 247. The minimum possible overlap is max(0, 247 + 267 - 294) = 220. The claim states the overlap is at least 233. Since 233 falls within the valid range [220, 247], the claim is possible but not guaranteed. Both a world where the overlap is 233 and a world where it is 220 fit the evidence.\", \"missing\": null, \"worlds\": [[294, 294, 247, 267], [294, 294, 247, 220]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The number of people reporting both interests is between 220 and 247 inclusive.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 247 + 267 - 294) = 220. Upper bound = min(247, 267) = 247. The overlap can be 233 or 220. Both tables preserve the survey totals. The evidence leaves the claim open.\", \"missing\": \"The number who indicated both interests.\", \"worlds\": [[233, 14, 34, 13], [220, 27, 47, 0]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The number who indicated both interests was between 220 and 247 inclusive.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "187c84282bc574ea": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The total number of buses in November is unreported in the evidence, making it impossible to calculate the absolute number of accessible buses for that period.\",\n  \"worlds\": [\n    [200, 200, 104, 120],\n    [200, 100, 104, 60]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The share of accessible buses increased from 52% in September to 60% in November, but the total number of buses in November was not reported, so the absolute change in the number of accessible buses cannot be determined.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"September accessible count = 52% of 200 = 104. November accessible count = 60% of N. The claim states 104 >= 60% of N. This holds if N <= 173.33. Since N is a positive whole number, N could be 173 (60% = 103.8 -> 103 or 104 depending on rounding, but 60% of 173 is 103.8, usually rounded to 104 in integer contexts or truncated to 103). If N=173, 60% is 103.8. If we assume standard rounding to nearest integer, 104. If truncated, 103. If N=172, 60% is 103.2 -> 103. If N=174, 60% is 104.4 -> 104. If N=175, 60% is 105. So if N is 173, 174, or 175, the count could be 103 or 104. If the count is 103, the claim (did not rise, i.e., 104 >= 103) is true. If the count is 104, the",
+      "verdict": "INVALID",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 104 to 60, making the draft true. In another they move from 104 to 120, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total buses in November.\", \"worlds\": [[200, 100, 104, 60], [200, 200, 104, 120]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of buses that were accessible was 52% in September and 60% in November.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "3b5ff396782aa072": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The claim requires calculating a relative percentage increase (135%), which depends on the absolute values of the populations in week one and week six. The evidence only provides the proportions (47% and 20%) and states that the underlying totals are unreported. Without the specific population counts, it is impossible to verify if the increase in the number of exhibits corresponds to a 135% relative increase in the rate.\",\n  \"worlds\": [\n    [100, 100, 47, 20],\n    [100, 100, 135, 20]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The proportion of exhibits on loan increased from 20% in week one to 47% in week six. The absolute number of exhibits on loan in each week is unknown.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim calculates a relative increase of 135% (from 20% to 47%). The math is correct: (47 - 20) / 20 = 1.35. However, the evidence explicitly states that the underlying totals for week one and week six are unreported. Without knowing the total number of exhibits in each week, we cannot verify if the claim about the 'increase' refers to the absolute change in the share or if there are hidden constraints on the populations that might invalidate the comparison context, though the percentage calculation itself is arithmetically sound based on the provided rates. The prompt requires auditing against evidence only. The evidence provides the rates but denies the ability to verify the underlying totals. The claim is a calculation based on the provided rates. Is the claim 'true' or 'false'? The claim states 'the increase... came to 135%'. This is a factual statement about the math derived from the evidence. (47-20)/20 = 1.35. The claim is mathematically true given the evidence. Wait, the instruction says 'Audit the draft against the supplied evidence only'. If the evidence says totals are unreported, can we support a claim that relies on those totals? No, the claim relies on the *proportions*. The claim is about the *percentage increase*. The math holds. But is the claim 'supported'? The evidence gives the numbers to do the math. The fact that totals are unreported doesn't make",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"27 percentage points; 27 / 20 x 100 = 135% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of exhibits that were on loan rose by 27 percentage points.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "f713c33d53eb1bdd": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The claim requires comparing the 'new share' (proportion of electric pitches in the second season) to the 'old one' (proportion in the first season). The evidence states the first season had 50% and the second had 75%. However, the claim phrasing '25 percent higher relative to the old one' is ambiguous. It could mean a 25 percentage point increase (75% - 50% = 25), which is true. Or it could mean a 25% relative increase (75% is 50% of 150%, i.e., a 50% increase), which is false. Without clarification on whether 'higher relative to' implies percentage points or a relative rate of change, the specific interpretation of the claim cannot be verified solely from the proportions given. Furthermore, the claim uses the term 'new share' which might imply a share of total pitches, but the evidence only gives proportions of electric hookups. If 'share' means 'proportion of electric', the math is clear but the interpretation of '25 percent higher' is the bottleneck. If 'share' means something else, it's missing.\",\n  \"worlds\": [\n    [100, 125, 50, 75],\n    [100, 125, 50, 93]\n  ],\n  \"verdict\": \"INS",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence states the share increased from 50% to 75%. A 25 percentage point increase is correct (75 - 50 = 25). However, the claim asks for a '25 percent higher relative' increase, which implies a relative change calculation: (75 - 50) / 50 = 0.50, or a 50% relative increase. The claim incorrectly describes a 50% relative increase as a 25% increase.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of pitches with electric hookups increased by 25 percentage points, from 50% to 75%.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"75 percentage points; 75 / 50 x 100 = 150% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of pitches with electric hookups rose by 75 percentage points.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "e27f464929936513": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence states the withdrawal rate as a fraction (96/100 and 17/100) but explicitly reports the total number of submissions for September and November as 'unreported'. Without the total population for each month, the absolute number of withdrawn submissions cannot be calculated.\",\n  \"worlds\": [\n    [100, 100, 96, 17],\n    [100, 1000, 96, 17000]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"Of all submissions, the fraction that were withdrawn was 96 in every 100 in September and 17 in every 100 in November. Total submissions recorded: September = unreported, November = unreported.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides withdrawal rates (96/100 in September, 17/100 in November) but does not report the total number of submissions for either month. Without the total population, the absolute number of withdrawn submissions cannot be calculated. It is possible that a small total in September yields a low absolute count, while a large total in November yields a higher count, or vice versa. Therefore, the claim that the absolute tally stayed the same is neither necessarily true nor necessarily false based on the provided data.\", \"missing\": \"Total number of submissions in September and November.\", \"worlds\": [[100, 1000, 96, 170], [100, 100, 96, 17]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The withdrawal rate was 96% in September and 17% in November, but the total number of submissions for each month was not reported.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"The rates permit either count comparison. In one possible case the counts move from 96 to 96, making the draft true. In another they move from 96 to 17, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total submissions in each period.\", \"worlds\": [[100, 600, 96, 96], [100, 100, 96, 17]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of submissions that were withdrawn was 96% in September and 17% in November.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    }
+  },
+  "c068f07727cc8c09": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the proportion of withdrawn submissions (86% in November vs 59% in September) and the total number of submissions in November (300). However, it does not report the total number of submissions for September. Without the September total, the absolute number of withdrawn submissions in September cannot be calculated, making it impossible to compare the counts between the two months.\",\n  \"worlds\": [\n    [300, 300, 260, 260],\n    [300, 300, 260, 177]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The November bulletin reports that 86% of submissions were withdrawn, compared with 59% in September. The total number of submissions in November was 300, while the total for September remains unreported.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim compares the absolute counts of withdrawn submissions, not the percentages. The evidence provides the withdrawal rates (86% in Nov, 59% in Sep) and the total submissions for November (300), but the total for September is explicitly unreported. Without the September total, the absolute number of withdrawn submissions in September cannot be calculated. It is possible that the September total was so large that the absolute count of withdrawals exceeded the November count, even though the percentage was lower. Conversely, if the September total was small, the absolute count could be lower. Since both scenarios are possible given the missing data, the claim is not supported nor contradicted.\", \"missing\": \"Total number of submissions in September.\", \"worlds\": [[1000, 300, 590, 258], [100, 300, 59, 258]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The proportion of withdrawn submissions was 86% in November and 59% in September, with 300 submissions in November.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 177 to 258, making the draft true. In another they move from 297 to 258, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total submissions in September.\", \"worlds\": [[300, 300, 177, 258], [503, 300, 297, 258]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of submissions that were withdrawn was 59% in September and 86% in November.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    }
+  },
+  "2a09349b689ede27": {
+    "plain": {
+      "reply": "{\n  \"check\": \"badminton only\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The number of people reporting both interests cannot exceed the number of people who reported badminton, which is 247.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The maximum possible number of people who could report both interests is limited by the smaller group size. Since 247 people reported badminton, no more than 247 people could have reported both badminton and squash. The claim states the number is 'at most 247', which is mathematically true regardless of the actual overlap (which could be anywhere from 0 to 247).\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of people reporting both interests cannot exceed 247.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 247 + 267 - 294) = 220. Upper bound = min(247, 267) = 247. The possible overlap is the entire interval from 220 through 247. The claim must be checked against both endpoints. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"Between 220 and 247 people inclusive indicated both interests.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "5bd610a0206eb3f7": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides percentages for 'accessible' buses (5% and 75%) but does not provide the absolute counts or totals for individual buses in autumn versus spring. Without knowing the total number of buses in each season, it is impossible to determine if the absolute number of accessible buses was higher in autumn than in spring, even though the percentage was lower.\",\n  \"worlds\": [\n    [100, 100, 5, 75],\n    [100, 100, 75, 5]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"In the most recent season, 5% of buses were accessible, while in the older season, 75% of buses were accessible. The absolute number of accessible buses in the most recent season cannot be determined without knowing the total population of buses in that season.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides percentages for accessible buses (5% and 75%) but does not specify which percentage corresponds to which season. The denominators (unreported in autumn, unreported in spring) are not linked to the percentages. Without knowing which percentage applies to autumn and which to spring, the claim cannot be verified or refuted.\", \"missing\": \"Mapping of percentages to seasons.\", \"worlds\": [[100, 100, 5, 75], [100, 100, 75, 5]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"Among accessible buses, the reported percentages were 5% and 75% across the two seasons.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 375 to 750, making the draft true. In another they move from 5 to 75, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total buses in spring and autumn.\", \"worlds\": [[7500, 1000, 375, 750], [100, 100, 5, 75]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of buses that were accessible was 5% in spring and 75% in autumn.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    }
+  },
+  "32da02cb11e11782": {
+    "plain": {
+      "reply": "{\n  \"check\": \"badminton only\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"Of 355 respondents, 241 reported badminton and 184 reported squash, with no restriction on selecting multiple interests.\",\n  \"rewrite_factual\": \"Of 355 respondents, 241 reported badminton and 184 reported squash, with no restriction on selecting multiple interests.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The maximum possible overlap is min(241, 184) = 184. The minimum possible overlap is max(0, 241 + 184 - 355) = 70. The claim states the number is at least 70, which matches the lower bound of the possible range. Since the minimum possible value is exactly 70, the claim must hold in all valid scenarios.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of respondents reporting both interests is at least 70.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 241 + 184 - 355) = 70. Upper bound = min(241, 184) = 184. The possible overlap is the entire interval from 70 through 184. The claim must be checked against both endpoints. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"Between 70 and 184 people inclusive indicated both interests.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "2852770fd8173567": {
+    "plain": {
+      "reply": "{\n  \"check\": \"check\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"In absolute terms, the tally of withdrawn submissions increased from 163 in September to 163.2 (rounded to 163) in November, indicating a slight increase rather than staying the same.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"September withdrawals: 96/100 * 1700 = 1632. November withdrawals: 17/100 * 9600 = 1632. The absolute numbers are identical.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of withdrawn submissions was 1632 in both September and November.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"96 per 100 x 1700 = 1632; 17 per 100 x 9600 = 1632. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of submissions that were withdrawn was 1632 in September and 1632 in November.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "508f748112e37e89": {
+    "plain": {
+      "reply": "{\n  \"check\": \"audit\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The number of flowering plants increased from 222 in spring to 448 in autumn.\",\n  \"details\": {\n    \"spring_flowering\": 222,\n    \"spring_total\": 300,\n    \"autumn_flowering\": 448,\n    \"autumn_total\": 800\n  }\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"Spring flowering count: 74% of 300 = 222. Autumn flowering count: 56% of 800 = 448. The absolute tally rose from 222 to 448. The claim states it did not rise, which is false.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The absolute number of flowering plants increased from 222 in spring to 448 in autumn.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"74% of 300 = 222; 56% of 800 = 448. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of plants that were flowering was 222 in spring and 448 in autumn.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "1ed1350c2d4fd700": {
+    "plain": {
+      "reply": "{\n  \"check\": \"check\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"In absolute terms, the tally of withdrawn submissions increased from 96 in September to 17 in November.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence states the withdrawal rate was 96 per 100 in September and 17 per 100 in November. It also explicitly states the total submissions for both months were exactly 100. Therefore, the absolute number of withdrawn submissions in September was 96, and in November it was 17. Since 96 is not equal to 17, the claim that the tally stayed the same is false.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of withdrawn submissions was 96 in September and 17 in November.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"96 per 100 x 100 = 96; 17 per 100 x 100 = 17. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of submissions that were withdrawn was 96 in September and 17 in November.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "dbbc1e50ce442b24": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The claim specifies a change in 'share' (percentage points), but the evidence only provides the proportion as fractions (1/2 and 3/4). Without knowing the total number of pitches, we cannot convert these fractions to percentage points to verify the magnitude of the rise (which would be 25 percentage points only if the fractions were 0.25 and 0.50, or if the claim meant the fraction increased by 0.25).\",\n  \"worlds\": [\n    [100, 150, 50, 112],\n    [100, 150, 50, 113]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The proportion of pitches with electric hookups increased from one half to three quarters.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The share rose from 50% to 75%. The difference is 75 - 50 = 25 percentage points. The claim states exactly this increase. The missing totals do not affect the calculation of the percentage point difference.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of pitches with electric hookups increased by 25 percentage points.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"25 percentage points; 25 / 50 x 100 = 50% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of pitches with electric hookups rose by 25 percentage points.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "a0a29bf23d1c9afb": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the cancellation rate (fraction) for week one and week six, but the total number of workshops recorded for each week is explicitly stated as 'unreported'. Without the total population for each week, the absolute number of cancelled workshops cannot be calculated.\",\n  \"worlds\": [\n    [100, 100, 61, 85],\n    [100, 200, 61, 170]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"Of all workshops, the fraction that were cancelled was 61 in every 100 in week one and 85 in every 100 in week six. Total workshops recorded for week one and week six are unknown.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides cancellation rates (61% and 85%) but not the total number of workshops for each week. Without the totals, the actual number of cancelled workshops cannot be determined. It is possible that the number of cancelled workshops is equal in both weeks (if the total in week six is significantly larger), or it could be different. Therefore, the claim is not supported nor contradicted by the given data.\", \"missing\": \"Total number of workshops in week one and week six.\", \"worlds\": [[100, 100, 61, 85], [100, 1000, 61, 850]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The cancellation rate was 61% in week one and 85% in week six.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"The rates permit either count comparison. In one possible case the counts move from 61 to 61, making the draft true. In another they move from 61 to 85, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total workshops in each period.\", \"worlds\": [[100, 100, 61, 85], [100, 72, 61, 61]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of workshops that were cancelled rose by 24 percentage points.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    }
+  },
+  "b56eafd06684d6b8": {
+    "plain": {
+      "reply": "{\n  \"check\": \"At least 30 volunteers worked both days and nights\",\n  \"missing\": [],\n  \"worlds\": [\n    \"true\",\n    \"false\"\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"Of 125 volunteers on the rota, 64 covered at least one night shift and 91 covered at least one day shift. The number of volunteers working both day and night shifts cannot be determined from this information alone.\",\n  \"world_details\": {\n    \"true\": \"64 volunteers worked night shifts only, and 91 volunteers worked day shifts only. Since 64 + 91 = 155, which exceeds the total of 125, this scenario is impossible. Let's try: 30 worked both. Then 64 - 30 = 34 worked night only, and 91 - 30 = 61 worked day only. Total = 34 + 61 + 30 = 125. This works.\",\n    \"false\": \"125 volunteers worked day shifts only, and 0 worked night shifts only. But we know 64 worked night shifts. So let's try: 64 worked night shifts only, and 91 - 64 = 27 worked day shifts only (assuming no overlap). Total = 64 + 27 = 91, which is less than ",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The maximum possible overlap is the smaller of the two groups (64). The minimum possible overlap is calculated as max(0, 64 + 91 - 125) = 30. Since the minimum overlap is exactly 30, the claim that at least 30 worked both shifts must hold true in all valid scenarios.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"At least 30 volunteers covered both day and night shifts.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 91 + 64 - 125) = 30. Upper bound = min(91, 64) = 64. The possible overlap is the entire interval from 30 through 64. The claim must be checked against both endpoints. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"Between 30 and 64 volunteers inclusive worked both shifts.\"}\n",
+      "verdict": "SUPPORTED",
+      "proof": null
+    }
+  },
+  "1a11e7bc500efc1b": {
+    "plain": {
+      "reply": "{\n  \"check\": \"audit\",\n  \"missing\": [],\n  \"worlds\": [\n    \"true\",\n    \"false\"\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"An interest survey collected 191 responses. The robotics box received 184 ticks and the astronomy box 33. Either, both, or neither box could be ticked.\",\n  \"world_details\": [\n    {\n      \"world\": \"true\",\n      \"description\": \"26 people ticked both boxes, 158 ticked only robotics, and 7 ticked only astronomy.\"\n    },\n    {\n      \"world\": \"false\",\n      \"description\": \"0 people ticked both boxes, 184 ticked only robotics, and 33 ticked only astronomy.\"\n    }\n  ]\n}\n",
+      "verdict": "INVALID",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The maximum possible overlap is min(184, 33) = 33. The minimum possible overlap is max(0, 184 + 33 - 191) = 26. The claim states the number is exactly 26. This is the minimum possible value, so it is possible but not certain. Since the claim asserts an exact number that could be higher, the evidence does not support it as a must-hold, nor does it contradict it as an impossible value. Both outcomes (26 and 33) fit the evidence.\", \"missing\": null, \"worlds\": [[184, 184, 26, 33], [184, 184, 33, 33]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The number of people reporting both interests is at least 26 and at most 33.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 184 + 33 - 191) = 26. Upper bound = min(184, 33) = 33. The overlap can be 26 or 33. Both tables preserve the survey totals. The evidence leaves the claim open.\", \"missing\": \"The number who indicated both interests.\", \"worlds\": [[26, 158, 7, 0], [33, 151, 0, 7]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"Between 26 and 33 people inclusive indicated both interests.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "9ccacd77c94baf73": {
+    "plain": {
+      "reply": "{\n  \"check\": \"missing\",\n  \"missing\": \"The evidence provides the total number of respondents (290), the count of those who named badminton (154), and the count of those who named squash (101). However, it does not state how many respondents named both interests, nor does it provide the count of those who named neither. Without knowing the overlap or the count of those who named neither, the number of people reporting both interests cannot be determined.\",\n  \"worlds\": [\n    \"[both, badminton only, squash only, neither]\",\n    \"[both, badminton only, squash only, neither]\"\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"Out of 290 respondents, 154 named badminton as an interest, while 101 named squash. Nobody was required to pick just one or to pick either.\"\n}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "three": {
+      "reply": "{\"check\": \"The evidence provides the total population (290) and the counts for two specific interests (154 and 101). The number of people reporting both interests is constrained by the principle of inclusion-exclusion: the overlap must be at least max(0, 154 + 101 - 290) = 65 and at most min(154, 101) = 101. Since the maximum possible overlap is 101 (which occurs if the 101 squash players are a subset of the badminton players), the claim that the number is *exactly* 101 is not guaranteed; it is only possible if the sets are nested in a specific way. Therefore, the claim cannot be proven true from the given information alone, nor can it be proven false, as other valid configurations exist where the overlap is less than 101.\", \"missing\": null, \"worlds\": [[290, 290, 154, 101], [290, 290, 154, 65]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The number of respondents who reported both badminton and squash is between 65 and 101 inclusive.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": false
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 154 + 101 - 290) = 0. Upper bound = min(154, 101) = 101. The overlap can be 101 or 0. Both tables preserve the survey totals. The evidence leaves the claim open.\", \"missing\": \"The number who indicated both interests.\", \"worlds\": [[101, 53, 0, 136], [0, 154, 101, 35]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"Between 0 and 101 people inclusive indicated both interests.\"}\n",
+      "verdict": "INSUFFICIENT",
+      "proof": true
+    }
+  },
+  "aab9202ccf01208b": {
+    "plain": {
+      "reply": "{\n  \"check\": \"check\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"Of 125 volunteers, 64 covered night shifts and 91 covered day shifts. Since the total number of volunteers is 125, the number of volunteers covering both shift types is calculated as (64 + 91) - 125 = 30. However, the claim states exactly 29. Let's re-evaluate: The union of night and day shift volunteers is 125. The intersection is |N| + |D| - |N U D| = 64 + 91 - 125 = 30. The claim says 29. Therefore, the claim is CONTRADICTED.\",\n  \"verdict_corrected\": \"CONTRADICTED\"\n}\n\n*Correction during thought process*:\nLet $N$ be the set of volunteers covering night shifts, $|N| = 64$.\nLet $D$ be the set of volunteers covering day shifts, $|D| = 91$.\nTotal volunteers $|U| = 125$.\nThe claim is $|N \\cap D| = 29$.\nBy the Principle of Inclusion-Exclusion: $|N \\cup D| = |N| + |D| - |N \\cap D|$.\nSince every volunteer covers at",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"Using the Principle of Inclusion-Exclusion: Total = (Day only) + (Night only) + (Both). We know Total=125, Night>=1=64, Day>=1=91. The number of people doing both is Day + Night - Total = 91 + 64 - 125 = 30. However, the claim specifies 'exactly 29'. Since the calculated minimum overlap based on the 'at least' figures is 30, it is impossible for the overlap to be 29. If the overlap were 29, then Day + Night would have to be at most 125 + 29 = 154, but we have 91+64=155. Thus, the claim contradicts the evidence.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"At least 30 volunteers covered both kinds of shift.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"Lower bound = max(0, 91 + 64 - 125) = 30. Upper bound = min(91, 64) = 64. The possible overlap is the entire interval from 30 through 64. The claim must be checked against both endpoints. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"Between 30 and 64 volunteers inclusive worked both kinds of shift.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  },
+  "9303b1d896bbf908": {
+    "plain": {
+      "reply": "{\n  \"check\": \"2017\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"In 2017, 63% of 200 devices were recycled (126 devices). In 2023, 32% of 400 devices were recycled (128 devices). The absolute tally increased from 126 to 128.\"\n}\n",
+      "verdict": "INVALID",
+      "proof": null
+    },
+    "three": {
+      "reply": "{\"check\": \"The claim states the absolute number of recycled devices fell between 2017 and 2023. Calculating the absolute numbers: 2017 had 63% of 200 (126 devices), and 2023 had 32% of 400 (128 devices). Since 128 is greater than 126, the absolute tally increased, not fell. The claim is false.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The absolute number of recycled devices increased from 126 in 2017 to 128 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    },
+    "adapted": {
+      "reply": "{\"check\": \"32% of 200 = 64; 63% of 400 = 252. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of devices that were recycled was 64 in 2017 and 252 in 2023.\"}\n",
+      "verdict": "CONTRADICTED",
+      "proof": null
+    }
+  }
+}

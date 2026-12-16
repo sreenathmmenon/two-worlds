@@ -1,0 +1,5 @@
+# Published rates and the public comparison
+
+Replay all 36 source questions and 48 paired table questions already used in the earlier evaluation. Inputs and demonstrations stay unchanged. Evaluate C, base and base with three examples on the same MLX 4-bit runtime with no sampling, 160 tokens and a batch size of six. Score only raw translations via the common checker. No fallback or sign rule. Report decisions and exact fields separately. These are follow-up measurements after seeing the earlier results.
+
+The public Numeric Fact-Checker v3 model already answered the 48 table questions on its own native interface in the original evaluation. Its questions and raw generations are retained. It used a different base and precision with no calculator. This comparison describes behavior on the overlapping task. It cannot establish an entrant ranking or a like-for-like gain over that system. Each pair has two claims about the same numbers. The 36 other questions use published ONS and Pew percentages with original exercise claims. Treat the displayed values as exact. The two groups share some rates, so do not pool them.

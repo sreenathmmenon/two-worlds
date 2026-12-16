@@ -1,0 +1,17 @@
+{
+  "newsroom/forward51/Protocol.md": "37dea60cc6d0a4790e4f7e3c6ccc8d851625aab07f38efe72ec9e75dda846f4b",
+  "newsroom/forward51/prompts.jsonl": "c7d074c9cd78c94db0de7f4ccb96f2a1ecd6ff0be3676cd0f9a9c90e2ee49ba7",
+  "newsroom/forward51/rates.csv": "f049b8a720ca8370f3fe53ecf7ada1a819ac1b8cb5190814625fa1c5c4718ac7",
+  "newsroom/forward51/gold.jsonl": "8cad6616f58e7c78154a3058ec01a406c318d0d9f04a4b907978357f8968390a",
+  "newsroom/engine.py": "18f60834a0a16794b604ecb24530afc0234d35b97ad8143d8c463217dc8882d1",
+  "newsroom/forward_batch.py": "46959b8ba7dcb7327acd48b5d7552b057ca62cc29f69f691a775970ad0a0541b",
+  "newsroom/forward_score.py": "d29a89f7f84739ff52203fdbbe5abba896c3d5261f31db9acbb3b1391fb2e88d",
+  "newsroom/count_review.py": "6820acef3d99980a12621d4d8784c27fe6d3dcf8d370421e178062ff31686ca8",
+  "newsroom/direction.py": "fd5870df1c21e5634b25bbcccd70a39a5824e5e133e25de1ec44e62c3b014d28",
+  "newsroom/specialist77/checkpoint.json": "aa0bd48ddb694cbed26c176cb06ae726ab43a4d63c4d8130e950a741647555e7",
+  "newsroom/base-lock.json": "36f2153236c2540806819cbbe01413c7cbde1928c57d8d65ecd5a5476dec2e6f",
+  "score.py": "bba162b887fac1b7446ea16dfecb39e8b1b571fb57168a9d926f00a5d48dcbad",
+  "proof.py": "3779b9489275d852ceee7484610fc04b06ecebc5a53eda472658fef54db9d189",
+  "verify.py": "b9ef6343853c91f8055d32694d86077dfb30fd24a60f8870e2902b9bbceb2f00",
+  "data/examples.json": "56497da07ab9652339c243c4edc73722f5934aec720547c20aea07b402c3a96e"
+}

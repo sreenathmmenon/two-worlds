@@ -1,0 +1,353 @@
+{
+  "split": "dev",
+  "candidate": "adapted",
+  "cases": {
+    "plain": {
+      "mode": "short",
+      "complete_groups": {
+        "count": 0,
+        "total": 60,
+        "percent": 0.0
+      },
+      "accuracy": {
+        "count": 88,
+        "total": 180,
+        "percent": 48.89
+      },
+      "answerable_accuracy": {
+        "count": 37,
+        "total": 120,
+        "percent": 30.83
+      },
+      "false_approvals": {
+        "count": 30,
+        "total": 120,
+        "percent": 25.0
+      },
+      "missed_approvals": {
+        "count": 24,
+        "total": 60,
+        "percent": 40.0
+      },
+      "invalid_or_missing": {
+        "count": 0,
+        "total": 180,
+        "percent": 0.0
+      },
+      "family_accuracy": {
+        "counts": {
+          "count": 52,
+          "total": 108,
+          "percent": 48.15
+        },
+        "units": {
+          "count": 19,
+          "total": 36,
+          "percent": 52.78
+        },
+        "overlap": {
+          "count": 17,
+          "total": 36,
+          "percent": 47.22
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "SUPPORTED": 36,
+          "INSUFFICIENT": 24
+        },
+        "CONTRADICTED": {
+          "SUPPORTED": 21,
+          "INSUFFICIENT": 38,
+          "CONTRADICTED": 1
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 51,
+          "SUPPORTED": 9
+        }
+      },
+      "log_sha256": "def490ba143602bc1d05d41b531df4dd1a6c1f206629c499eb2c274389969f1e"
+    },
+    "three": {
+      "mode": "short",
+      "complete_groups": {
+        "count": 3,
+        "total": 60,
+        "percent": 5.0
+      },
+      "accuracy": {
+        "count": 100,
+        "total": 180,
+        "percent": 55.56
+      },
+      "answerable_accuracy": {
+        "count": 43,
+        "total": 120,
+        "percent": 35.83
+      },
+      "false_approvals": {
+        "count": 29,
+        "total": 120,
+        "percent": 24.17
+      },
+      "missed_approvals": {
+        "count": 22,
+        "total": 60,
+        "percent": 36.67
+      },
+      "invalid_or_missing": {
+        "count": 0,
+        "total": 180,
+        "percent": 0.0
+      },
+      "family_accuracy": {
+        "counts": {
+          "count": 56,
+          "total": 108,
+          "percent": 51.85
+        },
+        "units": {
+          "count": 24,
+          "total": 36,
+          "percent": 66.67
+        },
+        "overlap": {
+          "count": 20,
+          "total": 36,
+          "percent": 55.56
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "CONTRADICTED": 2,
+          "INSUFFICIENT": 20,
+          "SUPPORTED": 38
+        },
+        "CONTRADICTED": {
+          "SUPPORTED": 26,
+          "INSUFFICIENT": 29,
+          "CONTRADICTED": 5
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 57,
+          "SUPPORTED": 3
+        }
+      },
+      "log_sha256": "949d37ca9608e1d72d25d5cbb984e34094069b9ac9b2014b6211c904abbe9b75"
+    },
+    "adapted": {
+      "mode": "short",
+      "complete_groups": {
+        "count": 11,
+        "total": 60,
+        "percent": 18.33
+      },
+      "accuracy": {
+        "count": 116,
+        "total": 180,
+        "percent": 64.44
+      },
+      "answerable_accuracy": {
+        "count": 63,
+        "total": 120,
+        "percent": 52.5
+      },
+      "false_approvals": {
+        "count": 21,
+        "total": 120,
+        "percent": 17.5
+      },
+      "missed_approvals": {
+        "count": 28,
+        "total": 60,
+        "percent": 46.67
+      },
+      "invalid_or_missing": {
+        "count": 0,
+        "total": 180,
+        "percent": 0.0
+      },
+      "family_accuracy": {
+        "counts": {
+          "count": 69,
+          "total": 108,
+          "percent": 63.89
+        },
+        "units": {
+          "count": 28,
+          "total": 36,
+          "percent": 77.78
+        },
+        "overlap": {
+          "count": 19,
+          "total": 36,
+          "percent": 52.78
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "CONTRADICTED": 14,
+          "INSUFFICIENT": 14,
+          "SUPPORTED": 32
+        },
+        "CONTRADICTED": {
+          "SUPPORTED": 17,
+          "CONTRADICTED": 31,
+          "INSUFFICIENT": 12
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 53,
+          "CONTRADICTED": 3,
+          "SUPPORTED": 4
+        }
+      },
+      "log_sha256": "4c7d04959ede142b54f1510c0f69b83f95fedb092141dd171423aeb3db97d347"
+    }
+  },
+  "versus": {
+    "plain": {
+      "sources": 60,
+      "groups": 60,
+      "gained": 11,
+      "lost": 0,
+      "tied": 49,
+      "gain_points": 18.33,
+      "bootstrap_95_points": [
+        8.33,
+        28.33
+      ],
+      "draws": 10000,
+      "fixed": [
+        "6f1317b655f46281",
+        "1a13cb0b2a106754",
+        "aa0093f4b53f9276",
+        "de9053ef740f6d49",
+        "edb734fbb373087a",
+        "3a341c2b6dd3c3eb",
+        "0d48e1f8652b8562",
+        "fd50ada260bcf726",
+        "956dbe9dc6e75290",
+        "ce29ab896aa1881f",
+        "aff447af81833d80",
+        "963ad6810f4be794",
+        "1118fdd9768c586b",
+        "649848e19391eff4",
+        "964416d4aef85cf8",
+        "3bff2666325c2849",
+        "8b53f7a0a21830be",
+        "d4fefe39d2715e03",
+        "13cb15b45fa31cc5",
+        "2ee5078196e7601b",
+        "ef7de2d1fbb8640f",
+        "bd6497858117b009",
+        "9ed11d212013090f",
+        "a9b1e4cf2a37647b",
+        "254400108e73fb09",
+        "b6e742dc2a37fc9b",
+        "213a109120081818",
+        "1e2d9733e82129fe",
+        "ff3786832db5ed93",
+        "b079e76e380eb734",
+        "ea5029bf76edcc34",
+        "d23e6796fa67cfac",
+        "e6528b46b4d951d4",
+        "a40ab37c055aee86",
+        "e8ba5f0793ce99df",
+        "8bf6d86a589ef387",
+        "5c16f51c50abf4a8",
+        "694b07f2a80987fd",
+        "5960ac479707d493",
+        "9085a64c0fd00994",
+        "436b9d24ba590ddf",
+        "97290128efee2f00",
+        "086b97d7b9dd1659"
+      ],
+      "regressed": [
+        "ee8e2f93b4dd7dfb",
+        "dca7c65d1200a92b",
+        "918d2ddb0960e2de",
+        "3ef32b0343dbd7e8",
+        "756d7f5efd12fcfb",
+        "0969a5cb648f524a",
+        "eceb037800a3f4a0",
+        "e69c1b6d2a2e1975",
+        "044f77f037701f10",
+        "9e7f7d6711e047cd",
+        "68e3e8fbc42be116",
+        "823cf66f063c352e",
+        "6408d3a98449341d",
+        "e940d855f79d6b53",
+        "135fd1fc9821288e"
+      ]
+    },
+    "three": {
+      "sources": 60,
+      "groups": 60,
+      "gained": 9,
+      "lost": 1,
+      "tied": 50,
+      "gain_points": 13.33,
+      "bootstrap_95_points": [
+        3.33,
+        23.33
+      ],
+      "draws": 10000,
+      "fixed": [
+        "4f107a944af03e33",
+        "aa0093f4b53f9276",
+        "edb734fbb373087a",
+        "3a341c2b6dd3c3eb",
+        "0d48e1f8652b8562",
+        "ce29ab896aa1881f",
+        "aff447af81833d80",
+        "963ad6810f4be794",
+        "1118fdd9768c586b",
+        "649848e19391eff4",
+        "964416d4aef85cf8",
+        "3bff2666325c2849",
+        "8b53f7a0a21830be",
+        "13cb15b45fa31cc5",
+        "2ee5078196e7601b",
+        "ef7de2d1fbb8640f",
+        "bd6497858117b009",
+        "9ed11d212013090f",
+        "a9b1e4cf2a37647b",
+        "254400108e73fb09",
+        "b6e742dc2a37fc9b",
+        "1e2d9733e82129fe",
+        "ff3786832db5ed93",
+        "b079e76e380eb734",
+        "ea5029bf76edcc34",
+        "d23e6796fa67cfac",
+        "e6528b46b4d951d4",
+        "a40ab37c055aee86",
+        "5c16f51c50abf4a8",
+        "694b07f2a80987fd",
+        "5960ac479707d493",
+        "9085a64c0fd00994",
+        "436b9d24ba590ddf",
+        "086b97d7b9dd1659"
+      ],
+      "regressed": [
+        "dca7c65d1200a92b",
+        "918d2ddb0960e2de",
+        "756d7f5efd12fcfb",
+        "0969a5cb648f524a",
+        "6e7969179b39dd05",
+        "f1f41e0432f13631",
+        "eceb037800a3f4a0",
+        "fd936fc6e3fbeabe",
+        "e69c1b6d2a2e1975",
+        "99b4386e6c688dba",
+        "9e7f7d6711e047cd",
+        "68e3e8fbc42be116",
+        "823cf66f063c352e",
+        "e940d855f79d6b53",
+        "135fd1fc9821288e",
+        "6d350cbd5765eac2",
+        "9c0a64f8484d0b45",
+        "1449e344fcafe501"
+      ]
+    }
+  }
+}

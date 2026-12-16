@@ -1,0 +1,16 @@
+{
+  "name": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "gpu": "Tesla T4",
+  "precision": "torch.bfloat16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "thinking": false,
+  "sampling": false,
+  "condition": "plain",
+  "batch": 8,
+  "limit": 12,
+  "mode": "short",
+  "demos": [],
+  "run_hash": "5e7602ffde20b228c3532c5d42e761261b3cb4a3bbcf41cdef6d4b72c0dce0de"
+}

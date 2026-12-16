@@ -1,0 +1,19 @@
+{
+  "name": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "gpu": "NVIDIA L4",
+  "precision": "torch.bfloat16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "thinking": false,
+  "sampling": false,
+  "adapter_sha256": "c8b8eee7f11936b30b08b58cb0a70d92f7577948c8265070a24a56ab69e59103",
+  "adapter_config_sha256": "267820b149449eaba40772c66e0439f4b74abd93fe22ee3e18fcaa9d09dcdb10",
+  "training_csv": "f31ba1346d3baa9fe9769d96094c4fb99663868ff93619779fbc3c015ab2d6ec",
+  "condition": "rescue",
+  "batch": 20,
+  "limit": 12,
+  "mode": "short",
+  "demos": [],
+  "run_hash": "9d7f76f14e4e3149e946fe709b50acbe35f7d7451ab8345958cfbac35e3e9569"
+}

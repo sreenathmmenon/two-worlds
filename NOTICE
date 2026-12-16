@@ -1,0 +1,10 @@
+Two Worlds
+Copyright 2026 Sreenath Menon
+
+Two Worlds adapts Qwen/Qwen3.5-4B through LoRA training on Adaption AutoScientist.
+The adapter contains the learned changes. The base model is obtained separately.
+Base model and license https://huggingface.co/Qwen/Qwen3.5-4B
+
+Apache License 2.0 applies to the original software and adapter. Source publications,
+third-party statistics, platform charts and third-party model outputs retain their
+respective terms. See the source links in the model card and evaluation materials.

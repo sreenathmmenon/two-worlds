@@ -1,0 +1,81 @@
+[
+  {
+    "totals": "Both readership totals are unavailable.",
+    "response": {
+      "status": "Check interpretation against source before publishing",
+      "interpretation": {
+        "kind": "count",
+        "before": 20,
+        "after": 30,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": null
+      },
+      "conditional_result": {
+        "check": "With totals 100 and 100, counts go from 20 to 30. With totals 1000 and 100, they go from 200 to 30. Both preserve the rates.",
+        "missing": "Request both population totals.",
+        "worlds": [
+          [
+            100,
+            100,
+            20,
+            30
+          ],
+          [
+            1000,
+            100,
+            200,
+            30
+          ]
+        ],
+        "verdict": "INSUFFICIENT",
+        "rewrite": "The share moved from 20% to 30%."
+      }
+    }
+  },
+  {
+    "totals": "The readership totals were 500 and 500 respectively.",
+    "response": {
+      "status": "Check interpretation against source before publishing",
+      "interpretation": {
+        "kind": "count",
+        "before": 20,
+        "after": 30,
+        "early_n": 500,
+        "late_n": 500,
+        "op": ">",
+        "value": null
+      },
+      "conditional_result": {
+        "check": "Earlier = 20% of 500 = 100. Later = 30% of 500 = 150. Compare 150 > 100.",
+        "missing": null,
+        "worlds": [],
+        "verdict": "SUPPORTED",
+        "rewrite": "The count went from 100 to 150."
+      }
+    }
+  },
+  {
+    "totals": "The readership totals were 1000 and 500 respectively.",
+    "response": {
+      "status": "Check interpretation against source before publishing",
+      "interpretation": {
+        "kind": "count",
+        "before": 20,
+        "after": 30,
+        "early_n": 1000,
+        "late_n": 500,
+        "op": ">",
+        "value": null
+      },
+      "conditional_result": {
+        "check": "Earlier = 20% of 1000 = 200. Later = 30% of 500 = 150. Compare 150 > 200.",
+        "missing": null,
+        "worlds": [],
+        "verdict": "CONTRADICTED",
+        "rewrite": "The count went from 200 to 150."
+      }
+    }
+  }
+]

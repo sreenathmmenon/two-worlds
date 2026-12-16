@@ -1,0 +1,15 @@
+{
+  "name": "Qwen/Qwen3-4B-Base",
+  "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "adapter": "Padmini1/adaption_numeric_fact_checker_v3_augm",
+  "adapter_revision": "36daff38e8ec6f1020512c5b57b5136375763c41",
+  "precision": "fp16",
+  "sampling": false,
+  "template": true,
+  "condition": "rival",
+  "batch": 12,
+  "limit": 400,
+  "mode": "native",
+  "demos": [],
+  "run_hash": "b28429c31d1aa88c421cfbaec40eec63921f12223b3c4c28a22f42964b47d852"
+}

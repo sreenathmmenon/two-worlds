@@ -1,0 +1,41 @@
+{
+  "name": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "gpu": "NVIDIA L4",
+  "precision": "torch.bfloat16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "thinking": false,
+  "sampling": false,
+  "condition": "three",
+  "batch": 12,
+  "limit": 12,
+  "mode": "short",
+  "demos": [
+    {
+      "role": "user",
+      "content": "Use only the given evidence. Figures are exact and populations are positive whole numbers. SUPPORTED means the claim must be true. CONTRADICTED means it must be false. INSUFFICIENT means either is possible. Check quantities, units and missing totals. Return exactly one label, without explanation.\nEvidence: In 2020, 49% of the visits were booked online. Earlier figures: In 2019, 33% of 200 visits were booked online.\nClaim: Between 2019 and 2020, the total number of visits that were booked online fell."
+    },
+    {
+      "role": "assistant",
+      "content": "INSUFFICIENT"
+    },
+    {
+      "role": "user",
+      "content": "Use only the given evidence. Figures are exact and populations are positive whole numbers. SUPPORTED means the claim must be true. CONTRADICTED means it must be false. INSUFFICIENT means either is possible. Check quantities, units and missing totals. Return exactly one label, without explanation.\nEvidence: Period,all seats,percent reserved\nApril,unreported,9%\nJanuary,unreported,50%\nClaim: The rate fell by 41 percentage points."
+    },
+    {
+      "role": "assistant",
+      "content": "SUPPORTED"
+    },
+    {
+      "role": "user",
+      "content": "Use only the given evidence. Figures are exact and populations are positive whole numbers. SUPPORTED means the claim must be true. CONTRADICTED means it must be false. INSUFFICIENT means either is possible. Check quantities, units and missing totals. Return exactly one label, without explanation.\nEvidence: Club of 239 people | likes jazz: 73 | likes folk: 61 | overlap allowed\nClaim: At least 62 people reported both jazz and folk."
+    },
+    {
+      "role": "assistant",
+      "content": "CONTRADICTED"
+    }
+  ],
+  "run_hash": "b69c875cf7d8a4b3820d65b6c2f52ab7436a923266f708603f5b5a10e5d6220d"
+}

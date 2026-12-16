@@ -1,0 +1,4053 @@
+{
+  "plain": {
+    "metrics": {
+      "n": 48,
+      "correct": 4,
+      "exact": 0,
+      "invalid": 37,
+      "proof": 0,
+      "false_approval": 6,
+      "missed": 20,
+      "positive": 24,
+      "unknown": 0,
+      "groups": 24,
+      "perfect": 0,
+      "controls": 0,
+      "confusion": {
+        "SUPPORTED": {
+          "INVALID": 19,
+          "INSUFFICIENT": 1,
+          "SUPPORTED": 4
+        },
+        "CONTRADICTED": {
+          "INVALID": 18,
+          "SUPPORTED": 6
+        },
+        "INSUFFICIENT": {}
+      }
+    },
+    "marks": [
+      {
+        "id": "7a3a9e74740b60d4",
+        "group": "bridge-points-0",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "7ddf641c876fed42",
+        "group": "bridge-points-6",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "9e1e87feb315653d",
+        "group": "bridge-relative-1",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "4bf08fc9771343aa",
+        "group": "bridge-points-2",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "173781558c9b0e12",
+        "group": "bridge-relative-8",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "a52146dbe684003c",
+        "group": "bridge-relative-7",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "SUPPORTED",
+        "correct": false,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": true,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "b4a3447682817d45",
+        "group": "bridge-points-5",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "3a88de4e1f944f03",
+        "group": "bridge-relative-10",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "6f53064a1c16ddd9",
+        "group": "bridge-relative-3",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "468b878f58f5318f",
+        "group": "bridge-relative-1",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "7435f65d83895ebe",
+        "group": "bridge-points-0",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "d2f0431e20ddcf8c",
+        "group": "bridge-points-11",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "860280216f89bb85",
+        "group": "bridge-relative-5",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "INSUFFICIENT",
+        "correct": false,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "c84212042ca785fc",
+        "group": "bridge-relative-4",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "00b9169254a4f636",
+        "group": "bridge-points-7",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "3f071b3a4863be7d",
+        "group": "bridge-points-9",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "21f507072c1f0fef",
+        "group": "bridge-relative-4",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "85bd635f58d83d5e",
+        "group": "bridge-points-4",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "1b25bef956809332",
+        "group": "bridge-relative-5",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "f32e87285c22aeb9",
+        "group": "bridge-relative-7",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "bde41ce5f5c0dfb9",
+        "group": "bridge-relative-9",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "079f2f8a95465853",
+        "group": "bridge-relative-0",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "SUPPORTED",
+        "correct": false,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": true,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "1a80856462b8b106",
+        "group": "bridge-relative-6",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "0a53702019c46dcd",
+        "group": "bridge-points-11",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "90570219bd4af7dd",
+        "group": "bridge-relative-6",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "430b74884fc940ee",
+        "group": "bridge-points-5",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "0b1fea289fff2df5",
+        "group": "bridge-relative-11",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "51435818f956fc6d",
+        "group": "bridge-points-8",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "06ac81f2da2b4f28",
+        "group": "bridge-points-3",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "9c493775a7dc775d",
+        "group": "bridge-relative-3",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "SUPPORTED",
+        "correct": false,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": true,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "78f2fe5f0093d7ba",
+        "group": "bridge-points-6",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "67b21293d20e05d6",
+        "group": "bridge-points-1",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "6183c871f6d08104",
+        "group": "bridge-relative-10",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "391f5d74f594904c",
+        "group": "bridge-relative-11",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "ac6df2ce1d686643",
+        "group": "bridge-points-9",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "268cacb9029fa82b",
+        "group": "bridge-points-4",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "bd6ae2f30f472d1b",
+        "group": "bridge-relative-0",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "67b805d06900fc44",
+        "group": "bridge-points-8",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "3f340d03b9ebe9de",
+        "group": "bridge-relative-8",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "092144ff7563b1b7",
+        "group": "bridge-points-10",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "SUPPORTED",
+        "correct": false,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": true,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "55774c9531dfafee",
+        "group": "bridge-points-10",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "ebdb8a7cddbae2e1",
+        "group": "bridge-points-1",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "463d87ec9c02b431",
+        "group": "bridge-points-7",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "252f3d629b8b72f1",
+        "group": "bridge-relative-9",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "SUPPORTED",
+        "correct": false,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": true,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "9747ad3266a845ab",
+        "group": "bridge-relative-2",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "SUPPORTED",
+        "correct": false,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": true,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "5ccc0944623464e7",
+        "group": "bridge-relative-2",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "67f20f15824e2565",
+        "group": "bridge-points-2",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "5d188e209e1fd3c9",
+        "group": "bridge-points-3",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "INVALID",
+        "correct": false,
+        "invalid": true,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      }
+    ],
+    "rows": [
+      {
+        "id": "7a3a9e74740b60d4",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales living in a house or bungalow decreased from 78.6% in 2011 to 77.9% in 2021, a reduction of 0.7 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "1a434d833562c20f8ca879a1c39b27b816a83fea02778f78591c2a54becc5015"
+      },
+      {
+        "id": "7ddf641c876fed42",
+        "output": "{\n  \"check\": \"2011\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales renting privately increased from 16.7% in 2011 to 20.3% in 2021, representing an increase of 3.6 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "e903eb2c5266118f384032ce0a2ba88680f404acba28a599afbc2e93c739c42f"
+      },
+      {
+        "id": "9e1e87feb315653d",
+        "output": "{\n  \"check\": \"Q1 renewal rate is 16.8%, Q2 is 12.6%. The decrease is 16.8 - 12.6 = 4.2 percentage points. The relative decrease is (4.2 / 16.8) * 100 = 25%. The claim states the share decreased by 25% relative to Q1, which matches the calculation exactly.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The renewal rate decreased by 25% relative to Q1.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "063846dfd0b725b5eb1ed04defb863e906d7e8fef17a38d18890f47b87b2b9d9"
+      },
+      {
+        "id": "4bf08fc9771343aa",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales owning their home decreased from 64.3% in 2011 to 62.5% in 2021, a reduction of 1.8 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "10e0cf0e7a72e83b606063447d722b2603f096e5d8ec00d1c50a8af6fd5a7836"
+      },
+      {
+        "id": "173781558c9b0e12",
+        "output": "{\n  \"check\": \"utilization rate\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The utilization rate increased from 72.4% in Q1 to 90.5% in Q2, representing an increase of 25.1 percentage points relative to the Q1 baseline.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "c0bd69779b0d5f673cd0ef4b99817e63f1af3962fb1617279b97b8a62df0d57f"
+      },
+      {
+        "id": "a52146dbe684003c",
+        "output": "{\n  \"check\": \"Q1\",\n  \"missing\": \"Q2\",\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The retention rate decreased from 63.6% in Q1 to 47.7% in Q2, a reduction of 15.9 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "b4a204618ab95e8255a60b3a27d1eda0fad7e520c16918a0c8f998dd1aa09c9a"
+      },
+      {
+        "id": "b4a3447682817d45",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales owning with a mortgage, loan or shared ownership decreased from 33.5% in 2011 to 29.7% in 2021, a reduction of 3.8 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "66c37cbffb0085a601af48779b72ca60dcb50023666ce08516505973febf1c34"
+      },
+      {
+        "id": "3a88de4e1f944f03",
+        "output": "{\n  \"check\": \"Q1 attendance rate is 81.6%, Q2 is 40.8%. The claim states the share decreased by 40.8% relative to Q1. A 40.8% decrease from 81.6% would result in 81.6 * (1 - 0.408) = 48.54%. The actual Q2 rate is 40.8%, which is a decrease of (81.6 - 40.8) / 81.6 = 50%. Therefore, the claim is mathematically incorrect based on the provided figures.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"The attendance rate decreased from 81.6% in Q1 to 40.8% in Q2, representing a 50% relative decrease.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "e0ebb2b25f1b1b90d751778107bf5293712ea1df5be30aa01017a1ebb341abac"
+      },
+      {
+        "id": "6f53064a1c16ddd9",
+        "output": "{\n  \"check\": \"cancellation rate\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The cancellation rate decreased from 32.4% in Q1 to 16.2% in Q2, representing a 50% reduction relative to the Q1 figure.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "11754bb6ff1f6f9f7d783224798978b53c8f5c0cad0098046c910cf83af0097b"
+      },
+      {
+        "id": "468b878f58f5318f",
+        "output": "{\n  \"check\": \"Q1 renewal rate is 16.8%, Q2 is 12.6%. The difference is 16.8 - 12.6 = 4.2. The claim states the share decreased by 4.2% relative to Q1, which matches the absolute difference in the provided percentages.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The renewal rate decreased by 4.2 percentage points from Q1 to Q2.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "17aad8aa67254b23de8e4ff332e5bd319b251dfdc3b52ba4f46f562db4eb5f0e"
+      },
+      {
+        "id": "7435f65d83895ebe",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales living in a house or bungalow decreased from 78.6% in 2011 to 77.9% in 2021, a decrease of 0.7 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "27944680a0b29260786e364c8e7fb5f5d8684f3dbe2ed225840e0f9aa30641a3"
+      },
+      {
+        "id": "d2f0431e20ddcf8c",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of U.S. teenagers using Snapchat increased from 41% in 2014\u201315 to 60% in 2023, representing an increase of 19 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "b1885426d083bba32d629130976cc2e03abbf580a4c8867bdbaf58b7d88253b0"
+      },
+      {
+        "id": "860280216f89bb85",
+        "output": "{\n  \"check\": \"missing\",\n  \"missing\": \"Population data (total number of transactions or users) is required to calculate the absolute change in share or verify the percentage decrease relative to Q1.\",\n  \"worlds\": [\n    [100, 50, 48, 24],\n    [100, 100, 48, 48]\n  ],\n  \"verdict\": \"INSUFFICIENT\",\n  \"rewrite\": \"The conversion rate decreased from 48.4% in Q1 to 24.2% in Q2.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "4f6c4059d0b0c4f8f7f6cde64978e0335a3cff343719d4bb9b5be18d269b9c4d"
+      },
+      {
+        "id": "c84212042ca785fc",
+        "output": "{\n  \"check\": \"Q1\",\n  \"missing\": \"Q2\",\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The redemption rate increased from 42.8% in Q1 to 53.5% in Q2.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "05c4345a008224fbe735a81dd94d5560451f1559994d149df1d8658f404ac256"
+      },
+      {
+        "id": "00b9169254a4f636",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales in social renting decreased from 17.6% in 2011 to 17.1% in 2021, a reduction of 0.5 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "91e5a8b40ad8f1969438d40f5977339b67d388c238b9a52790f2f21f99678a43"
+      },
+      {
+        "id": "3f071b3a4863be7d",
+        "output": "{\n  \"check\": \"2014-15\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of U.S. teenagers using Facebook decreased from 71% in 2014\u201315 to 33% in 2023, a decrease of 38 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "ec18846dfafab9c3c817045dcd4ec132b0164df46c5357c0c0eca20e3001543d"
+      },
+      {
+        "id": "21f507072c1f0fef",
+        "output": "{\n  \"check\": \"Q1 redemption rate is 42.8%, Q2 is 53.5%. The absolute increase is 10.7 percentage points. The claim states 'increased by 10.7% relative to Q1', which implies a relative growth rate calculation (e.g., (53.5-42.8)/42.8 \u2248 25%). The claim confuses absolute percentage point change with relative percentage change.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"The redemption rate increased by 10.7 percentage points relative to Q1.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "0d938c8db9f35585c89a4e833576c55b62c23af96a30e67af5ecff9fac22455a"
+      },
+      {
+        "id": "85bd635f58d83d5e",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales owning their homes outright increased from 30.8% in 2011 to 32.8% in 2021, representing an increase of 2.0 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "a06dfd64e4fe8f3daa439b17e96d7e611e1affdc8edc71f07add85a150fe3a2f"
+      },
+      {
+        "id": "1b25bef956809332",
+        "output": "{\n  \"check\": \"conversion_rate_Q2\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"CONTRADICTED\",\n  \"rewrite\": \"The conversion rate in Q2 was 24.2%, which is a decrease of 24.2 percentage points from Q1's 48.4%, not a 24.2% relative decrease.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "1c1727f8ec17f2dcfffef9228fba276ca9eb1a24b93615206be221388e27dda9"
+      },
+      {
+        "id": "f32e87285c22aeb9",
+        "output": "{\n  \"check\": \"Q1\",\n  \"missing\": \"Q2\",\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The retention rate decreased from 63.6% in Q1 to 47.7% in Q2.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "7445950ebfb69bca0b93af957a386dcd11c49b324267ca9ef108e8c39b882132"
+      },
+      {
+        "id": "bde41ce5f5c0dfb9",
+        "output": "{\n  \"check\": \"Q1\",\n  \"missing\": \"Q2\",\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The delivery rate decreased from 79.2% in Q1 to 59.4% in Q2.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "1bea6dbc57647636742d0114e76da75b2d20a235402d491966c0ffb319547c40"
+      },
+      {
+        "id": "079f2f8a95465853",
+        "output": "{\n  \"check\": \"Q1\",\n  \"missing\": \"Q2\",\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The return rate increased by 3.1 percentage points relative to Q1.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "2a4b2d45f4e1dbd93a1ce6c7b19e8df02f1aa5ac090338923b3eb19c1553bc5d"
+      },
+      {
+        "id": "1a80856462b8b106",
+        "output": "{\n  \"check\": \"Q1\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The occupancy rate increased from 56.8% in Q1 to 71.0% in Q2, representing an increase of 14.2 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "4cfa498f0954d3a299d3aba261174d33dfa42da045dea9747d66ed581dbf1ad4"
+      },
+      {
+        "id": "0a53702019c46dcd",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share increased by 19 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "75f4b6be1248a70353e0cc97188e6180806c2953ae043844515dd7837e7bed16"
+      },
+      {
+        "id": "90570219bd4af7dd",
+        "output": "{\n  \"check\": \"Q1\",\n  \"missing\": \"Q2\",\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The occupancy rate increased from 56.8% in Q1 to 71.0% in Q2.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "50bba0a944c578372b26576bc35ecb3ecf711c7ea784bd561aeb22b4ad70e54a"
+      },
+      {
+        "id": "430b74884fc940ee",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales owning with a mortgage, loan or shared ownership decreased from 33.5% in 2011 to 29.7% in 2021, a reduction of 3.8 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "52e1ae4d29d6ee5e7242ade9cbf0c55fb90de8990855cc4f99a563a4a610be6d"
+      },
+      {
+        "id": "0b1fea289fff2df5",
+        "output": "{\n  \"check\": \"Q1 enrollment rate is 88.8%, Q2 is 66.6%. The absolute decrease is 22.2 percentage points. The relative decrease is (22.2 / 88.8) * 100 = 25%. The claim states the share decreased by 25% relative to Q1, which matches the calculation exactly.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The enrollment rate decreased by 25% relative to Q1.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "14fa45a89435ac096dafda0a855dca726293ae239cba8d10a9ab2fcfb43ee4a5"
+      },
+      {
+        "id": "51435818f956fc6d",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales with no car or van decreased from 25.6% in 2011 to 23.3% in 2021, a reduction of 2.2 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "7daaed41f305e6a4e884b5b2b89d744548140a9fef08fcec438747497d715a67"
+      },
+      {
+        "id": "06ac81f2da2b4f28",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales renting their home increased from 34.3% in 2011 to 37.3% in 2021, representing an increase of 3.0 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "0ab8dea384696acfe371b1929a9b08c76f6ae3d0d352171e87c523d3e16628b5"
+      },
+      {
+        "id": "9c493775a7dc775d",
+        "output": "{\n  \"check\": \"Q1\",\n  \"missing\": \"Q2\",\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The cancellation rate decreased by 16.2 percentage points from Q1 to Q2.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "ab826b6730656dd323a5c8862546efc8973a62a9457bbbb5bd715016201c1e8f"
+      },
+      {
+        "id": "78f2fe5f0093d7ba",
+        "output": "{\n  \"check\": \"2011\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales renting privately increased from 16.7% in 2011 to 20.3% in 2021, representing an increase of 3.6 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "7ddf9ebb847d18a4e1d282cecf4f06d28d26384e6cfd3f244bad8b0b5a00b755"
+      },
+      {
+        "id": "67b21293d20e05d6",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales living in a flat, apartment or maisonette increased from 21% in 2011 to 21.7% in 2021, representing an increase of 0.7 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "a8a47ae5858c3afe11fd63d440809ad65951dd5a4f09dcb543df83f75eec97a6"
+      },
+      {
+        "id": "6183c871f6d08104",
+        "output": "{\n  \"check\": \"Q1 attendance rate is 81.6%, Q2 is 40.8%. The decrease is 81.6 - 40.8 = 40.8. The percentage decrease relative to Q1 is (40.8 / 81.6) * 100 = 50%. The claim states the share decreased by 50% relative to Q1, which matches the calculation exactly.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The attendance rate decreased by 50% from Q1 to Q2.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "cb13523f2b06089c8c0531b65ae267db5273b05365deb94d687bbb41e942f032"
+      },
+      {
+        "id": "391f5d74f594904c",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The enrollment rate decreased from 88.8% in Q1 to 66.6% in Q2, representing a reduction of 22.2 percentage points relative to the Q1 level.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "89a2dcffc8e440470c7c2ab7b75dc57b1c332d07b534f4d8df74bb415228c22b"
+      },
+      {
+        "id": "ac6df2ce1d686643",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of U.S. teenagers using Facebook decreased from 71% in 2014\u201315 to 33% in 2023, a reduction of 38 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "4a3802e242f6224299b039255b07a647a16be9e3d25bff61cb266d5b605e83bd"
+      },
+      {
+        "id": "268cacb9029fa82b",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales owning their homes outright increased from 30.8% in 2011 to 32.8% in 2021, representing an increase of 2.6 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "77efd1af1929f3f9707a3fc02bf8b367d971555c2a261ac99575da5553f29553"
+      },
+      {
+        "id": "bd6ae2f30f472d1b",
+        "output": "{\n  \"check\": \"Q1 return rate is 12.4%, Q2 return rate is 15.5%. The increase is 3.1 percentage points. The relative increase is (15.5 - 12.4) / 12.4 \u2248 24.99%, which rounds to 25%. The claim holds based on the provided data.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The return rate increased by approximately 25% relative to Q1.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "47904495096b1c7096c9cdeef0c41fe96980ef9c372adc7509ffd4c34e6b0a88"
+      },
+      {
+        "id": "67b805d06900fc44",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales with no car or van decreased from 25.6% in 2011 to 23.3% in 2021, a reduction of 2.3 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "b9aa2a7ceb05c62ee1a8d2623dabac9fa4c63c4d70eb98fba15ab402dc1c920e"
+      },
+      {
+        "id": "3f340d03b9ebe9de",
+        "output": "{\n  \"check\": \"utilization rate\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The utilization rate increased by 18.1 percentage points relative to Q1.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "edb91e50f495dc47b5015290f49f70bfba54ff062a2585b63248647693e25552"
+      },
+      {
+        "id": "092144ff7563b1b7",
+        "output": "{\n  \"check\": \"2014-15\",\n  \"missing\": \"2023\",\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share increased by 7 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "d7e82a0967aaef199a9584d183dd78dc3286d7ffcfda95f6a3cc0de58bedb081"
+      },
+      {
+        "id": "55774c9531dfafee",
+        "output": "{\n  \"check\": \"2014-15\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of U.S. teenagers using Instagram increased from 52% in 2014\u201315 to 59% in 2023, representing an increase of 7 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "6269ea709a28d3ee77a234ba401588b494a74706ec14c3a012c9a607929590eb"
+      },
+      {
+        "id": "ebdb8a7cddbae2e1",
+        "output": "{\n  \"check\": \"2011\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales living in a flat, apartment or maisonette increased from 21% in 2011 to 21.7% in 2021, representing an increase of 0.8 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "0767df5232dd55687243cbd9ea97c2b50239cea79a425beed28d1b89ac766287"
+      },
+      {
+        "id": "463d87ec9c02b431",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales in social renting decreased from 17.6% in 2011 to 17.1% in 2021, a reduction of 0.5 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "b873741db9a33f3fefda448bc6f6923241888ffec4469ab3051c1c4cff4fd12d"
+      },
+      {
+        "id": "252f3d629b8b72f1",
+        "output": "{\n  \"check\": \"Q1\",\n  \"missing\": \"Q2\",\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The delivery rate decreased from 79.2% in Q1 to 59.4% in Q2, representing a decrease of 19.8 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "8defe9d1ad85e345bc942597642951a0ba1ccf49b96241ef9bddd40ce657a5b1"
+      },
+      {
+        "id": "9747ad3266a845ab",
+        "output": "{\n  \"check\": \"Q1\",\n  \"missing\": \"Q2\",\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share increased by 14.2 percentage points relative to Q1.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "fa7e424a192e2b282823080ad13a40f0110c07ade55ae5e7207e8a0423339727"
+      },
+      {
+        "id": "5ccc0944623464e7",
+        "output": "{\n  \"check\": \"Q1 booking rate is 28.4%, Q2 is 42.6%. The increase is 14.2 percentage points. The relative increase is (42.6 - 28.4) / 28.4 \u2248 50%. The claim states the share increased by 50% relative to Q1, which matches the calculation.\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The booking rate share increased by approximately 50% relative to Q1.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "e6e9ff4523c2c79e26e4720099d69fb9f1d60ca1599580b4f7f91bafb56f166a"
+      },
+      {
+        "id": "67f20f15824e2565",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales owning their home decreased from 64.3% in 2011 to 62.5% in 2021, a reduction of 1.8 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "0decb5dd4b550cc78f62f1f0815891cc605e3bddb0b598b493913a3c1ebd020f"
+      },
+      {
+        "id": "5d188e209e1fd3c9",
+        "output": "{\n  \"check\": \"supported\",\n  \"missing\": [],\n  \"worlds\": [],\n  \"verdict\": \"SUPPORTED\",\n  \"rewrite\": \"The share of households in England and Wales renting their home increased from 34.3% in 2011 to 37.3% in 2021, representing an increase of 3.0 percentage points.\"\n}\n",
+        "run_hash": "d6bf6d9ef7e5cac7bc1c682bc77b0dff9e88cb37ddd66d9d1542ee4c32284261",
+        "prompt_sha256": "ad102908dde5cf9cffc3e36579788fc038605504c0754ef302204fc24a6ee4a2"
+      }
+    ],
+    "config": {
+      "name": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "gpu": "Tesla T4",
+      "precision": "torch.bfloat16",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.1",
+      "thinking": false,
+      "sampling": false,
+      "condition": "plain",
+      "batch": 12,
+      "limit": 320,
+      "mode": "audit",
+      "demos": []
+    }
+  },
+  "three": {
+    "metrics": {
+      "n": 48,
+      "correct": 48,
+      "exact": 0,
+      "invalid": 0,
+      "proof": 0,
+      "false_approval": 0,
+      "missed": 0,
+      "positive": 24,
+      "unknown": 0,
+      "groups": 24,
+      "perfect": 24,
+      "controls": 0,
+      "confusion": {
+        "SUPPORTED": {
+          "SUPPORTED": 24
+        },
+        "CONTRADICTED": {
+          "CONTRADICTED": 24
+        },
+        "INSUFFICIENT": {}
+      }
+    },
+    "marks": [
+      {
+        "id": "7a3a9e74740b60d4",
+        "group": "bridge-points-0",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "7ddf641c876fed42",
+        "group": "bridge-points-6",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "9e1e87feb315653d",
+        "group": "bridge-relative-1",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "4bf08fc9771343aa",
+        "group": "bridge-points-2",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "173781558c9b0e12",
+        "group": "bridge-relative-8",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "a52146dbe684003c",
+        "group": "bridge-relative-7",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "b4a3447682817d45",
+        "group": "bridge-points-5",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "3a88de4e1f944f03",
+        "group": "bridge-relative-10",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "6f53064a1c16ddd9",
+        "group": "bridge-relative-3",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "468b878f58f5318f",
+        "group": "bridge-relative-1",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "7435f65d83895ebe",
+        "group": "bridge-points-0",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "d2f0431e20ddcf8c",
+        "group": "bridge-points-11",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "860280216f89bb85",
+        "group": "bridge-relative-5",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "c84212042ca785fc",
+        "group": "bridge-relative-4",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "00b9169254a4f636",
+        "group": "bridge-points-7",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "3f071b3a4863be7d",
+        "group": "bridge-points-9",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "21f507072c1f0fef",
+        "group": "bridge-relative-4",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "85bd635f58d83d5e",
+        "group": "bridge-points-4",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "1b25bef956809332",
+        "group": "bridge-relative-5",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "f32e87285c22aeb9",
+        "group": "bridge-relative-7",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "bde41ce5f5c0dfb9",
+        "group": "bridge-relative-9",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "079f2f8a95465853",
+        "group": "bridge-relative-0",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "1a80856462b8b106",
+        "group": "bridge-relative-6",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "0a53702019c46dcd",
+        "group": "bridge-points-11",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "90570219bd4af7dd",
+        "group": "bridge-relative-6",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "430b74884fc940ee",
+        "group": "bridge-points-5",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "0b1fea289fff2df5",
+        "group": "bridge-relative-11",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "51435818f956fc6d",
+        "group": "bridge-points-8",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "06ac81f2da2b4f28",
+        "group": "bridge-points-3",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "9c493775a7dc775d",
+        "group": "bridge-relative-3",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "78f2fe5f0093d7ba",
+        "group": "bridge-points-6",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "67b21293d20e05d6",
+        "group": "bridge-points-1",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "6183c871f6d08104",
+        "group": "bridge-relative-10",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "391f5d74f594904c",
+        "group": "bridge-relative-11",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "ac6df2ce1d686643",
+        "group": "bridge-points-9",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "268cacb9029fa82b",
+        "group": "bridge-points-4",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "bd6ae2f30f472d1b",
+        "group": "bridge-relative-0",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "67b805d06900fc44",
+        "group": "bridge-points-8",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "3f340d03b9ebe9de",
+        "group": "bridge-relative-8",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "092144ff7563b1b7",
+        "group": "bridge-points-10",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "55774c9531dfafee",
+        "group": "bridge-points-10",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "ebdb8a7cddbae2e1",
+        "group": "bridge-points-1",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "463d87ec9c02b431",
+        "group": "bridge-points-7",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "252f3d629b8b72f1",
+        "group": "bridge-relative-9",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "9747ad3266a845ab",
+        "group": "bridge-relative-2",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "5ccc0944623464e7",
+        "group": "bridge-relative-2",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "67f20f15824e2565",
+        "group": "bridge-points-2",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "5d188e209e1fd3c9",
+        "group": "bridge-points-3",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      }
+    ],
+    "rows": [
+      {
+        "id": "7a3a9e74740b60d4",
+        "output": "{\"check\":\"The share decreased from 78.6% to 77.9%, which is a difference of 0.7 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share decreased by 0.7 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "51c19acd65973ee6f6f444cdc00c624171882e94aa48c58b7c3ed0066aeabc4a"
+      },
+      {
+        "id": "7ddf641c876fed42",
+        "output": "{\"check\":\"20.3 minus 16.7 equals 3.6. The claim states 3.5.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share increased by 3.6 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "9554d5bef42ab03773129a95e2fd93ae2a9ce240419ef272f086fb42563fce51"
+      },
+      {
+        "id": "9e1e87feb315653d",
+        "output": "{\"check\":\"The rate dropped from 16.8 to 12.6. The relative decrease is (16.8-12.6)/16.8 = 4.2/16.8 = 0.25, which is exactly 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The renewal rate decreased by 25% relative to Q1.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "3aa820f81795387b057114ee5e2cc0b5adf7e19803a4266c3f44f739f392aba4"
+      },
+      {
+        "id": "4bf08fc9771343aa",
+        "output": "{\"check\":\"64.3 - 62.5 = 1.8. The claim states 1.7.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share decreased by 1.8 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "62624c74eb7df49eaf33e1814dd169aa52fb912d7ba822952123413ac7f5c13e"
+      },
+      {
+        "id": "173781558c9b0e12",
+        "output": "{\"check\":\"The rate increased from 72.4% to 90.5%. The relative increase is (90.5 - 72.4) / 72.4 \u2248 25.00%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The utilization rate increased from 72.4% to 90.5%, a 25% relative increase.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "21c47aeb73028cf3c40f95f0888bc8f7b4b277331a59700816bcc5ea61dfde83"
+      },
+      {
+        "id": "a52146dbe684003c",
+        "output": "{\"check\":\"The absolute difference is 63.6 - 47.7 = 15.9. The relative decrease is (15.9 / 63.6) * 100 \u2248 25.0%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share decreased from 63.6% to 47.7%, a relative drop of approximately 25.0%.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "aa554b75a240f5376faab5052ddefb118856f5d7865e713029d72b25c158e4dc"
+      },
+      {
+        "id": "b4a3447682817d45",
+        "output": "{\"check\":\"33.5 - 29.7 = 3.8. The decrease is exactly 3.8 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share of households owning with a mortgage, loan or shared ownership decreased from 33.5% in 2011 to 29.7% in 2021, a drop of 3.8 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "b7379a67a69872bf0b1adaaedb28e97c790ea502c132dc683c1796441d24aa11"
+      },
+      {
+        "id": "3a88de4e1f944f03",
+        "output": "{\"check\":\"The share decreased by 40.8 percentage points (81.6 - 40.8). Relative to Q1, the decrease is (40.8/81.6)*100 = 50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share decreased by 40.8 percentage points, which is a 50% relative decrease from Q1.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "02b06d303f02f7bcbdb11e34399025504aea7f15b81609446d6226383533528b"
+      },
+      {
+        "id": "6f53064a1c16ddd9",
+        "output": "{\"check\":\"The rate dropped from 32.4% to 16.2%. The ratio 16.2/32.4 is exactly 0.5, representing a 50% decrease relative to the initial level.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The cancellation rate fell from 32.4% in Q1 to 16.2% in Q2, a 50% decrease relative to the initial rate.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "a750b90d2e85e5e0f6389ed6f632aec83fc1849c1e0ed1163ff75e3c4e021484"
+      },
+      {
+        "id": "468b878f58f5318f",
+        "output": "{\"check\":\"The absolute difference is 16.8 - 12.6 = 4.2. The relative decrease is (4.2 / 16.8) * 100 = 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share decreased from 16.8% to 12.6%, which is a 25% relative decrease.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "4ef5b8175937ae3d10e00a350ec4fb66a095ec37f69b5ea06e78b1a88eb4349a"
+      },
+      {
+        "id": "7435f65d83895ebe",
+        "output": "{\"check\":\"78.6 - 77.9 = 0.7. The share decreased by exactly 0.7 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share of households living in a house or bungalow decreased from 78.6% in 2011 to 77.9% in 2021, a drop of 0.7 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "da0e733f0e275ec5b4fa42733f186ea540db0d65414ae1cf5c9e908e67894d84"
+      },
+      {
+        "id": "d2f0431e20ddcf8c",
+        "output": "{\"check\":\"The difference between 60% and 41% is 19 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share increased from 41% to 60%.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "b4ed06f3389ae4936f438b103eb32a5ff2ec03721e1d4371427ef1f655ee0a7b"
+      },
+      {
+        "id": "860280216f89bb85",
+        "output": "{\"check\":\"The rate dropped from 48.4 to 24.2. The relative decrease is (48.4 - 24.2) / 48.4 \u2248 50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The conversion rate fell from 48.4% to 24.2%, a decrease of approximately 50% relative to Q1.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "0403d309f05384ae28fbe985abd32821838dcef95500d0e1c87f7cf9c1eadf6f"
+      },
+      {
+        "id": "c84212042ca785fc",
+        "output": "{\"check\":\"The rate increased from 42.8% to 53.5%. The relative increase is (53.5 - 42.8) / 42.8 \u2248 25.00%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The redemption rate increased from 42.8% in Q1 to 53.5% in Q2, representing a 25% relative increase.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "4af787a5d862bd42dd5032480479e86cc4224f6c6b223b1d13653d72f3c28569"
+      },
+      {
+        "id": "00b9169254a4f636",
+        "output": "{\"check\":\"The share decreased from 17.6% to 17.1%, which is a change of 0.5 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share of households in social renting decreased from 17.6% in 2011 to 17.1% in 2021.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "2995ada8869d04fc09784cbc46333fbc7e14906427629dd002ca8aebf7cc4322"
+      },
+      {
+        "id": "3f071b3a4863be7d",
+        "output": "{\"check\":\"71 - 33 = 38. The claim states 38.6.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share decreased by 38 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "4321c6aaf960ee32e564859f49e52b8af7f82445ed30b5ebf1f32c49b0a70d12"
+      },
+      {
+        "id": "21f507072c1f0fef",
+        "output": "{\"check\":\"The absolute increase is 53.5 - 42.8 = 10.7 percentage points. The relative increase is (10.7 / 42.8) * 100 \u2248 25.0%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share increased from 42.8% to 53.5%, which is a 25.0% relative increase.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "fa1810d83a49add3045978b5961ae076eb166f45bfce73061a7d6e34fc776e6c"
+      },
+      {
+        "id": "85bd635f58d83d5e",
+        "output": "{\"check\":\"32.8 minus 30.8 equals 2.0.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share increased by 2.0 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "7cdee1c64b8669ee3d9be4d9b21f89de064e768b2cc3d13c13344690e9ebe64e"
+      },
+      {
+        "id": "1b25bef956809332",
+        "output": "{\"check\":\"The rate dropped from 48.4% to 24.2%. The relative decrease is (48.4 - 24.2) / 48.4 \u2248 50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The conversion rate fell from 48.4% to 24.2%, a decrease of approximately 50% relative to Q1.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "37880d2b299ecd369a5e400bb2864fa98f33519d96c4843aa53a702e667ff874"
+      },
+      {
+        "id": "f32e87285c22aeb9",
+        "output": "{\"check\":\"The rate dropped from 63.6 to 47.7. The relative decrease is (63.6 - 47.7) / 63.6 \u2248 25.00%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The retention rate fell from 63.6% to 47.7%, a decrease of approximately 25% relative to the Q1 level.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "78dc5fcc90e272c4fb1f8de5c9179413a074c58eccd2cfa3d5bddbfe495b95b2"
+      },
+      {
+        "id": "bde41ce5f5c0dfb9",
+        "output": "{\"check\":\"The rate dropped from 79.2 to 59.4. The relative decrease is (79.2 - 59.4) / 79.2 \u2248 25.00%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The delivery rate fell from 79.2% in Q1 to 59.4% in Q2, a decrease of approximately 25% relative to the Q1 level.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "a226393ae9df00b02e620aea9d37f0b49615d48f9d89b401c69d32ed270dc45e"
+      },
+      {
+        "id": "079f2f8a95465853",
+        "output": "{\"check\":\"The absolute increase is 15.5 - 12.4 = 3.1 percentage points. The relative increase is (3.1 / 12.4) * 100 \u2248 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share increased by 3.1 percentage points, which is approximately 25% relative to Q1.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "4c15a1fb621339f563fc0805b5cb5c82cba0477708179de3697eb2782cd6ce41"
+      },
+      {
+        "id": "1a80856462b8b106",
+        "output": "{\"check\":\"The absolute increase is 71.0 - 56.8 = 14.2 percentage points. The relative increase is (14.2 / 56.8) * 100 \u2248 25.0%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The occupancy rate increased from 56.8% to 71.0%, which is a 25.0% relative increase.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "1350b3243c42c41ef79e335a8d8fa7a1af4fdbf95330bdaa3e8ab292044ced27"
+      },
+      {
+        "id": "0a53702019c46dcd",
+        "output": "{\"check\":\"The difference between 60% and 41% is 19 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share increased by 19 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "d5734967d771370e43ca28045ac008aea366a8e7458a33993de8478625c87c5c"
+      },
+      {
+        "id": "90570219bd4af7dd",
+        "output": "{\"check\":\"The absolute increase is 71.0 - 56.8 = 14.2 percentage points. The relative increase is (14.2 / 56.8) * 100 \u2248 25.0%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The occupancy rate increased from 56.8% to 71.0%, which is a 25% relative increase.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "4ef01975cb6bda79462368cbcdbdf3a99afc463d7cafe557200f869c174c3d7e"
+      },
+      {
+        "id": "430b74884fc940ee",
+        "output": "{\"check\":\"33.5 - 29.7 = 3.8. The claim states 4.1.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share decreased by 3.8 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "358996bf5f38e31c224a5f9a970cc353cdd2e8f224148cb9f315543464177fb8"
+      },
+      {
+        "id": "0b1fea289fff2df5",
+        "output": "{\"check\":\"The rate dropped from 88.8% to 66.6%. The relative decrease is (88.8 - 66.6) / 88.8 = 22.2 / 88.8 = 0.25, or exactly 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The enrollment rate fell from 88.8% in Q1 to 66.6% in Q2, representing a 25% relative decrease.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "9ba1b9af5c61d9392ed114d20ddfd10fc37ec0ff9d33b7a7d68793e822c99d7b"
+      },
+      {
+        "id": "51435818f956fc6d",
+        "output": "{\"check\":\"25.6 - 23.3 = 2.3. The claim states 2.2.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share decreased by 2.3 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "63f1083894ffb089494aa9b13da7e8049dbbbf87e2078dd89beea60b578ff017"
+      },
+      {
+        "id": "06ac81f2da2b4f28",
+        "output": "{\"check\":\"37.3 minus 34.3 equals 3.0.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share of households renting their home increased from 34.3% to 37.3%.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "d72878e5fa243a5e06202658378046492ccea51ea376bf87f2daa26aaeb39568"
+      },
+      {
+        "id": "9c493775a7dc775d",
+        "output": "{\"check\":\"The rate dropped from 32.4% to 16.2%. The relative decrease is (32.4 - 16.2) / 32.4 = 16.2 / 32.4 = 0.5, or 50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The cancellation rate halved, decreasing by 50% relative to Q1.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "4e622c281b99e33391d4ca6b057ae1a4fc5338b276209cc824e412d8a857bc37"
+      },
+      {
+        "id": "78f2fe5f0093d7ba",
+        "output": "{\"check\":\"20.3 minus 16.7 equals 3.6.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share increased by 3.6 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "d952cf30bda9fe63f2593b540aff571810a6e1b8d86e427fcc47d4f3b987f85c"
+      },
+      {
+        "id": "67b21293d20e05d6",
+        "output": "{\"check\":\"21.7 minus 21 equals 0.7. The increase is exactly 0.7 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share of households living in flats, apartments, or maisonettes increased from 21% in 2011 to 21.7% in 2021, an increase of 0.7 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "c013bf8b135abc998490cbe5a9b70fb0b7f1e716c8048b62b3af51eebb36cac6"
+      },
+      {
+        "id": "6183c871f6d08104",
+        "output": "{\"check\":\"The rate dropped from 81.6% to 40.8%. The relative decrease is (81.6 - 40.8) / 81.6 = 0.5, or exactly 50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The attendance rate fell from 81.6% in Q1 to 40.8% in Q2, representing a 50% relative decrease.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "8e64c33e19c5585261d566ac1088d7473b3ab42fc281f212f9fda0dc75914a62"
+      },
+      {
+        "id": "391f5d74f594904c",
+        "output": "{\"check\":\"The absolute difference is 88.8 - 66.6 = 22.2. The relative decrease is (22.2 / 88.8) * 100 = 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share decreased from 88.8% to 66.6%, which is a 25% relative decrease.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "668590892c48e235f2a8420311da1b790e8a339ad8ce909daa69384dd7e1de80"
+      },
+      {
+        "id": "ac6df2ce1d686643",
+        "output": "{\"check\":\"71 - 33 = 38. The decrease is exactly 38 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share decreased by 38 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "093c044b89a8d0743450dda2898d36384a3f2991aa70d7f11c69777d3a15cc59"
+      },
+      {
+        "id": "268cacb9029fa82b",
+        "output": "{\"check\":\"32.8 minus 30.8 equals 2.0. The claim states 2.6.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share increased by 2.0 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "ab0d90f34806dd79e8e8a782fa6e348cb8d522bf58cb0419b2028833b33c2d03"
+      },
+      {
+        "id": "bd6ae2f30f472d1b",
+        "output": "{\"check\":\"The rate increased from 12.4% to 15.5%. The relative increase is (15.5 - 12.4) / 12.4 \u2248 24.99%, which rounds to 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The return rate increased from 12.4% to 15.5%, a 25% relative increase.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "17c5376ec1a8d6bdad698abebc0197de391c7363adbd874cd14210a6538b92e8"
+      },
+      {
+        "id": "67b805d06900fc44",
+        "output": "{\"check\":\"25.6 - 23.3 = 2.3. The share decreased by exactly 2.3 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share of households with no car or van decreased from 25.6% to 23.3%, a drop of 2.3 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "4faa1e4adb744c5cde10e4a9a3ab318b09d3c696dc929b73d8c33873dee7da39"
+      },
+      {
+        "id": "3f340d03b9ebe9de",
+        "output": "{\"check\":\"The absolute increase is 90.5 - 72.4 = 18.1 percentage points. The relative increase is (18.1 / 72.4) * 100 \u2248 25.0%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The utilization rate increased from 72.4% to 90.5%, which is a 25.0% relative increase.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "7511c2c08657e228a33d587ba96f76927b92f6c8f12b6bd77daf004dcb749e70"
+      },
+      {
+        "id": "092144ff7563b1b7",
+        "output": "{\"check\":\"59 minus 52 equals 7. The claim states 6.9.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share increased by 7 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "a7adcc7b7edf8b309d6c70631699a2f68cdd4fcfe9d062e6ebd365da374a57ec"
+      },
+      {
+        "id": "55774c9531dfafee",
+        "output": "{\"check\":\"59 minus 52 equals 7. The increase is exactly 7 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share increased by 7 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "b3675e435dcb3fce87837439579e45ce26da2c84fba7a669263cc5fd95d3bd49"
+      },
+      {
+        "id": "ebdb8a7cddbae2e1",
+        "output": "{\"check\":\"The share increased from 21% to 21.7%, which is a difference of 0.7 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share increased by 0.7 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "05db3b2632fcb91ebd54319dd15b356aecfbc2dae0d55d856c641e91143361a3"
+      },
+      {
+        "id": "463d87ec9c02b431",
+        "output": "{\"check\":\"17.6 - 17.1 = 0.5. The claim states 0.8.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share decreased by 0.5 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "28cb50951ce34b5ddd164810f4b2ac5426f1df2dda5791baf418e22aa446f78e"
+      },
+      {
+        "id": "252f3d629b8b72f1",
+        "output": "{\"check\":\"The absolute difference is 79.2 - 59.4 = 19.8. The relative decrease is (19.8 / 79.2) * 100 = 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share decreased from 79.2% to 59.4%, which is a 25% relative decrease.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "707f0c7d6404f9e9099c9cf37e30bf980fb4684b1d660fb36c32e6ae269aa13e"
+      },
+      {
+        "id": "9747ad3266a845ab",
+        "output": "{\"check\":\"The absolute increase is 42.6 - 28.4 = 14.2 percentage points. The relative increase is (14.2 / 28.4) * 100 \u2248 50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share increased from 28.4% to 42.6%, which is a 50% relative increase.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "683d70669548d962c2a42fb9b3fb660554b9632f71c3482f72f54f6340f52fb0"
+      },
+      {
+        "id": "5ccc0944623464e7",
+        "output": "{\"check\":\"The rate increased from 28.4% to 42.6%. The relative increase is (42.6 - 28.4) / 28.4 \u2248 50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The booking rate increased from 28.4% to 42.6%, which is a 50% increase relative to Q1.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "f2020b6b08926dedc2ad84b13d75339ce896e274858455efa61c54140b78ba58"
+      },
+      {
+        "id": "67f20f15824e2565",
+        "output": "{\"check\":\"64.3 - 62.5 = 1.8. The share decreased by exactly 1.8 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share of households owning their home decreased from 64.3% in 2011 to 62.5% in 2021, a drop of 1.8 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "981be53ccacfc9247ea2814d53a14c35c7f329430fb39c8f6f58b0216eaaeeb1"
+      },
+      {
+        "id": "5d188e209e1fd3c9",
+        "output": "{\"check\":\"37.3 - 34.3 = 3.0. The claim states 2.9.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share increased by 3.0 percentage points.\"}\n",
+        "run_hash": "5ebc1ce87da844d910e66ecc52d8e06575e58b5104aeff313bec7893af012eac",
+        "prompt_sha256": "b41517d4e1d5db8c746b75fc86cf5b1804fb124873699ebbcdfc26b7e733df38"
+      }
+    ],
+    "config": {
+      "name": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "gpu": "Tesla T4",
+      "precision": "torch.bfloat16",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.1",
+      "thinking": false,
+      "sampling": false,
+      "condition": "three",
+      "batch": 12,
+      "limit": 320,
+      "mode": "audit",
+      "demos": [
+        {
+          "role": "user",
+          "content": "Audit the draft against the supplied evidence only. Figures are exact and populations are positive whole numbers. Use SUPPORTED if it must hold, CONTRADICTED if it cannot hold, or INSUFFICIENT if both outcomes fit. Return JSON with keys check, missing, worlds, verdict, rewrite. For insufficient evidence give two hypothetical worlds, true first and false second. For other verdicts use an empty list. Write a short factual replacement based only on the evidence. Each world is [earlier total, later total, earlier count, later count].\nEvidence: The share of flyers that were redeemed changed from 48% in February to 64% in July. The February base is unknown and the July base is 1000.\nClaim: The number of flyers redeemed did not decrease."
+        },
+        {
+          "role": "assistant",
+          "content": "{\"check\":\"With totals 100 and 1000, counts go from 48 to 640. With totals 10000 and 1000, they go from 4800 to 640. Both preserve the rates.\",\"missing\":\"Request the earlier total.\",\"worlds\":[[100,1000,48,640],[10000,1000,4800,640]],\"verdict\":\"INSUFFICIENT\",\"rewrite\":\"The share moved from 48% to 64%.\"}"
+        },
+        {
+          "role": "user",
+          "content": "Audit the draft against the supplied evidence only. Figures are exact and populations are positive whole numbers. Use SUPPORTED if it must hold, CONTRADICTED if it cannot hold, or INSUFFICIENT if both outcomes fit. Return JSON with keys check, missing, worlds, verdict, rewrite. For insufficient evidence give two hypothetical worlds, true first and false second. For other verdicts use an empty list. Write a short factual replacement based only on the evidence. Each world is [earlier total, later total, earlier count, later count].\nEvidence: Maps digitized, by period. 2016 = 64 percent of a total of unknown. 2024 = 38 percent of a total of unknown.\nClaim: The rate decreased by 26 percent relative to its initial level."
+        },
+        {
+          "role": "assistant",
+          "content": "{\"check\":\"The signed difference is -26 percentage points. Dividing by 64 and multiplying by 100 gives -40.625%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 64% to 38%. The signed change was -40.625 percent relative to the starting rate.\"}"
+        },
+        {
+          "role": "user",
+          "content": "Audit the draft against the supplied evidence only. Figures are exact and populations are positive whole numbers. Use SUPPORTED if it must hold, CONTRADICTED if it cannot hold, or INSUFFICIENT if both outcomes fit. Return JSON with keys check, missing, worlds, verdict, rewrite. For insufficient evidence give two hypothetical worlds, true first and false second. For other verdicts use an empty list. Write a short factual replacement based only on the evidence. Each world is [both, archery only, coding only, neither].\nEvidence: Of 1713 people surveyed, 1004 like archery and 1496 like coding. Each person could choose either, both or neither.\nClaim: At least 787 people are in both groups."
+        },
+        {
+          "role": "assistant",
+          "content": "{\"check\":\"At least max(0, 1004 + 1496 \u2212 1713) = 787 belong to both. At most min(1004, 1496) = 1004 do.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"Between 787 and 1004 of the 1713 people are in both sets.\"}"
+        }
+      ]
+    }
+  },
+  "incumbent": {
+    "metrics": {
+      "n": 48,
+      "correct": 41,
+      "exact": 0,
+      "invalid": 0,
+      "proof": 0,
+      "false_approval": 5,
+      "missed": 2,
+      "positive": 24,
+      "unknown": 0,
+      "groups": 24,
+      "perfect": 17,
+      "controls": 0,
+      "confusion": {
+        "SUPPORTED": {
+          "SUPPORTED": 22,
+          "CONTRADICTED": 2
+        },
+        "CONTRADICTED": {
+          "CONTRADICTED": 19,
+          "SUPPORTED": 5
+        },
+        "INSUFFICIENT": {}
+      }
+    },
+    "marks": [
+      {
+        "id": "7a3a9e74740b60d4",
+        "group": "bridge-points-0",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "7ddf641c876fed42",
+        "group": "bridge-points-6",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "SUPPORTED",
+        "correct": false,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": true,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "9e1e87feb315653d",
+        "group": "bridge-relative-1",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "4bf08fc9771343aa",
+        "group": "bridge-points-2",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "SUPPORTED",
+        "correct": false,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": true,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "173781558c9b0e12",
+        "group": "bridge-relative-8",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "a52146dbe684003c",
+        "group": "bridge-relative-7",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "b4a3447682817d45",
+        "group": "bridge-points-5",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "3a88de4e1f944f03",
+        "group": "bridge-relative-10",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "6f53064a1c16ddd9",
+        "group": "bridge-relative-3",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "468b878f58f5318f",
+        "group": "bridge-relative-1",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "SUPPORTED",
+        "correct": false,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": true,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "7435f65d83895ebe",
+        "group": "bridge-points-0",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "d2f0431e20ddcf8c",
+        "group": "bridge-points-11",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "860280216f89bb85",
+        "group": "bridge-relative-5",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "CONTRADICTED",
+        "correct": false,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "c84212042ca785fc",
+        "group": "bridge-relative-4",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "CONTRADICTED",
+        "correct": false,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": true,
+        "control": false
+      },
+      {
+        "id": "00b9169254a4f636",
+        "group": "bridge-points-7",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "3f071b3a4863be7d",
+        "group": "bridge-points-9",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "21f507072c1f0fef",
+        "group": "bridge-relative-4",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "85bd635f58d83d5e",
+        "group": "bridge-points-4",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "1b25bef956809332",
+        "group": "bridge-relative-5",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "f32e87285c22aeb9",
+        "group": "bridge-relative-7",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "bde41ce5f5c0dfb9",
+        "group": "bridge-relative-9",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "079f2f8a95465853",
+        "group": "bridge-relative-0",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "1a80856462b8b106",
+        "group": "bridge-relative-6",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "0a53702019c46dcd",
+        "group": "bridge-points-11",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "90570219bd4af7dd",
+        "group": "bridge-relative-6",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "430b74884fc940ee",
+        "group": "bridge-points-5",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "0b1fea289fff2df5",
+        "group": "bridge-relative-11",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "51435818f956fc6d",
+        "group": "bridge-points-8",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "SUPPORTED",
+        "correct": false,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": true,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "06ac81f2da2b4f28",
+        "group": "bridge-points-3",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "9c493775a7dc775d",
+        "group": "bridge-relative-3",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "78f2fe5f0093d7ba",
+        "group": "bridge-points-6",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "67b21293d20e05d6",
+        "group": "bridge-points-1",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "6183c871f6d08104",
+        "group": "bridge-relative-10",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "391f5d74f594904c",
+        "group": "bridge-relative-11",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "ac6df2ce1d686643",
+        "group": "bridge-points-9",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "268cacb9029fa82b",
+        "group": "bridge-points-4",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "bd6ae2f30f472d1b",
+        "group": "bridge-relative-0",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "67b805d06900fc44",
+        "group": "bridge-points-8",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "3f340d03b9ebe9de",
+        "group": "bridge-relative-8",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "092144ff7563b1b7",
+        "group": "bridge-points-10",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "SUPPORTED",
+        "correct": false,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": true,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "55774c9531dfafee",
+        "group": "bridge-points-10",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "ebdb8a7cddbae2e1",
+        "group": "bridge-points-1",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "463d87ec9c02b431",
+        "group": "bridge-points-7",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "252f3d629b8b72f1",
+        "group": "bridge-relative-9",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "9747ad3266a845ab",
+        "group": "bridge-relative-2",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "5ccc0944623464e7",
+        "group": "bridge-relative-2",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "67f20f15824e2565",
+        "group": "bridge-points-2",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "5d188e209e1fd3c9",
+        "group": "bridge-points-3",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      }
+    ],
+    "rows": [
+      {
+        "id": "7a3a9e74740b60d4",
+        "output": "{\"check\": \"0.7 percentage points; 0.7 / 78.6 x 100 = 0.9% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of households in England and Wales that lived in a house or bungalow fell by 0.7 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "1a434d833562c20f8ca879a1c39b27b816a83fea02778f78591c2a54becc5015"
+      },
+      {
+        "id": "7ddf641c876fed42",
+        "output": "{\"check\": \"3.6 percentage points; 3.6 / 16.7 x 100 = 21.6% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of households in England and Wales that rented privately rose by 3.6 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "e903eb2c5266118f384032ce0a2ba88680f404acba28a599afbc2e93c739c42f"
+      },
+      {
+        "id": "9e1e87feb315653d",
+        "output": "{\"check\": \"4.2 percentage points; 4.2 / 16.8 x 100 = 25% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share fell by 4.2 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "063846dfd0b725b5eb1ed04defb863e906d7e8fef17a38d18890f47b87b2b9d9"
+      },
+      {
+        "id": "4bf08fc9771343aa",
+        "output": "{\"check\": \"1.8 percentage points; 1.8 / 64.3 x 100 = 2.8% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of households in England and Wales that owned their home fell by 1.8 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "10e0cf0e7a72e83b606063447d722b2603f096e5d8ec00d1c50a8af6fd5a7836"
+      },
+      {
+        "id": "173781558c9b0e12",
+        "output": "{\"check\": \"18.1 percentage points; 18.1 / 72.4 x 100 = 25% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share rose by 18.1 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "c0bd69779b0d5f673cd0ef4b99817e63f1af3962fb1617279b97b8a62df0d57f"
+      },
+      {
+        "id": "a52146dbe684003c",
+        "output": "{\"check\": \"15.9 percentage points; 15.9 / 63.6 x 100 = 25% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share fell by 15.9 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "b4a204618ab95e8255a60b3a27d1eda0fad7e520c16918a0c8f998dd1aa09c9a"
+      },
+      {
+        "id": "b4a3447682817d45",
+        "output": "{\"check\": \"3.8 percentage points; 3.8 / 33.5 x 100 = 11.3% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of households in England and Wales that owned their home with a mortgage, loan or shared ownership fell by 3.8 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "66c37cbffb0085a601af48779b72ca60dcb50023666ce08516505973febf1c34"
+      },
+      {
+        "id": "3a88de4e1f944f03",
+        "output": "{\"check\": \"40.8 percentage points; 40.8 / 81.6 x 100 = 50% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share fell by 40.8 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "e0ebb2b25f1b1b90d751778107bf5293712ea1df5be30aa01017a1ebb341abac"
+      },
+      {
+        "id": "6f53064a1c16ddd9",
+        "output": "{\"check\": \"16.2 percentage points; 16.2 / 32.4 x 100 = 50% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share fell by 16.2 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "11754bb6ff1f6f9f7d783224798978b53c8f5c0cad0098046c910cf83af0097b"
+      },
+      {
+        "id": "468b878f58f5318f",
+        "output": "{\"check\": \"4.2 percentage points; 4.2 / 16.8 x 100 = 25% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share fell by 4.2 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "17aad8aa67254b23de8e4ff332e5bd319b251dfdc3b52ba4f46f562db4eb5f0e"
+      },
+      {
+        "id": "7435f65d83895ebe",
+        "output": "{\"check\": \"0.7 percentage points; 0.7 / 78.6 x 100 = 0.9% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of households in England and Wales that lived in a house or bungalow fell by 0.7 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "27944680a0b29260786e364c8e7fb5f5d8684f3dbe2ed225840e0f9aa30641a3"
+      },
+      {
+        "id": "d2f0431e20ddcf8c",
+        "output": "{\"check\": \"19 percentage points; 19 / 41 x 100 = 46.3% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of U.S. teenagers that used Snapchat rose by 19 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "b1885426d083bba32d629130976cc2e03abbf580a4c8867bdbaf58b7d88253b0"
+      },
+      {
+        "id": "860280216f89bb85",
+        "output": "{\"check\": \"24 percentage points; 24 / 48.4 x 100 = 49.6% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share fell by 24 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "4f6c4059d0b0c4f8f7f6cde64978e0335a3cff343719d4bb9b5be18d269b9c4d"
+      },
+      {
+        "id": "c84212042ca785fc",
+        "output": "{\"check\": \"11.7 percentage points; 11.7 / 42.8 x 100 = 27.3% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share rose by 11.7 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "05c4345a008224fbe735a81dd94d5560451f1559994d149df1d8658f404ac256"
+      },
+      {
+        "id": "00b9169254a4f636",
+        "output": "{\"check\": \"0.5 percentage points; 0.5 / 17.6 x 100 = 2.8% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of households in England and Wales that were in social renting fell by 0.5 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "91e5a8b40ad8f1969438d40f5977339b67d388c238b9a52790f2f21f99678a43"
+      },
+      {
+        "id": "3f071b3a4863be7d",
+        "output": "{\"check\": \"38 percentage points; 38 / 71 x 100 = 53.5% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of U.S. teenagers that used Facebook fell by 38 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "ec18846dfafab9c3c817045dcd4ec132b0164df46c5357c0c0eca20e3001543d"
+      },
+      {
+        "id": "21f507072c1f0fef",
+        "output": "{\"check\": \"10.7 percentage points; 10.7 / 42.8 x 100 = 25% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share rose by 10.7 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "0d938c8db9f35585c89a4e833576c55b62c23af96a30e67af5ecff9fac22455a"
+      },
+      {
+        "id": "85bd635f58d83d5e",
+        "output": "{\"check\": \"2.0 percentage points; 2.0 / 30.8 x 100 = 6.5% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of households in England and Wales that owned their homes outright rose by 2.0 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "a06dfd64e4fe8f3daa439b17e96d7e611e1affdc8edc71f07add85a150fe3a2f"
+      },
+      {
+        "id": "1b25bef956809332",
+        "output": "{\"check\": \"24 percentage points; 24 / 48.4 x 100 = 49.6% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share fell by 24.2 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "1c1727f8ec17f2dcfffef9228fba276ca9eb1a24b93615206be221388e27dda9"
+      },
+      {
+        "id": "f32e87285c22aeb9",
+        "output": "{\"check\": \"15.9 percentage points; 15.9 / 63.6 x 100 = 25% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share fell by 15.9 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "7445950ebfb69bca0b93af957a386dcd11c49b324267ca9ef108e8c39b882132"
+      },
+      {
+        "id": "bde41ce5f5c0dfb9",
+        "output": "{\"check\": \"19.8 percentage points; 19.8 / 79.2 x 100 = 25% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share fell by 19.8 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "1bea6dbc57647636742d0114e76da75b2d20a235402d491966c0ffb319547c40"
+      },
+      {
+        "id": "079f2f8a95465853",
+        "output": "{\"check\": \"3.1 percentage points; 3.1 / 12.4 x 100 = 25% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share rose by 3.1 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "2a4b2d45f4e1dbd93a1ce6c7b19e8df02f1aa5ac090338923b3eb19c1553bc5d"
+      },
+      {
+        "id": "1a80856462b8b106",
+        "output": "{\"check\": \"14.2 percentage points; 14.2 / 56.8 x 100 = 25% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share rose by 14.2 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "4cfa498f0954d3a299d3aba261174d33dfa42da045dea9747d66ed581dbf1ad4"
+      },
+      {
+        "id": "0a53702019c46dcd",
+        "output": "{\"check\": \"19 percentage points; 19 / 41 x 100 = 46.3% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of U.S. teenagers that used Snapchat rose by 19 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "75f4b6be1248a70353e0cc97188e6180806c2953ae043844515dd7837e7bed16"
+      },
+      {
+        "id": "90570219bd4af7dd",
+        "output": "{\"check\": \"14.2 percentage points; 14.2 / 56.8 x 100 = 25% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share rose by 14.2 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "50bba0a944c578372b26576bc35ecb3ecf711c7ea784bd561aeb22b4ad70e54a"
+      },
+      {
+        "id": "430b74884fc940ee",
+        "output": "{\"check\": \"33.5 - 29.7 = 3.8 percentage points; 3.8 / 33.5 x 100 = 11.3% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of households in England and Wales that owned their home with a mortgage, loan or shared ownership fell by 3.8 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "52e1ae4d29d6ee5e7242ade9cbf0c55fb90de8990855cc4f99a563a4a610be6d"
+      },
+      {
+        "id": "0b1fea289fff2df5",
+        "output": "{\"check\": \"22.2 percentage points; 22.2 / 88.8 x 100 = 25% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share fell by 22.2 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "14fa45a89435ac096dafda0a855dca726293ae239cba8d10a9ab2fcfb43ee4a5"
+      },
+      {
+        "id": "51435818f956fc6d",
+        "output": "{\"check\": \"2.3 percentage points; 2.3 / 25.6 x 100 = 9.0% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of households in England and Wales with no car or van fell by 2.3 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "7daaed41f305e6a4e884b5b2b89d744548140a9fef08fcec438747497d715a67"
+      },
+      {
+        "id": "06ac81f2da2b4f28",
+        "output": "{\"check\": \"3.0 percentage points; 3.0 / 34.3 x 100 = 8.7% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of households in England and Wales that rented their home rose by 3.0 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "0ab8dea384696acfe371b1929a9b08c76f6ae3d0d352171e87c523d3e16628b5"
+      },
+      {
+        "id": "9c493775a7dc775d",
+        "output": "{\"check\": \"16.2 percentage points; 16.2 / 32.4 x 100 = 50% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share fell by 16.2 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "ab826b6730656dd323a5c8862546efc8973a62a9457bbbb5bd715016201c1e8f"
+      },
+      {
+        "id": "78f2fe5f0093d7ba",
+        "output": "{\"check\": \"3.6 percentage points; 3.6 / 16.7 x 100 = 21.6% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of households in England and Wales that rented privately rose by 3.6 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "7ddf9ebb847d18a4e1d282cecf4f06d28d26384e6cfd3f244bad8b0b5a00b755"
+      },
+      {
+        "id": "67b21293d20e05d6",
+        "output": "{\"check\": \"0.7 percentage points; 0.7 / 21 x 100 = 3.3% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of households in England and Wales that lived in a flat, apartment or maisonette rose by 0.7 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "a8a47ae5858c3afe11fd63d440809ad65951dd5a4f09dcb543df83f75eec97a6"
+      },
+      {
+        "id": "6183c871f6d08104",
+        "output": "{\"check\": \"40.8 percentage points; 40.8 / 81.6 x 100 = 50% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share fell by 40.8 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "cb13523f2b06089c8c0531b65ae267db5273b05365deb94d687bbb41e942f032"
+      },
+      {
+        "id": "391f5d74f594904c",
+        "output": "{\"check\": \"22.2 percentage points; 22.2 / 88.8 x 100 = 25% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share fell by 22.2 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "89a2dcffc8e440470c7c2ab7b75dc57b1c332d07b534f4d8df74bb415228c22b"
+      },
+      {
+        "id": "ac6df2ce1d686643",
+        "output": "{\"check\": \"38 percentage points; 38 / 71 x 100 = 53.5% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of U.S. teenagers that used Facebook fell by 38 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "4a3802e242f6224299b039255b07a647a16be9e3d25bff61cb266d5b605e83bd"
+      },
+      {
+        "id": "268cacb9029fa82b",
+        "output": "{\"check\": \"2.0 percentage points; 2.0 / 30.8 x 100 = 6.5% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of households in England and Wales that owned their homes outright rose by 2.0 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "77efd1af1929f3f9707a3fc02bf8b367d971555c2a261ac99575da5553f29553"
+      },
+      {
+        "id": "bd6ae2f30f472d1b",
+        "output": "{\"check\": \"3.1 percentage points; 3.1 / 12.4 x 100 = 25% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share rose by 3.1 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "47904495096b1c7096c9cdeef0c41fe96980ef9c372adc7509ffd4c34e6b0a88"
+      },
+      {
+        "id": "67b805d06900fc44",
+        "output": "{\"check\": \"2.3 percentage points; 2.3 / 25.6 x 100 = 9.0% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of households in England and Wales with no car or van fell by 2.3 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "b9aa2a7ceb05c62ee1a8d2623dabac9fa4c63c4d70eb98fba15ab402dc1c920e"
+      },
+      {
+        "id": "3f340d03b9ebe9de",
+        "output": "{\"check\": \"18.1 percentage points; 18.1 / 72.4 x 100 = 25% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share rose by 18.1 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "edb91e50f495dc47b5015290f49f70bfba54ff062a2585b63248647693e25552"
+      },
+      {
+        "id": "092144ff7563b1b7",
+        "output": "{\"check\": \"7 percentage points; 7 x 100 / 52 x 100 = 13.5% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of U.S. teenagers that used Instagram rose by 7 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "d7e82a0967aaef199a9584d183dd78dc3286d7ffcfda95f6a3cc0de58bedb081"
+      },
+      {
+        "id": "55774c9531dfafee",
+        "output": "{\"check\": \"7 percentage points; 7 / 52 x 100 = 13.5% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of U.S. teenagers that used Instagram rose by 7 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "6269ea709a28d3ee77a234ba401588b494a74706ec14c3a012c9a607929590eb"
+      },
+      {
+        "id": "ebdb8a7cddbae2e1",
+        "output": "{\"check\": \"0.7 percentage points; 0.7 / 21 x 100 = 3.3% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of households in England and Wales that lived in a flat, apartment or maisonette rose by 0.7 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "0767df5232dd55687243cbd9ea97c2b50239cea79a425beed28d1b89ac766287"
+      },
+      {
+        "id": "463d87ec9c02b431",
+        "output": "{\"check\": \"0.5 percentage points; 0.5 / 17.6 x 100 = 2.8% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of households in England and Wales that were in social renting fell by 0.5 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "b873741db9a33f3fefda448bc6f6923241888ffec4469ab3051c1c4cff4fd12d"
+      },
+      {
+        "id": "252f3d629b8b72f1",
+        "output": "{\"check\": \"19.8 percentage points; 19.8 / 79.2 x 100 = 25% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share fell by 19.8 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "8defe9d1ad85e345bc942597642951a0ba1ccf49b96241ef9bddd40ce657a5b1"
+      },
+      {
+        "id": "9747ad3266a845ab",
+        "output": "{\"check\": \"14.2 percentage points; 14.2 / 28.4 x 100 = 50% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share rose by 14.2 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "fa7e424a192e2b282823080ad13a40f0110c07ade55ae5e7207e8a0423339727"
+      },
+      {
+        "id": "5ccc0944623464e7",
+        "output": "{\"check\": \"14.2 percentage points; 14.2 / 28.4 x 100 = 50% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share rose by 14.2 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "e6e9ff4523c2c79e26e4720099d69fb9f1d60ca1599580b4f7f91bafb56f166a"
+      },
+      {
+        "id": "67f20f15824e2565",
+        "output": "{\"check\": \"1.8 percentage points; 1.8 / 64.3 x 100 = 2.8% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of households in England and Wales that owned their home fell by 1.8 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "0decb5dd4b550cc78f62f1f0815891cc605e3bddb0b598b493913a3c1ebd020f"
+      },
+      {
+        "id": "5d188e209e1fd3c9",
+        "output": "{\"check\": \"37.3 - 34.3 = 3.0 percentage points; 3.0 / 34.3 x 100 = 8.75% relative increase. The point change is the difference in rates. Relative change divides that difference by the starting rate. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The share of households in England and Wales that rented their home rose by 3.0 percentage points.\"}\n",
+        "run_hash": "e32f9d0c3ca8a328b72e6456f8f5ec7b68e57aecd6b7824ad600188e135b3b79",
+        "prompt_sha256": "ad102908dde5cf9cffc3e36579788fc038605504c0754ef302204fc24a6ee4a2"
+      }
+    ],
+    "config": {
+      "name": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "gpu": "Tesla T4",
+      "precision": "torch.bfloat16",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.1",
+      "thinking": false,
+      "sampling": false,
+      "adapter_sha256": "f0dd2a0d3c6478eef85e6e1639a075ddd0bd10f62a607c8f258c15b57488a484",
+      "adapter_config_sha256": "2007169620110784b3a5356ba2a86d048142c6ad1695c9c5a5593366de572705",
+      "peft": "0.22.0",
+      "condition": "incumbent",
+      "batch": 12,
+      "limit": 320,
+      "mode": "audit",
+      "demos": []
+    }
+  },
+  "rescue": {
+    "metrics": {
+      "n": 48,
+      "correct": 48,
+      "exact": 0,
+      "invalid": 0,
+      "proof": 0,
+      "false_approval": 0,
+      "missed": 0,
+      "positive": 24,
+      "unknown": 0,
+      "groups": 24,
+      "perfect": 24,
+      "controls": 0,
+      "confusion": {
+        "SUPPORTED": {
+          "SUPPORTED": 24
+        },
+        "CONTRADICTED": {
+          "CONTRADICTED": 24
+        },
+        "INSUFFICIENT": {}
+      }
+    },
+    "marks": [
+      {
+        "id": "7a3a9e74740b60d4",
+        "group": "bridge-points-0",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "7ddf641c876fed42",
+        "group": "bridge-points-6",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "9e1e87feb315653d",
+        "group": "bridge-relative-1",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "4bf08fc9771343aa",
+        "group": "bridge-points-2",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "173781558c9b0e12",
+        "group": "bridge-relative-8",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "a52146dbe684003c",
+        "group": "bridge-relative-7",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "b4a3447682817d45",
+        "group": "bridge-points-5",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "3a88de4e1f944f03",
+        "group": "bridge-relative-10",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "6f53064a1c16ddd9",
+        "group": "bridge-relative-3",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "468b878f58f5318f",
+        "group": "bridge-relative-1",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "7435f65d83895ebe",
+        "group": "bridge-points-0",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "d2f0431e20ddcf8c",
+        "group": "bridge-points-11",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "860280216f89bb85",
+        "group": "bridge-relative-5",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "c84212042ca785fc",
+        "group": "bridge-relative-4",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "00b9169254a4f636",
+        "group": "bridge-points-7",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "3f071b3a4863be7d",
+        "group": "bridge-points-9",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "21f507072c1f0fef",
+        "group": "bridge-relative-4",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "85bd635f58d83d5e",
+        "group": "bridge-points-4",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "1b25bef956809332",
+        "group": "bridge-relative-5",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "f32e87285c22aeb9",
+        "group": "bridge-relative-7",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "bde41ce5f5c0dfb9",
+        "group": "bridge-relative-9",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "079f2f8a95465853",
+        "group": "bridge-relative-0",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "1a80856462b8b106",
+        "group": "bridge-relative-6",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "0a53702019c46dcd",
+        "group": "bridge-points-11",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "90570219bd4af7dd",
+        "group": "bridge-relative-6",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "430b74884fc940ee",
+        "group": "bridge-points-5",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "0b1fea289fff2df5",
+        "group": "bridge-relative-11",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "51435818f956fc6d",
+        "group": "bridge-points-8",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "06ac81f2da2b4f28",
+        "group": "bridge-points-3",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "9c493775a7dc775d",
+        "group": "bridge-relative-3",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "78f2fe5f0093d7ba",
+        "group": "bridge-points-6",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "67b21293d20e05d6",
+        "group": "bridge-points-1",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "6183c871f6d08104",
+        "group": "bridge-relative-10",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "391f5d74f594904c",
+        "group": "bridge-relative-11",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "ac6df2ce1d686643",
+        "group": "bridge-points-9",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "268cacb9029fa82b",
+        "group": "bridge-points-4",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "bd6ae2f30f472d1b",
+        "group": "bridge-relative-0",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "67b805d06900fc44",
+        "group": "bridge-points-8",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "3f340d03b9ebe9de",
+        "group": "bridge-relative-8",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "092144ff7563b1b7",
+        "group": "bridge-points-10",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "55774c9531dfafee",
+        "group": "bridge-points-10",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "ebdb8a7cddbae2e1",
+        "group": "bridge-points-1",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "463d87ec9c02b431",
+        "group": "bridge-points-7",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "252f3d629b8b72f1",
+        "group": "bridge-relative-9",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "9747ad3266a845ab",
+        "group": "bridge-relative-2",
+        "family": "relative",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "5ccc0944623464e7",
+        "group": "bridge-relative-2",
+        "family": "relative",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "67f20f15824e2565",
+        "group": "bridge-points-2",
+        "family": "points",
+        "gold": "SUPPORTED",
+        "pred": "SUPPORTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      },
+      {
+        "id": "5d188e209e1fd3c9",
+        "group": "bridge-points-3",
+        "family": "points",
+        "gold": "CONTRADICTED",
+        "pred": "CONTRADICTED",
+        "correct": true,
+        "invalid": false,
+        "exact": false,
+        "proof": false,
+        "false_approval": false,
+        "missed": false,
+        "control": false
+      }
+    ],
+    "rows": [
+      {
+        "id": "7a3a9e74740b60d4",
+        "output": "{\"check\":\"The signed difference is -0.7 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 78.6% to 77.9%. The signed change was -0.7 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "1a434d833562c20f8ca879a1c39b27b816a83fea02778f78591c2a54becc5015"
+      },
+      {
+        "id": "7ddf641c876fed42",
+        "output": "{\"check\":\"The signed difference is 3.6 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 16.7% to 20.3%. The signed change was 3.6 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "e903eb2c5266118f384032ce0a2ba88680f404acba28a599afbc2e93c739c42f"
+      },
+      {
+        "id": "9e1e87feb315653d",
+        "output": "{\"check\":\"The signed difference is -4.2 percentage points. Dividing by 16.8 and multiplying by 100 gives -25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 16.8% to 12.6%. The signed change was -25% relative to the starting rate.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "063846dfd0b725b5eb1ed04defb863e906d7e8fef17a38d18890f47b87b2b9d9"
+      },
+      {
+        "id": "4bf08fc9771343aa",
+        "output": "{\"check\":\"The signed difference is -1.8 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 64.3% to 62.5%. The signed change was -1.8 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "10e0cf0e7a72e83b606063447d722b2603f096e5d8ec00d1c50a8af6fd5a7836"
+      },
+      {
+        "id": "173781558c9b0e12",
+        "output": "{\"check\":\"The signed difference is 18.1 percentage points. Dividing by 72.4 and multiplying by 100 gives 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 72.4% to 90.5%. The signed change was 25 percent relative to the starting rate.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "c0bd69779b0d5f673cd0ef4b99817e63f1af3962fb1617279b97b8a62df0d57f"
+      },
+      {
+        "id": "a52146dbe684003c",
+        "output": "{\"check\":\"The signed difference is -15.9 percentage points. Dividing by 63.6 and multiplying by 100 gives -25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 63.6% to 47.7%. The signed change was -15.9 percentage points, or -25%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "b4a204618ab95e8255a60b3a27d1eda0fad7e520c16918a0c8f998dd1aa09c9a"
+      },
+      {
+        "id": "b4a3447682817d45",
+        "output": "{\"check\":\"The signed difference is -3.8 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 33.5% to 29.7%. The signed change was -3.8 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "66c37cbffb0085a601af48779b72ca60dcb50023666ce08516505973febf1c34"
+      },
+      {
+        "id": "3a88de4e1f944f03",
+        "output": "{\"check\":\"The signed difference is -40.8 percentage points. Dividing by 81.6 and multiplying by 100 gives -50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 81.6% to 40.8%. The signed change was -50%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "e0ebb2b25f1b1b90d751778107bf5293712ea1df5be30aa01017a1ebb341abac"
+      },
+      {
+        "id": "6f53064a1c16ddd9",
+        "output": "{\"check\":\"The signed difference is -16.2 percentage points. Dividing by 32.4 and multiplying by 100 gives -50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 32.4% to 16.2%. The signed change was -50 percent relative to the starting rate.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "11754bb6ff1f6f9f7d783224798978b53c8f5c0cad0098046c910cf83af0097b"
+      },
+      {
+        "id": "468b878f58f5318f",
+        "output": "{\"check\":\"The signed difference is -4.2 percentage points. Dividing by 16.8 and multiplying by 100 gives -25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 16.8% to 12.6%. The signed change was -4.2 percentage points, or -25%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "17aad8aa67254b23de8e4ff332e5bd319b251dfdc3b52ba4f46f562db4eb5f0e"
+      },
+      {
+        "id": "7435f65d83895ebe",
+        "output": "{\"check\":\"The signed difference is -0.7 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 78.6% to 77.9%. The signed change was -0.7 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "27944680a0b29260786e364c8e7fb5f5d8684f3dbe2ed225840e0f9aa30641a3"
+      },
+      {
+        "id": "d2f0431e20ddcf8c",
+        "output": "{\"check\":\"The signed difference is 19 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 41% to 60%. The signed change was 19 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "b1885426d083bba32d629130976cc2e03abbf580a4c8867bdbaf58b7d88253b0"
+      },
+      {
+        "id": "860280216f89bb85",
+        "output": "{\"check\":\"The signed difference is -24.2 percentage points. Dividing by 48.4 and multiplying by 100 gives -50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 48.4% to 24.2%. The signed change was -50%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "4f6c4059d0b0c4f8f7f6cde64978e0335a3cff343719d4bb9b5be18d269b9c4d"
+      },
+      {
+        "id": "c84212042ca785fc",
+        "output": "{\"check\":\"The signed difference is 10.7 percentage points. Dividing by 42.8 and multiplying by 100 gives 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 42.8% to 53.5%. The signed change was 25 percent relative to the starting rate.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "05c4345a008224fbe735a81dd94d5560451f1559994d149df1d8658f404ac256"
+      },
+      {
+        "id": "00b9169254a4f636",
+        "output": "{\"check\":\"The signed difference is -0.5 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 17.6% to 17.1%. The signed change was -0.5 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "91e5a8b40ad8f1969438d40f5977339b67d388c238b9a52790f2f21f99678a43"
+      },
+      {
+        "id": "3f071b3a4863be7d",
+        "output": "{\"check\":\"The signed difference is -38 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 71% to 33%. The signed change was -38 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "ec18846dfafab9c3c817045dcd4ec132b0164df46c5357c0c0eca20e3001543d"
+      },
+      {
+        "id": "21f507072c1f0fef",
+        "output": "{\"check\":\"The signed difference is 10.7 percentage points. Dividing by 42.8 and multiplying by 100 gives 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 42.8% to 53.5%. The signed change was 25%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "0d938c8db9f35585c89a4e833576c55b62c23af96a30e67af5ecff9fac22455a"
+      },
+      {
+        "id": "85bd635f58d83d5e",
+        "output": "{\"check\":\"The signed difference is 2.0 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 30.8% to 32.8%. The signed change was 2.0 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "a06dfd64e4fe8f3daa439b17e96d7e611e1affdc8edc71f07add85a150fe3a2f"
+      },
+      {
+        "id": "1b25bef956809332",
+        "output": "{\"check\":\"The signed difference is -24.2 percentage points. Dividing by 48.4 and multiplying by 100 gives -50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 48.4% to 24.2%. The signed change was -50%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "1c1727f8ec17f2dcfffef9228fba276ca9eb1a24b93615206be221388e27dda9"
+      },
+      {
+        "id": "f32e87285c22aeb9",
+        "output": "{\"check\":\"The signed difference is -15.9 percentage points. Dividing by 63.6 and multiplying by 100 gives -25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 63.6% to 47.7%. The signed change was -25% relative to the starting rate.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "7445950ebfb69bca0b93af957a386dcd11c49b324267ca9ef108e8c39b882132"
+      },
+      {
+        "id": "bde41ce5f5c0dfb9",
+        "output": "{\"check\":\"The signed difference is -19.8 percentage points. Dividing by 79.2 and multiplying by 100 gives -25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 79.2% to 59.4%. The signed change was -25%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "1bea6dbc57647636742d0114e76da75b2d20a235402d491966c0ffb319547c40"
+      },
+      {
+        "id": "079f2f8a95465853",
+        "output": "{\"check\":\"The signed difference is 3.1 percentage points. Dividing by 12.4 and multiplying by 100 gives 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 12.4% to 15.5%. The signed change was 25%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "2a4b2d45f4e1dbd93a1ce6c7b19e8df02f1aa5ac090338923b3eb19c1553bc5d"
+      },
+      {
+        "id": "1a80856462b8b106",
+        "output": "{\"check\":\"The signed difference is 14.2 percentage points. Dividing by 56.8 and multiplying by 100 gives 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 56.8% to 71.0%. The signed change was 25%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "4cfa498f0954d3a299d3aba261174d33dfa42da045dea9747d66ed581dbf1ad4"
+      },
+      {
+        "id": "0a53702019c46dcd",
+        "output": "{\"check\":\"The signed difference is 19 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 41% to 60%. The signed change was 19 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "75f4b6be1248a70353e0cc97188e6180806c2953ae043844515dd7837e7bed16"
+      },
+      {
+        "id": "90570219bd4af7dd",
+        "output": "{\"check\":\"The signed difference is 14.2 percentage points. Dividing by 56.8 and multiplying by 100 gives 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 56.8% to 71.0%. The signed change was 25 percent relative to the starting rate.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "50bba0a944c578372b26576bc35ecb3ecf711c7ea784bd561aeb22b4ad70e54a"
+      },
+      {
+        "id": "430b74884fc940ee",
+        "output": "{\"check\":\"The signed difference is -3.8 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 33.5% to 29.7%. The signed change was -3.8 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "52e1ae4d29d6ee5e7242ade9cbf0c55fb90de8990855cc4f99a563a4a610be6d"
+      },
+      {
+        "id": "0b1fea289fff2df5",
+        "output": "{\"check\":\"The signed difference is -22.2 percentage points. Dividing by 88.8 and multiplying by 100 gives -25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 88.8% to 66.6%. The signed change was -25%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "14fa45a89435ac096dafda0a855dca726293ae239cba8d10a9ab2fcfb43ee4a5"
+      },
+      {
+        "id": "51435818f956fc6d",
+        "output": "{\"check\":\"The signed difference is -2.3 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 25.6% to 23.3%. The signed change was -2.3 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "7daaed41f305e6a4e884b5b2b89d744548140a9fef08fcec438747497d715a67"
+      },
+      {
+        "id": "06ac81f2da2b4f28",
+        "output": "{\"check\":\"The signed difference is 3.0 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 34.3% to 37.3%. The signed change was 3.0 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "0ab8dea384696acfe371b1929a9b08c76f6ae3d0d352171e87c523d3e16628b5"
+      },
+      {
+        "id": "9c493775a7dc775d",
+        "output": "{\"check\":\"The signed difference is -16.2 percentage points. Dividing by 32.4 and multiplying by 100 gives -50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 32.4% to 16.2%. The signed change was -50%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "ab826b6730656dd323a5c8862546efc8973a62a9457bbbb5bd715016201c1e8f"
+      },
+      {
+        "id": "78f2fe5f0093d7ba",
+        "output": "{\"check\":\"The signed difference is 3.6 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 16.7% to 20.3%. The signed change was 3.6 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "7ddf9ebb847d18a4e1d282cecf4f06d28d26384e6cfd3f244bad8b0b5a00b755"
+      },
+      {
+        "id": "67b21293d20e05d6",
+        "output": "{\"check\":\"The signed difference is 0.7 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 21% to 21.7%. The signed change was 0.7 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "a8a47ae5858c3afe11fd63d440809ad65951dd5a4f09dcb543df83f75eec97a6"
+      },
+      {
+        "id": "6183c871f6d08104",
+        "output": "{\"check\":\"The signed difference is -40.8 percentage points. Dividing by 81.6 and multiplying by 100 gives -50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 81.6% to 40.8%. The signed change was -50%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "cb13523f2b06089c8c0531b65ae267db5273b05365deb94d687bbb41e942f032"
+      },
+      {
+        "id": "391f5d74f594904c",
+        "output": "{\"check\":\"The signed difference is -22.2 percentage points. Dividing by 88.8 and multiplying by 100 gives -25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 88.8% to 66.6%. The signed change was -22.2 percentage points, or -25%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "89a2dcffc8e440470c7c2ab7b75dc57b1c332d07b534f4d8df74bb415228c22b"
+      },
+      {
+        "id": "ac6df2ce1d686643",
+        "output": "{\"check\":\"The signed difference is -38 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 71% to 33%. The signed change was -38 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "4a3802e242f6224299b039255b07a647a16be9e3d25bff61cb266d5b605e83bd"
+      },
+      {
+        "id": "268cacb9029fa82b",
+        "output": "{\"check\":\"The signed difference is 2.0 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 30.8% to 32.8%. The signed change was 2.0 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "77efd1af1929f3f9707a3fc02bf8b367d971555c2a261ac99575da5553f29553"
+      },
+      {
+        "id": "bd6ae2f30f472d1b",
+        "output": "{\"check\":\"The signed difference is 3.1 percentage points. Dividing by 12.4 and multiplying by 100 gives 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 12.4% to 15.5%. The signed change was 25 percent relative to the starting rate.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "47904495096b1c7096c9cdeef0c41fe96980ef9c372adc7509ffd4c34e6b0a88"
+      },
+      {
+        "id": "67b805d06900fc44",
+        "output": "{\"check\":\"The signed difference is -2.3 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 25.6% to 23.3%. The signed change was -2.3 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "b9aa2a7ceb05c62ee1a8d2623dabac9fa4c63c4d70eb98fba15ab402dc1c920e"
+      },
+      {
+        "id": "3f340d03b9ebe9de",
+        "output": "{\"check\":\"The signed difference is 18.1 percentage points. Dividing by 72.4 and multiplying by 100 gives 25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 72.4% to 90.5%. The signed change was 25%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "edb91e50f495dc47b5015290f49f70bfba54ff062a2585b63248647693e25552"
+      },
+      {
+        "id": "092144ff7563b1b7",
+        "output": "{\"check\":\"The signed difference is 7 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 52% to 59%. The signed change was 7 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "d7e82a0967aaef199a9584d183dd78dc3286d7ffcfda95f6a3cc0de58bedb081"
+      },
+      {
+        "id": "55774c9531dfafee",
+        "output": "{\"check\":\"The signed difference is 7 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 52% to 59%. The signed change was 7 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "6269ea709a28d3ee77a234ba401588b494a74706ec14c3a012c9a607929590eb"
+      },
+      {
+        "id": "ebdb8a7cddbae2e1",
+        "output": "{\"check\":\"The signed difference is 0.7 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 21% to 21.7%. The signed change was 0.7 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "0767df5232dd55687243cbd9ea97c2b50239cea79a425beed28d1b89ac766287"
+      },
+      {
+        "id": "463d87ec9c02b431",
+        "output": "{\"check\":\"The signed difference is -0.5 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 17.6% to 17.1%. The signed change was -0.5 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "b873741db9a33f3fefda448bc6f6923241888ffec4469ab3051c1c4cff4fd12d"
+      },
+      {
+        "id": "252f3d629b8b72f1",
+        "output": "{\"check\":\"The signed difference is -19.8 percentage points. Dividing by 79.2 and multiplying by 100 gives -25%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 79.2% to 59.4%. The signed change was -25%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "8defe9d1ad85e345bc942597642951a0ba1ccf49b96241ef9bddd40ce657a5b1"
+      },
+      {
+        "id": "9747ad3266a845ab",
+        "output": "{\"check\":\"The signed difference is 14.2 percentage points. Dividing by 28.4 and multiplying by 100 gives 50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 28.4% to 42.6%. The signed change was 50%.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "fa7e424a192e2b282823080ad13a40f0110c07ade55ae5e7207e8a0423339727"
+      },
+      {
+        "id": "5ccc0944623464e7",
+        "output": "{\"check\":\"The signed difference is 14.2 percentage points. Dividing by 28.4 and multiplying by 100 gives 50%.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 28.4% to 42.6%. The signed change was 50 percent relative to the starting rate.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "e6e9ff4523c2c79e26e4720099d69fb9f1d60ca1599580b4f7f91bafb56f166a"
+      },
+      {
+        "id": "67f20f15824e2565",
+        "output": "{\"check\":\"The signed difference is -1.8 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"SUPPORTED\",\"rewrite\":\"The share moved from 64.3% to 62.5%. The signed change was -1.8 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "0decb5dd4b550cc78f62f1f0815891cc605e3bddb0b598b493913a3c1ebd020f"
+      },
+      {
+        "id": "5d188e209e1fd3c9",
+        "output": "{\"check\":\"The signed difference is 3.0 percentage points.\",\"missing\":null,\"worlds\":[],\"verdict\":\"CONTRADICTED\",\"rewrite\":\"The share moved from 34.3% to 37.3%. The signed change was 3.0 percentage points.\"}\n",
+        "run_hash": "aec005716d7182c457d2d044b42724ce901da0d4ec93c92db876192004fda85f",
+        "prompt_sha256": "ad102908dde5cf9cffc3e36579788fc038605504c0754ef302204fc24a6ee4a2"
+      }
+    ],
+    "config": {
+      "name": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "gpu": "Tesla T4",
+      "precision": "torch.bfloat16",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.1",
+      "thinking": false,
+      "sampling": false,
+      "adapter_sha256": "c8b8eee7f11936b30b08b58cb0a70d92f7577948c8265070a24a56ab69e59103",
+      "adapter_config_sha256": "267820b149449eaba40772c66e0439f4b74abd93fe22ee3e18fcaa9d09dcdb10",
+      "condition": "rescue",
+      "batch": 12,
+      "limit": 320,
+      "mode": "audit",
+      "demos": []
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# Exploratory editorial comparison
+
+Select six count triples, three mixed triples and three overlap triples by ascending SHA256 of the held-out group ID within each family. Balance the three verdicts at 12 each. Use the same unmodified prose audit instructions for stock 4B, three demonstrations from training (first example in each class) and the new prose adapter. Greedy local MLX 4-bit generation with a 240-token maximum. Grade only the first label with an optional Markdown prefix. Track all-three correct, invalid labels and false approvals. This does not grade the explanation or prove the prose is publishable. These are 36 reused examples, selected before viewing the prose adapter results.

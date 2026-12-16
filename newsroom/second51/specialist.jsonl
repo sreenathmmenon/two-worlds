@@ -1,0 +1,9 @@
+{"id": "Colorado", "output": "{\"kind\":\"points\",\"before\":6.9,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.79}"}
+{"id": "Connecticut", "output": "{\"kind\":\"points\",\"before\":15.9,\"after\":16.5,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.61}"}
+{"id": "Florida", "output": "{\"kind\":\"points\",\"before\":4.7,\"after\":5.1,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.39}"}
+{"id": "Illinois", "output": "{\"kind\":\"points\",\"before\":12.8,\"after\":13.1,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.29}"}
+{"id": "Kansas", "output": "{\"kind\":\"points\",\"before\":8.9,\"after\":6.3,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":-2.61}"}
+{"id": "Minnesota", "output": "{\"kind\":\"points\",\"before\":13.3,\"after\":14.2,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.89}"}
+{"id": "New York", "output": "{\"kind\":\"count\",\"before\":20.6,\"after\":20.6,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "South Carolina", "output": "{\"kind\":\"points\",\"before\":2.3,\"after\":2.8,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.51}"}
+{"id": "Texas", "output": "{\"kind\":\"count\",\"before\":4.5,\"after\":4.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}

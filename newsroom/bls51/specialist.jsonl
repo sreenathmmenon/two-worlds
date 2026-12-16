@@ -1,0 +1,51 @@
+{"id": "Alabama", "output": "{\"kind\":\"count\",\"before\":5.9,\"after\":7.2,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Alaska", "output": "{\"kind\":\"count\",\"before\":15.8,\"after\":16.0,\"early_n\":2021,\"late_n\":2022,\"op\":\"<\",\"value\":-0.2}"}
+{"id": "Arizona", "output": "{\"kind\":\"count\",\"before\":5.4,\"after\":5.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Arkansas", "output": "{\"kind\":\"count\",\"before\":3.9,\"after\":4.9,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "California", "output": "{\"kind\":\"count\",\"before\":15.9,\"after\":16.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Colorado", "output": "{\"kind\":\"count\",\"before\":6.5,\"after\":6.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Connecticut", "output": "{\"kind\":\"count\",\"before\":14.6,\"after\":14.2,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Delaware", "output": "{\"kind\":\"count\",\"before\":9.7,\"after\":8.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.0}"}
+{"id": "District of Columbia", "output": "{\"kind\":\"count\",\"before\":8.9,\"after\":9.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Florida", "output": "{\"kind\":\"count\",\"before\":5.2,\"after\":4.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-100.0}"}
+{"id": "Georgia", "output": "{\"kind\":\"count\",\"before\":4.8,\"after\":4.4,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Hawaii", "output": "{\"kind\":\"count\",\"before\":22.4,\"after\":21.9,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-22.5}"}
+{"id": "Idaho", "output": "{\"kind\":\"count\",\"before\":4.7,\"after\":4.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Illinois", "output": "{\"kind\":\"count\",\"before\":13.9,\"after\":13.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.0}"}
+{"id": "Indiana", "output": "{\"kind\":\"count\",\"before\":7.4,\"after\":9.0,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Iowa", "output": "{\"kind\":\"count\",\"before\":6.5,\"after\":7.0,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Kansas", "output": "{\"kind\":\"count\",\"before\":9.2,\"after\":9.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Kentucky", "output": "{\"kind\":\"count\",\"before\":7.2,\"after\":7.9,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Louisiana", "output": "{\"kind\":\"count\",\"before\":4.7,\"after\":4.2,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Maine", "output": "{\"kind\":\"count\",\"before\":12.4,\"after\":9.2,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.0}"}
+{"id": "Maryland", "output": "{\"kind\":\"count\",\"before\":11.0,\"after\":11.6,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Massachusetts", "output": "{\"kind\":\"count\",\"before\":12.6,\"after\":12.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Michigan", "output": "{\"kind\":\"count\",\"before\":13.3,\"after\":14.0,\"early_n\":2021,\"late_n\":2022,\"op\":\">\",\"value\":null}"}
+{"id": "Minnesota", "output": "{\"kind\":\"count\",\"before\":16.0,\"after\":14.2,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Mississippi", "output": "{\"kind\":\"count\",\"before\":5.5,\"after\":5.6,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Missouri", "output": "{\"kind\":\"count\",\"before\":9.0,\"after\":9.6,\"early_n\":2021,\"late_n\":2022,\"op\":\"<\",\"value\":-1.0}"}
+{"id": "Montana", "output": "{\"kind\":\"count\",\"before\":11.2,\"after\":11.2,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Nebraska", "output": "{\"kind\":\"count\",\"before\":6.8,\"after\":6.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Nevada", "output": "{\"kind\":\"count\",\"before\":12.2,\"after\":11.3,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "New Hampshire", "output": "{\"kind\":\"count\",\"before\":10.1,\"after\":10.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "New Jersey", "output": "{\"kind\":\"count\",\"before\":16.2,\"after\":14.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "New Mexico", "output": "{\"kind\":\"count\",\"before\":7.5,\"after\":8.8,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-1.0}"}
+{"id": "New York", "output": "{\"kind\":\"count\",\"before\":22.2,\"after\":20.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "North Carolina", "output": "{\"kind\":\"count\",\"before\":2.6,\"after\":2.8,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "North Dakota", "output": "{\"kind\":\"count\",\"before\":5.4,\"after\":6.4,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Ohio", "output": "{\"kind\":\"count\",\"before\":12.0,\"after\":12.8,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Oklahoma", "output": "{\"kind\":\"count\",\"before\":5.6,\"after\":5.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Oregon", "output": "{\"kind\":\"count\",\"before\":17.8,\"after\":15.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.0}"}
+{"id": "Pennsylvania", "output": "{\"kind\":\"count\",\"before\":12.9,\"after\":12.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Rhode Island", "output": "{\"kind\":\"count\",\"before\":15.7,\"after\":16.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "South Carolina", "output": "{\"kind\":\"count\",\"before\":1.7,\"after\":1.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "South Dakota", "output": "{\"kind\":\"count\",\"before\":4.0,\"after\":3.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Tennessee", "output": "{\"kind\":\"count\",\"before\":5.2,\"after\":5.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Texas", "output": "{\"kind\":\"count\",\"before\":3.8,\"after\":4.1,\"early_n\":2021,\"late_n\":2022,\"op\":\"<\",\"value\":-1.0}"}
+{"id": "Utah", "output": "{\"kind\":\"count\",\"before\":3.5,\"after\":3.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Vermont", "output": "{\"kind\":\"count\",\"before\":12.3,\"after\":12.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Virginia", "output": "{\"kind\":\"count\",\"before\":4.8,\"after\":3.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Washington", "output": "{\"kind\":\"count\",\"before\":19.0,\"after\":18.0,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "West Virginia", "output": "{\"kind\":\"count\",\"before\":9.6,\"after\":9.2,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Wisconsin", "output": "{\"kind\":\"count\",\"before\":7.9,\"after\":7.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-100.0}"}
+{"id": "Wyoming", "output": "{\"kind\":\"count\",\"before\":5.7,\"after\":5.6,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}

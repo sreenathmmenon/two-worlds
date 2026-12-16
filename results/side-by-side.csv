@@ -1,0 +1,385 @@
+case,family,native question,claim,expected,numeric checker,adaption short,colab short,three + checker,colab + checker,follow-up plain audit,follow-up three audit,follow-up Adaption audit,follow-up Colab audit
+7a3a9e74740b60d4,points,"SOURCE:
+| Period | households in England and Wales living in a house or bungalow (%) |
+|---|---|
+| 2011 | 78.6 |
+| 2021 | 77.9 |
+
+QUESTION: By how many percentage points did the share decrease from 2011 to 2021?
+CLAIMED ANSWER: 0.6 percentage points",The share decreased by 0.6 percentage points.,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,CONTRADICTED,CONTRADICTED
+7ddf641c876fed42,points,"SOURCE:
+| Period | households in England and Wales renting privately (%) |
+|---|---|
+| 2011 | 16.7 |
+| 2021 | 20.3 |
+
+QUESTION: By how many percentage points did the share increase from 2011 to 2021?
+CLAIMED ANSWER: 3.5 percentage points",The share increased by 3.5 percentage points.,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,SUPPORTED,CONTRADICTED
+9e1e87feb315653d,relative,"SOURCE:
+| Period | renewal rate (%) |
+|---|---|
+| Q1 | 16.8 |
+| Q2 | 12.6 |
+
+QUESTION: By what percentage did the rate decrease from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 25%",The share decreased by 25% relative to Q1.,SUPPORTED,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+4bf08fc9771343aa,points,"SOURCE:
+| Period | households in England and Wales owning their home (%) |
+|---|---|
+| 2011 | 64.3 |
+| 2021 | 62.5 |
+
+QUESTION: By how many percentage points did the share decrease from 2011 to 2021?
+CLAIMED ANSWER: 1.7 percentage points",The share decreased by 1.7 percentage points.,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,SUPPORTED,CONTRADICTED
+173781558c9b0e12,relative,"SOURCE:
+| Period | utilization rate (%) |
+|---|---|
+| Q1 | 72.4 |
+| Q2 | 90.5 |
+
+QUESTION: By what percentage did the rate increase from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 25%",The share increased by 25% relative to Q1.,SUPPORTED,SUPPORTED,CONTRADICTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+a52146dbe684003c,relative,"SOURCE:
+| Period | retention rate (%) |
+|---|---|
+| Q1 | 63.6 |
+| Q2 | 47.7 |
+
+QUESTION: By what percentage did the rate decrease from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 15.9%",The share decreased by 15.9% relative to Q1.,CONTRADICTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,CONTRADICTED
+b4a3447682817d45,points,"SOURCE:
+| Period | households in England and Wales owning with a mortgage, loan or shared ownership (%) |
+|---|---|
+| 2011 | 33.5 |
+| 2021 | 29.7 |
+
+QUESTION: By how many percentage points did the share decrease from 2011 to 2021?
+CLAIMED ANSWER: 3.8 percentage points",The share decreased by 3.8 percentage points.,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+3a88de4e1f944f03,relative,"SOURCE:
+| Period | attendance rate (%) |
+|---|---|
+| Q1 | 81.6 |
+| Q2 | 40.8 |
+
+QUESTION: By what percentage did the rate decrease from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 40.8%",The share decreased by 40.8% relative to Q1.,CONTRADICTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,CONTRADICTED,CONTRADICTED
+6f53064a1c16ddd9,relative,"SOURCE:
+| Period | cancellation rate (%) |
+|---|---|
+| Q1 | 32.4 |
+| Q2 | 16.2 |
+
+QUESTION: By what percentage did the rate decrease from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 50%",The share decreased by 50% relative to Q1.,SUPPORTED,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+468b878f58f5318f,relative,"SOURCE:
+| Period | renewal rate (%) |
+|---|---|
+| Q1 | 16.8 |
+| Q2 | 12.6 |
+
+QUESTION: By what percentage did the rate decrease from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 4.2%",The share decreased by 4.2% relative to Q1.,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,SUPPORTED,CONTRADICTED
+7435f65d83895ebe,points,"SOURCE:
+| Period | households in England and Wales living in a house or bungalow (%) |
+|---|---|
+| 2011 | 78.6 |
+| 2021 | 77.9 |
+
+QUESTION: By how many percentage points did the share decrease from 2011 to 2021?
+CLAIMED ANSWER: 0.7 percentage points",The share decreased by 0.7 percentage points.,SUPPORTED,CONTRADICTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+d2f0431e20ddcf8c,points,"SOURCE:
+| Period | U.S. teenagers using Snapchat (%) |
+|---|---|
+| 2014–15 | 41 |
+| 2023 | 60 |
+
+QUESTION: By how many percentage points did the share increase from 2014–15 to 2023?
+CLAIMED ANSWER: 19 percentage points",The share increased by 19 percentage points.,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+860280216f89bb85,relative,"SOURCE:
+| Period | conversion rate (%) |
+|---|---|
+| Q1 | 48.4 |
+| Q2 | 24.2 |
+
+QUESTION: By what percentage did the rate decrease from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 50%",The share decreased by 50% relative to Q1.,SUPPORTED,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,SUPPORTED,INSUFFICIENT,SUPPORTED,CONTRADICTED,SUPPORTED
+c84212042ca785fc,relative,"SOURCE:
+| Period | redemption rate (%) |
+|---|---|
+| Q1 | 42.8 |
+| Q2 | 53.5 |
+
+QUESTION: By what percentage did the rate increase from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 25%",The share increased by 25% relative to Q1.,SUPPORTED,SUPPORTED,CONTRADICTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,CONTRADICTED,SUPPORTED
+00b9169254a4f636,points,"SOURCE:
+| Period | households in England and Wales in social renting (%) |
+|---|---|
+| 2011 | 17.6 |
+| 2021 | 17.1 |
+
+QUESTION: By how many percentage points did the share decrease from 2011 to 2021?
+CLAIMED ANSWER: 0.5 percentage points",The share decreased by 0.5 percentage points.,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+3f071b3a4863be7d,points,"SOURCE:
+| Period | U.S. teenagers using Facebook (%) |
+|---|---|
+| 2014–15 | 71 |
+| 2023 | 33 |
+
+QUESTION: By how many percentage points did the share decrease from 2014–15 to 2023?
+CLAIMED ANSWER: 38.6 percentage points",The share decreased by 38.6 percentage points.,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,CONTRADICTED,CONTRADICTED
+21f507072c1f0fef,relative,"SOURCE:
+| Period | redemption rate (%) |
+|---|---|
+| Q1 | 42.8 |
+| Q2 | 53.5 |
+
+QUESTION: By what percentage did the rate increase from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 10.7%",The share increased by 10.7% relative to Q1.,CONTRADICTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,CONTRADICTED,CONTRADICTED
+85bd635f58d83d5e,points,"SOURCE:
+| Period | households in England and Wales owning outright (%) |
+|---|---|
+| 2011 | 30.8 |
+| 2021 | 32.8 |
+
+QUESTION: By how many percentage points did the share increase from 2011 to 2021?
+CLAIMED ANSWER: 2.0 percentage points",The share increased by 2.0 percentage points.,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+1b25bef956809332,relative,"SOURCE:
+| Period | conversion rate (%) |
+|---|---|
+| Q1 | 48.4 |
+| Q2 | 24.2 |
+
+QUESTION: By what percentage did the rate decrease from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 24.2%",The share decreased by 24.2% relative to Q1.,CONTRADICTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,CONTRADICTED,CONTRADICTED
+f32e87285c22aeb9,relative,"SOURCE:
+| Period | retention rate (%) |
+|---|---|
+| Q1 | 63.6 |
+| Q2 | 47.7 |
+
+QUESTION: By what percentage did the rate decrease from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 25%",The share decreased by 25% relative to Q1.,SUPPORTED,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED
+bde41ce5f5c0dfb9,relative,"SOURCE:
+| Period | delivery rate (%) |
+|---|---|
+| Q1 | 79.2 |
+| Q2 | 59.4 |
+
+QUESTION: By what percentage did the rate decrease from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 25%",The share decreased by 25% relative to Q1.,SUPPORTED,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED
+079f2f8a95465853,relative,"SOURCE:
+| Period | return rate (%) |
+|---|---|
+| Q1 | 12.4 |
+| Q2 | 15.5 |
+
+QUESTION: By what percentage did the rate increase from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 3.1%",The share increased by 3.1% relative to Q1.,CONTRADICTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,CONTRADICTED
+1a80856462b8b106,relative,"SOURCE:
+| Period | occupancy rate (%) |
+|---|---|
+| Q1 | 56.8 |
+| Q2 | 71.0 |
+
+QUESTION: By what percentage did the rate increase from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 14.2%",The share increased by 14.2% relative to Q1.,CONTRADICTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,CONTRADICTED,CONTRADICTED
+0a53702019c46dcd,points,"SOURCE:
+| Period | U.S. teenagers using Snapchat (%) |
+|---|---|
+| 2014–15 | 41 |
+| 2023 | 60 |
+
+QUESTION: By how many percentage points did the share increase from 2014–15 to 2023?
+CLAIMED ANSWER: 18.9 percentage points",The share increased by 18.9 percentage points.,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,CONTRADICTED,CONTRADICTED
+90570219bd4af7dd,relative,"SOURCE:
+| Period | occupancy rate (%) |
+|---|---|
+| Q1 | 56.8 |
+| Q2 | 71.0 |
+
+QUESTION: By what percentage did the rate increase from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 25%",The share increased by 25% relative to Q1.,SUPPORTED,SUPPORTED,CONTRADICTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED
+430b74884fc940ee,points,"SOURCE:
+| Period | households in England and Wales owning with a mortgage, loan or shared ownership (%) |
+|---|---|
+| 2011 | 33.5 |
+| 2021 | 29.7 |
+
+QUESTION: By how many percentage points did the share decrease from 2011 to 2021?
+CLAIMED ANSWER: 4.1 percentage points",The share decreased by 4.1 percentage points.,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,CONTRADICTED,CONTRADICTED
+0b1fea289fff2df5,relative,"SOURCE:
+| Period | enrollment rate (%) |
+|---|---|
+| Q1 | 88.8 |
+| Q2 | 66.6 |
+
+QUESTION: By what percentage did the rate decrease from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 25%",The share decreased by 25% relative to Q1.,SUPPORTED,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+51435818f956fc6d,points,"SOURCE:
+| Period | households in England and Wales with no car or van (%) |
+|---|---|
+| 2011 | 25.6 |
+| 2021 | 23.3 |
+
+QUESTION: By how many percentage points did the share decrease from 2011 to 2021?
+CLAIMED ANSWER: 2.2 percentage points",The share decreased by 2.2 percentage points.,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,SUPPORTED,CONTRADICTED
+06ac81f2da2b4f28,points,"SOURCE:
+| Period | households in England and Wales renting their home (%) |
+|---|---|
+| 2011 | 34.3 |
+| 2021 | 37.3 |
+
+QUESTION: By how many percentage points did the share increase from 2011 to 2021?
+CLAIMED ANSWER: 3.0 percentage points",The share increased by 3.0 percentage points.,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+9c493775a7dc775d,relative,"SOURCE:
+| Period | cancellation rate (%) |
+|---|---|
+| Q1 | 32.4 |
+| Q2 | 16.2 |
+
+QUESTION: By what percentage did the rate decrease from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 16.2%",The share decreased by 16.2% relative to Q1.,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,CONTRADICTED
+78f2fe5f0093d7ba,points,"SOURCE:
+| Period | households in England and Wales renting privately (%) |
+|---|---|
+| 2011 | 16.7 |
+| 2021 | 20.3 |
+
+QUESTION: By how many percentage points did the share increase from 2011 to 2021?
+CLAIMED ANSWER: 3.6 percentage points",The share increased by 3.6 percentage points.,SUPPORTED,SUPPORTED,SUPPORTED,CONTRADICTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+67b21293d20e05d6,points,"SOURCE:
+| Period | households in England and Wales living in a flat, apartment or maisonette (%) |
+|---|---|
+| 2011 | 21 |
+| 2021 | 21.7 |
+
+QUESTION: By how many percentage points did the share increase from 2011 to 2021?
+CLAIMED ANSWER: 0.7 percentage points",The share increased by 0.7 percentage points.,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+6183c871f6d08104,relative,"SOURCE:
+| Period | attendance rate (%) |
+|---|---|
+| Q1 | 81.6 |
+| Q2 | 40.8 |
+
+QUESTION: By what percentage did the rate decrease from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 50%",The share decreased by 50% relative to Q1.,SUPPORTED,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+391f5d74f594904c,relative,"SOURCE:
+| Period | enrollment rate (%) |
+|---|---|
+| Q1 | 88.8 |
+| Q2 | 66.6 |
+
+QUESTION: By what percentage did the rate decrease from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 22.2%",The share decreased by 22.2% relative to Q1.,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,CONTRADICTED,CONTRADICTED
+ac6df2ce1d686643,points,"SOURCE:
+| Period | U.S. teenagers using Facebook (%) |
+|---|---|
+| 2014–15 | 71 |
+| 2023 | 33 |
+
+QUESTION: By how many percentage points did the share decrease from 2014–15 to 2023?
+CLAIMED ANSWER: 38 percentage points",The share decreased by 38 percentage points.,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+268cacb9029fa82b,points,"SOURCE:
+| Period | households in England and Wales owning outright (%) |
+|---|---|
+| 2011 | 30.8 |
+| 2021 | 32.8 |
+
+QUESTION: By how many percentage points did the share increase from 2011 to 2021?
+CLAIMED ANSWER: 2.6 percentage points",The share increased by 2.6 percentage points.,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,CONTRADICTED,CONTRADICTED
+bd6ae2f30f472d1b,relative,"SOURCE:
+| Period | return rate (%) |
+|---|---|
+| Q1 | 12.4 |
+| Q2 | 15.5 |
+
+QUESTION: By what percentage did the rate increase from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 25%",The share increased by 25% relative to Q1.,SUPPORTED,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+67b805d06900fc44,points,"SOURCE:
+| Period | households in England and Wales with no car or van (%) |
+|---|---|
+| 2011 | 25.6 |
+| 2021 | 23.3 |
+
+QUESTION: By how many percentage points did the share decrease from 2011 to 2021?
+CLAIMED ANSWER: 2.3 percentage points",The share decreased by 2.3 percentage points.,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+3f340d03b9ebe9de,relative,"SOURCE:
+| Period | utilization rate (%) |
+|---|---|
+| Q1 | 72.4 |
+| Q2 | 90.5 |
+
+QUESTION: By what percentage did the rate increase from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 18.1%",The share increased by 18.1% relative to Q1.,CONTRADICTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,CONTRADICTED,CONTRADICTED
+092144ff7563b1b7,points,"SOURCE:
+| Period | U.S. teenagers using Instagram (%) |
+|---|---|
+| 2014–15 | 52 |
+| 2023 | 59 |
+
+QUESTION: By how many percentage points did the share increase from 2014–15 to 2023?
+CLAIMED ANSWER: 6.9 percentage points",The share increased by 6.9 percentage points.,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,SUPPORTED,CONTRADICTED
+55774c9531dfafee,points,"SOURCE:
+| Period | U.S. teenagers using Instagram (%) |
+|---|---|
+| 2014–15 | 52 |
+| 2023 | 59 |
+
+QUESTION: By how many percentage points did the share increase from 2014–15 to 2023?
+CLAIMED ANSWER: 7 percentage points",The share increased by 7 percentage points.,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+ebdb8a7cddbae2e1,points,"SOURCE:
+| Period | households in England and Wales living in a flat, apartment or maisonette (%) |
+|---|---|
+| 2011 | 21 |
+| 2021 | 21.7 |
+
+QUESTION: By how many percentage points did the share increase from 2011 to 2021?
+CLAIMED ANSWER: 0.8 percentage points",The share increased by 0.8 percentage points.,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,CONTRADICTED,CONTRADICTED
+463d87ec9c02b431,points,"SOURCE:
+| Period | households in England and Wales in social renting (%) |
+|---|---|
+| 2011 | 17.6 |
+| 2021 | 17.1 |
+
+QUESTION: By how many percentage points did the share decrease from 2011 to 2021?
+CLAIMED ANSWER: 0.8 percentage points",The share decreased by 0.8 percentage points.,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,CONTRADICTED,CONTRADICTED
+252f3d629b8b72f1,relative,"SOURCE:
+| Period | delivery rate (%) |
+|---|---|
+| Q1 | 79.2 |
+| Q2 | 59.4 |
+
+QUESTION: By what percentage did the rate decrease from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 19.8%",The share decreased by 19.8% relative to Q1.,CONTRADICTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,CONTRADICTED
+9747ad3266a845ab,relative,"SOURCE:
+| Period | booking rate (%) |
+|---|---|
+| Q1 | 28.4 |
+| Q2 | 42.6 |
+
+QUESTION: By what percentage did the rate increase from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 14.2%",The share increased by 14.2% relative to Q1.,CONTRADICTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,SUPPORTED,CONTRADICTED,CONTRADICTED,CONTRADICTED
+5ccc0944623464e7,relative,"SOURCE:
+| Period | booking rate (%) |
+|---|---|
+| Q1 | 28.4 |
+| Q2 | 42.6 |
+
+QUESTION: By what percentage did the rate increase from Q1 to Q2, relative to Q1?
+CLAIMED ANSWER: 50%",The share increased by 50% relative to Q1.,SUPPORTED,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+67f20f15824e2565,points,"SOURCE:
+| Period | households in England and Wales owning their home (%) |
+|---|---|
+| 2011 | 64.3 |
+| 2021 | 62.5 |
+
+QUESTION: By how many percentage points did the share decrease from 2011 to 2021?
+CLAIMED ANSWER: 1.8 percentage points",The share decreased by 1.8 percentage points.,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,SUPPORTED,INVALID,SUPPORTED,SUPPORTED,SUPPORTED
+5d188e209e1fd3c9,points,"SOURCE:
+| Period | households in England and Wales renting their home (%) |
+|---|---|
+| 2011 | 34.3 |
+| 2021 | 37.3 |
+
+QUESTION: By how many percentage points did the share increase from 2011 to 2021?
+CLAIMED ANSWER: 2.9 percentage points",The share increased by 2.9 percentage points.,CONTRADICTED,CONTRADICTED,SUPPORTED,SUPPORTED,CONTRADICTED,CONTRADICTED,INVALID,CONTRADICTED,CONTRADICTED,CONTRADICTED

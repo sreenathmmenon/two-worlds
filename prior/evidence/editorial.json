@@ -1,0 +1,16 @@
+{
+  "sha256": "08358c4f77f2e814236a1fc38527d42e69a25e4ac5b26dd175306c47a89e71a1",
+  "rows": 2100,
+  "groups": 700,
+  "worlds": 1400,
+  "modes": {
+    "editor": 900,
+    "audit": 900,
+    "short": 300
+  },
+  "labels": {
+    "SUPPORTED": 700,
+    "INSUFFICIENT": 700,
+    "CONTRADICTED": 700
+  }
+}

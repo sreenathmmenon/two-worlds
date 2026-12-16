@@ -1,0 +1,27 @@
+{
+  "settings": {
+    "base_model_name_or_path": "togethercomputer/Qwen3.5-4B",
+    "peft_type": "LORA",
+    "r": 64,
+    "lora_alpha": 128,
+    "target_modules": [
+      "v_proj",
+      "q_proj",
+      "k_proj",
+      "o_proj",
+      "down_proj",
+      "gate_proj",
+      "up_proj"
+    ],
+    "task_type": "CAUSAL_LM"
+  },
+  "adapter_config.json": "9f54dc30819501798cdb5160251b30a67f9eb45a825824759c1a4cbd4e7d6467",
+  "tensor_count": 256,
+  "sample_keys": [
+    "base_model.model.model.language_model.layers.0.mlp.down_proj.lora_A.weight",
+    "base_model.model.model.language_model.layers.0.mlp.down_proj.lora_B.weight"
+  ],
+  "adapter_model.safetensors": "d487227bce74abf34c9bec69ceff91d98fe1152754aa8811514bec636475e8ae",
+  "sha256": "d0c1ed06e3e5a3c734c55212741266fbbc48f366ce8defdac67f0141f09ae59a",
+  "bytes": 317646956
+}

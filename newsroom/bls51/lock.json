@@ -1,0 +1,14 @@
+{
+  "newsroom/bls51/table.csv": "34b0dc6853b734619a4f909dcfef5dcd38a422eee0c5a05a551aaef13a814e40",
+  "newsroom/bls51/Protocol.md": "bfb9a0541fc6fe7fb4d53f06ef16f405d1426774e99f3f24770d0eb4b78355a8",
+  "newsroom/bls51/prompts.jsonl": "b9184669196b50542cfade6f5ed16e94d4f871a41d7e26db6473a8b5fefc8926",
+  "newsroom/bls_batch.py": "03672b9162c9de616d84c837e8b1c2cafd3960a68f20ecd6e5052a890196d7ea",
+  "newsroom/bls_score.py": "1e2af74b11044280d8901a1bfd057be3afddadf9d526db637dc8ccd472d906b5",
+  "newsroom/engine.py": "18f60834a0a16794b604ecb24530afc0234d35b97ad8143d8c463217dc8882d1",
+  "newsroom/base-lock.json": "36f2153236c2540806819cbbe01413c7cbde1928c57d8d65ecd5a5476dec2e6f",
+  "newsroom/specialist77/checkpoint.json": "aa0bd48ddb694cbed26c176cb06ae726ab43a4d63c4d8130e950a741647555e7",
+  "score.py": "bba162b887fac1b7446ea16dfecb39e8b1b571fb57168a9d926f00a5d48dcbad",
+  "verify.py": "b9ef6343853c91f8055d32694d86077dfb30fd24a60f8870e2902b9bbceb2f00",
+  "proof.py": "3779b9489275d852ceee7484610fc04b06ecebc5a53eda472658fef54db9d189",
+  "data/examples.json": "56497da07ab9652339c243c4edc73722f5934aec720547c20aea07b402c3a96e"
+}

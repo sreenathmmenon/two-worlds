@@ -1,0 +1,20 @@
+{
+  "name": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "gpu": "Tesla T4",
+  "precision": "torch.bfloat16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "thinking": false,
+  "sampling": false,
+  "condition": "adapted",
+  "mode": "short",
+  "limit": 12,
+  "demos": [],
+  "batch": 8,
+  "adapter_sha256": "f0dd2a0d3c6478eef85e6e1639a075ddd0bd10f62a607c8f258c15b57488a484",
+  "adapter_config_sha256": "2007169620110784b3a5356ba2a86d048142c6ad1695c9c5a5593366de572705",
+  "provenance": "Recovered from printed Colab outputs. IDs by input order. Prompt hashes inherited from matching plain control. Run hash identifies this recovery. PEFT version unavailable.",
+  "notebook_sha256": "8fa563b6ea2a12c158ace9928c1e64151997fec6d350b6e565b092341c605ebd",
+  "run_hash": "192aa677ba6aaed4bb717e964b51345c4470ee38fb793173d95681394d14dd85"
+}

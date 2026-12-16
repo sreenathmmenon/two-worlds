@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Worlds • Evidence desk</title>
+<style>
+:root{--ink:#16342f;--muted:#536964;--rule:#cedbd5;--green:#06634c;--red:#a93621;--flat:#f5f6f1;--blue:#325794}
+*{box-sizing:border-box}body{margin:0;background:var(--flat);font:16px/1.55 system-ui,sans-serif;color:var(--ink)}
+main,header>div{max-width:1130px;margin:auto;padding:24px 4%}header{background:#10372f;color:#fff}header>div{display:flex;align-items:center;justify-content:space-between;gap:16px}header b{font:600 28px Georgia,serif}header span,small,label{font-size:12px;font-weight:650;letter-spacing:.06em;text-transform:uppercase}header span{color:#cbe4d9}h1,h2,p{margin:0 0 14px}h1,h2,blockquote{font-family:Georgia,serif;font-weight:500}h1{font-size:clamp(32px,4vw,50px);line-height:1.13;margin-top:12px;letter-spacing:-.03em}h2{font-size:26px}blockquote{font-size:24px;line-height:1.32;margin:12px 0 22px}button,select{background:white;border:1px solid #a5bab0;border-radius:6px;color:var(--ink);padding:10px 12px;font:inherit;cursor:pointer}button:hover,button[aria-pressed=true]{background:#d9f0df;border-color:#187354}button:disabled{opacity:.4;cursor:default}small,label,.muted{color:var(--muted)}section{border:1px solid var(--rule);background:white;border-radius:10px;margin:15px 0;overflow:hidden}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:13px 18px;border-bottom:1px solid var(--rule)}th{font-size:13px;color:var(--muted);background:#f1f5ef}tr:last-child td{border:none}td:not(:first-child){text-align:right}th:not(:first-child){text-align:right}nav,.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}nav{margin:28px 0 10px}nav span{margin-left:auto}article,aside{padding:23px;min-width:0}aside{background:#eff4ee;border-left:1px solid var(--rule)}.grid{display:grid;grid-template-columns:1.05fr 1fr}section .bar{padding:12px 20px;border-bottom:1px solid var(--rule)}.bar small{margin-right:auto}p.source{font:15px/1.55 ui-monospace,monospace;white-space:pre-wrap;padding:14px;background:#f6f7f4;border-radius:6px;overflow-wrap:anywhere}.tag{font:bold 12px/1.5 ui-monospace,monospace;border-radius:4px;display:inline-block;padding:4px 8px;background:#dfe8fa;color:var(--blue)}.SUPPORTED{color:var(--green);background:#d9f1e5}.CONTRADICTED{color:var(--red);background:#fde6dd}.pred{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:10px}aside p{margin-top:8px}.world{margin:10px 0;padding:12px 14px;border-radius:7px;background:white}.world b{font-size:14px}.world div{font-variant-numeric:tabular-nums}.scroll{overflow:auto}.wrong{color:var(--red)}footer{font-size:14px;margin-bottom:42px;color:var(--muted)}:focus-visible{outline:3px solid #c16f25;outline-offset:3px}
+@media(max-width:730px){.grid{grid-template-columns:1fr}aside{border-left:0;border-top:1px solid var(--rule)}nav span{margin-left:0}header span{max-width:145px}td,th{padding:10px}article,aside{padding:16px}.pred{flex-wrap:wrap}}
+
+details{margin:12px 0;border-top:1px solid var(--rule);padding:10px 0 0}
+summary{cursor:pointer;font-size:14px;font-weight:600}summary:hover{color:#06634c}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.58 ui-monospace,monospace}
+.audit-title{margin:24px 0 8px}.audit-title small{font-size:11px}
+</style>
+<header><div><b>Two Worlds</b><span>Evidence desk &nbsp; / &nbsp; Development</span></div></header>
+<main><h1>Can we print that headline?</h1><p class="muted">One group, three related claims. A model earns the group only when it gets all three verdicts right.</p>
+<section class="scroll"><table><thead><tr><th>Qwen3.5-4B</th><th>Complete groups</th><th>Correct verdicts</th><th>False approvals</th><th>Missed approvals</th></tr></thead><tbody id="scores"></tbody></table></section>
+<p class="muted">False approvals count cases where the model endorsed a contradicted or unresolved draft. Lower is better for both kinds of approval error.</p>
+<nav><label for="family">Topic</label><select id="family"><option value="">All topics</option><option value="counts">Counts</option><option value="units">Percentage units</option><option value="overlap">Survey overlap</option></select>
+<label for="filter">Show</label><select id="filter"><option value="">All groups</option><option value="approve">False approvals</option><option value="different">Model disagreements</option><option value="complete">Perfect groups</option></select>
+<span aria-live="polite" id="where"></span><button id="prev" aria-label="Previous group">←</button><button id="next" aria-label="Next group">→</button></nav>
+<section id="panel"><div class="bar" id="tabs"></div><div class="grid"><article id="draft"></article><aside id="key"></aside></div></section>
+<footer>Historical development results • 180 synthetic prompts • Short verdicts only. The reference calculations, hypothetical worlds and corrections come from the verified dataset. The model supplied the verdicts at left. No blind examples appear here.</footer></main>
+<script type="application/json" id="payload">__PAYLOAD__</script>
+<script>
+const by=id=>document.getElementById(id), {rows,models}=JSON.parse(by('payload').textContent);
+const el=(tag,text,cls)=>{const x=document.createElement(tag);x.textContent=text;if(cls)x.className=cls;return x};
+const pill=label=>el('span',label,'tag '+label);
+for(const m of models){let tr=el('tr','');tr.append(el('td',m.name));for(const k of ['complete_groups','accuracy','false_approvals','missed_approvals']){let v=m.metrics[k];tr.append(el('td',v.count+' / '+v.total))}by('scores').append(tr)}
+const all=Array.from(new Set(rows.map(r=>r.group))).map(g=>rows.filter(r=>r.group===g).sort((a,b)=>b.target.worlds.length-a.target.worlds.length));
+const withAudits=rows.some(r=>r.audit);
+if(withAudits){
+ for (const [key,txt] of [['proof','Proof sample'],['valid','Valid adapter proof'],['broken','Missing or invalid adapter proof']]){
+  const item=el('option',txt);item.value=key;by('filter').append(item)
+ }
+}
+let groups=all,i=0,j=0;
+function update(){
+ const f=by('filter').value,topic=by('family').value;
+ groups=all.filter(g=>(!topic||g[0].family===topic)&&(!f||(['proof','valid','broken'].includes(f)?g.some(r=>r.audit&&(f==='proof'||r.audit.adapted.proof===(f==='valid'))):f==='complete'?models.some(m=>g.every(r=>r.pred[m.id]===r.target.verdict)):g.some(r=>f==='approve'?r.target.verdict!=='SUPPORTED'&&Object.values(r.pred).includes('SUPPORTED'):new Set(Object.values(r.pred)).size>1))));
+ i=j=0;show()
+}
+function show(){
+ const g=groups[i];by('prev').disabled=i===0;by('next').disabled=i>=groups.length-1;by('panel').hidden=!g;
+ by('where').textContent=g?'Group '+(i+1)+' of '+groups.length:'No matching groups';if(!g)return;
+ let r=g[j],t=r.target,tabs=by('tabs'),a=by('draft'),b=by('key');tabs.replaceChildren(el('small',r.group.replace('dev-','').replaceAll('-',' ')));
+ g.forEach((x,k)=>{let btn=el('button','Case '+(k+1));btn.setAttribute('aria-pressed',j===k);btn.onclick=()=>{j=k;show();by('tabs').children[k+1].focus()};tabs.append(btn)});
+ a.replaceChildren(el('small','Draft'),el('blockquote',r.claim),el('small','Reported evidence'),el('p',r.evidence,'source'),el('small','Observed model verdicts'));
+ for(const m of models){let p=el('div','','pred'),y=r.pred[m.id];p.append(el('span',m.name),pill(y),el('span',y===t.verdict?'Correct':'Error',y===t.verdict?'':'wrong'));a.append(p)}
+ b.replaceChildren(el('small','Verified reference'),el('p',''));b.lastChild.append(pill(t.verdict));b.append(el('p',t.check));
+ if(t.worlds.length){b.append(el('small','Hypothetical examples'));t.worlds.forEach(([p,q,x,y],k)=>{const w=el('div','','world');w.append(el('b',k?'B  ·  Draft fails':'A  ·  Draft holds'));if(r.family==='overlap')w.append(el('div',p+' both, '+q+' '+r.context[0]+' only, '+x+' '+r.context[1]+' only, '+y+' neither.'));else w.append(el('div',x+' of '+p+'  →  '+y+' of '+q));b.append(w)});b.append(el('small','Ask for'),el('p',t.missing))}
+ b.append(el('small','Safe wording'),el('p',t.rewrite))
+ if(r.audit){
+  const title=el('div','','audit-title');title.append(el('small','Separate detailed responses'));a.append(title);
+  for(const m of models){
+   const d=r.audit[m.id],item=el('details','');
+   const label=d.proof===true?'Valid opposing worlds':d.proof===false?'Missing or invalid proof':d.verdict==='INVALID'?'Invalid format':d.verdict===t.verdict?'Correct verdict':'Wrong verdict';
+   item.append(el('summary',m.name+' · '+label));
+   let text=d.reply;
+   try {text=JSON.stringify(JSON.parse(text),null,2)} catch{}
+   item.append(el('pre',text));a.append(item)
+  }
+ }
+}
+by('prev').onclick=()=>{i--;j=0;show()};by('next').onclick=()=>{i++;j=0;show()};by('filter').onchange=by('family').onchange=update;update()
+</script></html>

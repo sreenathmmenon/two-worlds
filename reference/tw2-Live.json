@@ -1,0 +1,215 @@
+{
+  "adaption": {
+    "name": "Qwen/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "gpu": "Tesla T4",
+    "precision": "torch.bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "thinking": false,
+    "sampling": false,
+    "adapter_sha256": "f0dd2a0d3c6478eef85e6e1639a075ddd0bd10f62a607c8f258c15b57488a484",
+    "adapter_config_sha256": "2007169620110784b3a5356ba2a86d048142c6ad1695c9c5a5593366de572705",
+    "peft": "0.22.0"
+  },
+  "independent": {
+    "adapter_model.safetensors": "c8b8eee7f11936b30b08b58cb0a70d92f7577948c8265070a24a56ab69e59103",
+    "adapter_config.json": "267820b149449eaba40772c66e0439f4b74abd93fe22ee3e18fcaa9d09dcdb10"
+  },
+  "outputs": [
+    {
+      "evidence": "The share of returning readers rose from 20% to 30%. Both readership totals are unavailable.",
+      "claim": "More readers returned.",
+      "raw_adaption": "{\"check\": \"The rates permit either count comparison. In one possible case the counts move from 20 to 30, making the draft true. In another they move from 40 to 30, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total readers in each period.\", \"worlds\": [[100, 100, 20, 30], [200, 100, 40, 30]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of readers that returned rose by 10 percentage points.\"}\n",
+      "raw_colab": "{\"kind\":\"count\",\"before\":20,\"after\":30,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}",
+      "result": {
+        "review": false,
+        "status": "agreement",
+        "facts": {
+          "kind": "count",
+          "before": 20,
+          "after": 30,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": null
+        },
+        "decision": {
+          "check": "At totals 100, 100, the counts are 20, 30. At totals 200, 100, they are 40, 30.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              100,
+              100,
+              20,
+              30
+            ],
+            [
+              200,
+              100,
+              40,
+              30
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 20% to 30%."
+        },
+        "proof_source": "Adaption A, verified"
+      },
+      "caution": "Check figures and interpretation against the source. Both models can agree on an error. Review every draft before publication."
+    },
+    {
+      "evidence": "The share of returning readers rose from 20% to 30%. The readership totals were 500 and 500 respectively.",
+      "claim": "More readers returned.",
+      "raw_adaption": "{\"check\": \"20% of 500 = 100; 30% of 500 = 150. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The number of readers that returned was 100, then 150.\"}\n",
+      "raw_colab": "{\"kind\":\"count\",\"before\":20,\"after\":30,\"early_n\":500,\"late_n\":500,\"op\":\">\",\"value\":null}",
+      "result": {
+        "review": false,
+        "status": "agreement",
+        "facts": {
+          "kind": "count",
+          "before": 20,
+          "after": 30,
+          "early_n": 500,
+          "late_n": 500,
+          "op": ">",
+          "value": null
+        },
+        "decision": {
+          "check": "Earlier = 20% of 500 = 100. Later = 30% of 500 = 150. Compare 150 > 100.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The count went from 100 to 150."
+        },
+        "proof_source": "not needed"
+      },
+      "caution": "Check figures and interpretation against the source. Both models can agree on an error. Review every draft before publication."
+    },
+    {
+      "evidence": "The share of returning readers rose from 20% to 30%. The readership totals were 1000 and 500 respectively.",
+      "claim": "More readers returned.",
+      "raw_adaption": "{\"check\": \"20% of 1000 = 200; 30% of 500 = 150. This draft concerns the number of cases. A change in the rate can differ from a change in the count. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"The number of readers that returned was 200, then 150.\"}\n",
+      "raw_colab": "{\"kind\":\"count\",\"before\":20,\"after\":30,\"early_n\":1000,\"late_n\":500,\"op\":\">\",\"value\":null}",
+      "result": {
+        "review": false,
+        "status": "agreement",
+        "facts": {
+          "kind": "count",
+          "before": 20,
+          "after": 30,
+          "early_n": 1000,
+          "late_n": 500,
+          "op": ">",
+          "value": null
+        },
+        "decision": {
+          "check": "Earlier = 20% of 1000 = 200. Later = 30% of 500 = 150. Compare 150 > 200.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The count went from 200 to 150."
+        },
+        "proof_source": "not needed"
+      },
+      "caution": "Check figures and interpretation against the source. Both models can agree on an error. Review every draft before publication."
+    },
+    {
+      "evidence": "In 2011, 64.3% of households owned their home in England and Wales. By 2021 the share was 62.5%. The extract omits the total number of households in each census.",
+      "claim": "The number of households owning their home fell.",
+      "raw_adaption": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 643 to 625, making the draft true. In another they move from 643 to 1250, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total households in 2011 and 2021.\", \"worlds\": [[1000, 1000, 643, 625], [1000, 2000, 643, 1250]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of households that owned their home was 64.3% in 2011 and 62.5% in 2021.\"}\n",
+      "raw_colab": "{\"kind\":\"count\",\"before\":64.3,\"after\":62.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}",
+      "result": {
+        "review": false,
+        "status": "agreement",
+        "facts": {
+          "kind": "count",
+          "before": 64.3,
+          "after": 62.5,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": null
+        },
+        "decision": {
+          "check": "At totals 1000, 1000, the counts are 643, 625. At totals 1000, 2000, they are 643, 1250.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              1000,
+              1000,
+              643,
+              625
+            ],
+            [
+              1000,
+              2000,
+              643,
+              1250
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 64.3% to 62.5%."
+        },
+        "proof_source": "Adaption A, verified"
+      },
+      "caution": "Check figures and interpretation against the source. Both models can agree on an error. Review every draft before publication."
+    },
+    {
+      "evidence": "In 2011, 64.3% of households owned their home in England and Wales. By 2021 the share was 62.5%. The extract omits the total number of households in each census.",
+      "claim": "The share fell by 1.8 percentage points.",
+      "raw_adaption": "{\"check\": \"1.8 percentage points; 1.8 / 64.3 x 100 = 2.8% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of households that owned their home fell by 1.8 percentage points.\"}\n",
+      "raw_colab": "{\"kind\":\"points\",\"before\":64.3,\"after\":62.5,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":-1.8}",
+      "result": {
+        "review": false,
+        "status": "agreement",
+        "facts": {
+          "kind": "points",
+          "before": 64.3,
+          "after": 62.5,
+          "early_n": null,
+          "late_n": null,
+          "op": "=",
+          "value": -1.8
+        },
+        "decision": {
+          "check": "The signed difference is -1.8 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 64.3% to 62.5%. The signed change was -1.8 percentage points."
+        },
+        "proof_source": "not needed"
+      },
+      "caution": "Check figures and interpretation against the source. Both models can agree on an error. Review every draft before publication."
+    },
+    {
+      "evidence": "In 2011, 64.3% of households owned their home in England and Wales. By 2021 the share was 62.5%. The extract omits the total number of households in each census.",
+      "claim": "The share fell by 1.8% relative to the 2011 share.",
+      "raw_adaption": "{\"check\": \"1.8 percentage points; 1.8 / 64.3 x 100 = 2.8% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of households that owned their home fell by 1.8 percentage points.\"}\n",
+      "raw_colab": "{\"kind\":\"relative\",\"before\":64.3,\"after\":62.5,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":-1.8}",
+      "result": {
+        "review": true,
+        "status": "disagreement",
+        "facts": {
+          "kind": "relative",
+          "before": 64.3,
+          "after": 62.5,
+          "early_n": null,
+          "late_n": null,
+          "op": "=",
+          "value": -1.8
+        },
+        "decision": {
+          "check": "The signed difference is -1.8 percentage points. Dividing by 64.3 and multiplying by 100 gives -1800/643%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 64.3% to 62.5%. The signed change was -1800/643 percent relative to the starting rate."
+        },
+        "proof_source": "not needed"
+      },
+      "caution": "Check figures and interpretation against the source. Both models can agree on an error. Review every draft before publication."
+    }
+  ]
+}

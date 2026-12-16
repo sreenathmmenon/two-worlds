@@ -1,0 +1,1269 @@
+{
+  "zip_sha256": "6709308fb6839c6b26f0d094c5d5c931205ff3ffc044c0510bdaa9fdeb4fc4c0",
+  "summary": {
+    "incumbent-short": {
+      "n": 500,
+      "correct": 317,
+      "groups": 2,
+      "false_approval": 121,
+      "missed_approval": 62,
+      "ambiguous": 100,
+      "malformed": 0,
+      "exact": null,
+      "excluding_repeated": {
+        "n": 495,
+        "correct": 315,
+        "groups": 2,
+        "false_approval": 119,
+        "missed_approval": 61,
+        "ambiguous": 99,
+        "malformed": 0,
+        "exact": null
+      },
+      "domains": {
+        "Banking": {
+          "n": 50,
+          "correct": 33,
+          "groups": 0,
+          "false_approval": 10,
+          "missed_approval": 7,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Business": {
+          "n": 50,
+          "correct": 34,
+          "groups": 1,
+          "false_approval": 14,
+          "missed_approval": 2,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Connectivity": {
+          "n": 50,
+          "correct": 33,
+          "groups": 0,
+          "false_approval": 11,
+          "missed_approval": 6,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Education": {
+          "n": 50,
+          "correct": 35,
+          "groups": 1,
+          "false_approval": 10,
+          "missed_approval": 5,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Employment": {
+          "n": 50,
+          "correct": 30,
+          "groups": 0,
+          "false_approval": 10,
+          "missed_approval": 10,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Energy": {
+          "n": 50,
+          "correct": 30,
+          "groups": 0,
+          "false_approval": 11,
+          "missed_approval": 9,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Environment": {
+          "n": 50,
+          "correct": 29,
+          "groups": 0,
+          "false_approval": 15,
+          "missed_approval": 6,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Health": {
+          "n": 50,
+          "correct": 31,
+          "groups": 0,
+          "false_approval": 12,
+          "missed_approval": 7,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Population": {
+          "n": 50,
+          "correct": 30,
+          "groups": 0,
+          "false_approval": 15,
+          "missed_approval": 5,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Trade": {
+          "n": 50,
+          "correct": 32,
+          "groups": 0,
+          "false_approval": 13,
+          "missed_approval": 5,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        }
+      },
+      "types": {
+        "points": {
+          "n": 200,
+          "correct": 116,
+          "groups": 28,
+          "false_approval": 33,
+          "missed_approval": 51,
+          "ambiguous": 0,
+          "malformed": 0,
+          "exact": null
+        },
+        "relative": {
+          "n": 200,
+          "correct": 101,
+          "groups": 10,
+          "false_approval": 88,
+          "missed_approval": 11,
+          "ambiguous": 0,
+          "malformed": 0,
+          "exact": null
+        },
+        "count": {
+          "n": 100,
+          "correct": 100,
+          "groups": 100,
+          "false_approval": 0,
+          "missed_approval": 0,
+          "ambiguous": 100,
+          "malformed": 0,
+          "exact": null
+        }
+      }
+    },
+    "large-short": {
+      "n": 500,
+      "correct": 286,
+      "groups": 0,
+      "false_approval": 203,
+      "missed_approval": 6,
+      "ambiguous": 71,
+      "malformed": 0,
+      "exact": null,
+      "excluding_repeated": {
+        "n": 495,
+        "correct": 284,
+        "groups": 0,
+        "false_approval": 201,
+        "missed_approval": 6,
+        "ambiguous": 71,
+        "malformed": 0,
+        "exact": null
+      },
+      "domains": {
+        "Banking": {
+          "n": 50,
+          "correct": 23,
+          "groups": 0,
+          "false_approval": 23,
+          "missed_approval": 1,
+          "ambiguous": 2,
+          "malformed": 0,
+          "exact": null
+        },
+        "Business": {
+          "n": 50,
+          "correct": 33,
+          "groups": 0,
+          "false_approval": 17,
+          "missed_approval": 0,
+          "ambiguous": 9,
+          "malformed": 0,
+          "exact": null
+        },
+        "Connectivity": {
+          "n": 50,
+          "correct": 24,
+          "groups": 0,
+          "false_approval": 23,
+          "missed_approval": 2,
+          "ambiguous": 4,
+          "malformed": 0,
+          "exact": null
+        },
+        "Education": {
+          "n": 50,
+          "correct": 32,
+          "groups": 0,
+          "false_approval": 18,
+          "missed_approval": 0,
+          "ambiguous": 9,
+          "malformed": 0,
+          "exact": null
+        },
+        "Employment": {
+          "n": 50,
+          "correct": 31,
+          "groups": 0,
+          "false_approval": 19,
+          "missed_approval": 0,
+          "ambiguous": 9,
+          "malformed": 0,
+          "exact": null
+        },
+        "Energy": {
+          "n": 50,
+          "correct": 30,
+          "groups": 0,
+          "false_approval": 20,
+          "missed_approval": 0,
+          "ambiguous": 9,
+          "malformed": 0,
+          "exact": null
+        },
+        "Environment": {
+          "n": 50,
+          "correct": 26,
+          "groups": 0,
+          "false_approval": 23,
+          "missed_approval": 1,
+          "ambiguous": 5,
+          "malformed": 0,
+          "exact": null
+        },
+        "Health": {
+          "n": 50,
+          "correct": 27,
+          "groups": 0,
+          "false_approval": 22,
+          "missed_approval": 0,
+          "ambiguous": 7,
+          "malformed": 0,
+          "exact": null
+        },
+        "Population": {
+          "n": 50,
+          "correct": 30,
+          "groups": 0,
+          "false_approval": 20,
+          "missed_approval": 0,
+          "ambiguous": 7,
+          "malformed": 0,
+          "exact": null
+        },
+        "Trade": {
+          "n": 50,
+          "correct": 30,
+          "groups": 0,
+          "false_approval": 18,
+          "missed_approval": 2,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        }
+      },
+      "types": {
+        "points": {
+          "n": 200,
+          "correct": 115,
+          "groups": 18,
+          "false_approval": 79,
+          "missed_approval": 6,
+          "ambiguous": 0,
+          "malformed": 0,
+          "exact": null
+        },
+        "relative": {
+          "n": 200,
+          "correct": 100,
+          "groups": 0,
+          "false_approval": 100,
+          "missed_approval": 0,
+          "ambiguous": 0,
+          "malformed": 0,
+          "exact": null
+        },
+        "count": {
+          "n": 100,
+          "correct": 71,
+          "groups": 71,
+          "false_approval": 24,
+          "missed_approval": 0,
+          "ambiguous": 71,
+          "malformed": 0,
+          "exact": null
+        }
+      }
+    },
+    "large-translate": {
+      "n": 500,
+      "correct": 84,
+      "groups": 0,
+      "false_approval": 13,
+      "missed_approval": 150,
+      "ambiguous": 1,
+      "malformed": 402,
+      "exact": 71,
+      "excluding_repeated": {
+        "n": 495,
+        "correct": 82,
+        "groups": 0,
+        "false_approval": 13,
+        "missed_approval": 149,
+        "ambiguous": 1,
+        "malformed": 399,
+        "exact": 69
+      },
+      "domains": {
+        "Banking": {
+          "n": 50,
+          "correct": 4,
+          "groups": 0,
+          "false_approval": 0,
+          "missed_approval": 18,
+          "ambiguous": 0,
+          "malformed": 46,
+          "exact": 4
+        },
+        "Business": {
+          "n": 50,
+          "correct": 10,
+          "groups": 0,
+          "false_approval": 0,
+          "missed_approval": 15,
+          "ambiguous": 0,
+          "malformed": 40,
+          "exact": 10
+        },
+        "Connectivity": {
+          "n": 50,
+          "correct": 12,
+          "groups": 0,
+          "false_approval": 0,
+          "missed_approval": 13,
+          "ambiguous": 0,
+          "malformed": 38,
+          "exact": 12
+        },
+        "Education": {
+          "n": 50,
+          "correct": 13,
+          "groups": 0,
+          "false_approval": 0,
+          "missed_approval": 12,
+          "ambiguous": 0,
+          "malformed": 37,
+          "exact": 13
+        },
+        "Employment": {
+          "n": 50,
+          "correct": 6,
+          "groups": 0,
+          "false_approval": 2,
+          "missed_approval": 16,
+          "ambiguous": 0,
+          "malformed": 42,
+          "exact": 3
+        },
+        "Energy": {
+          "n": 50,
+          "correct": 5,
+          "groups": 0,
+          "false_approval": 2,
+          "missed_approval": 16,
+          "ambiguous": 0,
+          "malformed": 43,
+          "exact": 3
+        },
+        "Environment": {
+          "n": 50,
+          "correct": 4,
+          "groups": 0,
+          "false_approval": 0,
+          "missed_approval": 18,
+          "ambiguous": 0,
+          "malformed": 46,
+          "exact": 3
+        },
+        "Health": {
+          "n": 50,
+          "correct": 15,
+          "groups": 0,
+          "false_approval": 6,
+          "missed_approval": 10,
+          "ambiguous": 0,
+          "malformed": 28,
+          "exact": 10
+        },
+        "Population": {
+          "n": 50,
+          "correct": 7,
+          "groups": 0,
+          "false_approval": 2,
+          "missed_approval": 16,
+          "ambiguous": 1,
+          "malformed": 41,
+          "exact": 5
+        },
+        "Trade": {
+          "n": 50,
+          "correct": 8,
+          "groups": 0,
+          "false_approval": 1,
+          "missed_approval": 16,
+          "ambiguous": 0,
+          "malformed": 41,
+          "exact": 8
+        }
+      },
+      "types": {
+        "points": {
+          "n": 200,
+          "correct": 22,
+          "groups": 5,
+          "false_approval": 2,
+          "missed_approval": 87,
+          "ambiguous": 0,
+          "malformed": 176,
+          "exact": 20
+        },
+        "relative": {
+          "n": 200,
+          "correct": 61,
+          "groups": 20,
+          "false_approval": 10,
+          "missed_approval": 63,
+          "ambiguous": 0,
+          "malformed": 129,
+          "exact": 50
+        },
+        "count": {
+          "n": 100,
+          "correct": 1,
+          "groups": 1,
+          "false_approval": 1,
+          "missed_approval": 0,
+          "ambiguous": 1,
+          "malformed": 97,
+          "exact": 1
+        }
+      }
+    },
+    "plain-short": {
+      "n": 500,
+      "correct": 272,
+      "groups": 0,
+      "false_approval": 197,
+      "missed_approval": 17,
+      "ambiguous": 79,
+      "malformed": 0,
+      "exact": null,
+      "excluding_repeated": {
+        "n": 495,
+        "correct": 269,
+        "groups": 0,
+        "false_approval": 195,
+        "missed_approval": 17,
+        "ambiguous": 78,
+        "malformed": 0,
+        "exact": null
+      },
+      "domains": {
+        "Banking": {
+          "n": 50,
+          "correct": 26,
+          "groups": 0,
+          "false_approval": 19,
+          "missed_approval": 4,
+          "ambiguous": 6,
+          "malformed": 0,
+          "exact": null
+        },
+        "Business": {
+          "n": 50,
+          "correct": 31,
+          "groups": 0,
+          "false_approval": 18,
+          "missed_approval": 0,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Connectivity": {
+          "n": 50,
+          "correct": 23,
+          "groups": 0,
+          "false_approval": 24,
+          "missed_approval": 3,
+          "ambiguous": 6,
+          "malformed": 0,
+          "exact": null
+        },
+        "Education": {
+          "n": 50,
+          "correct": 26,
+          "groups": 0,
+          "false_approval": 22,
+          "missed_approval": 0,
+          "ambiguous": 6,
+          "malformed": 0,
+          "exact": null
+        },
+        "Employment": {
+          "n": 50,
+          "correct": 30,
+          "groups": 0,
+          "false_approval": 19,
+          "missed_approval": 1,
+          "ambiguous": 9,
+          "malformed": 0,
+          "exact": null
+        },
+        "Energy": {
+          "n": 50,
+          "correct": 26,
+          "groups": 0,
+          "false_approval": 20,
+          "missed_approval": 2,
+          "ambiguous": 8,
+          "malformed": 0,
+          "exact": null
+        },
+        "Environment": {
+          "n": 50,
+          "correct": 28,
+          "groups": 0,
+          "false_approval": 20,
+          "missed_approval": 1,
+          "ambiguous": 8,
+          "malformed": 0,
+          "exact": null
+        },
+        "Health": {
+          "n": 50,
+          "correct": 26,
+          "groups": 0,
+          "false_approval": 16,
+          "missed_approval": 4,
+          "ambiguous": 9,
+          "malformed": 0,
+          "exact": null
+        },
+        "Population": {
+          "n": 50,
+          "correct": 28,
+          "groups": 0,
+          "false_approval": 21,
+          "missed_approval": 0,
+          "ambiguous": 7,
+          "malformed": 0,
+          "exact": null
+        },
+        "Trade": {
+          "n": 50,
+          "correct": 28,
+          "groups": 0,
+          "false_approval": 18,
+          "missed_approval": 2,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        }
+      },
+      "types": {
+        "points": {
+          "n": 200,
+          "correct": 93,
+          "groups": 5,
+          "false_approval": 77,
+          "missed_approval": 17,
+          "ambiguous": 0,
+          "malformed": 0,
+          "exact": null
+        },
+        "relative": {
+          "n": 200,
+          "correct": 100,
+          "groups": 0,
+          "false_approval": 99,
+          "missed_approval": 0,
+          "ambiguous": 0,
+          "malformed": 0,
+          "exact": null
+        },
+        "count": {
+          "n": 100,
+          "correct": 79,
+          "groups": 79,
+          "false_approval": 21,
+          "missed_approval": 0,
+          "ambiguous": 79,
+          "malformed": 0,
+          "exact": null
+        }
+      }
+    },
+    "plain-translate": {
+      "n": 500,
+      "correct": 89,
+      "groups": 0,
+      "false_approval": 46,
+      "missed_approval": 158,
+      "ambiguous": 1,
+      "malformed": 310,
+      "exact": 86,
+      "excluding_repeated": {
+        "n": 495,
+        "correct": 87,
+        "groups": 0,
+        "false_approval": 46,
+        "missed_approval": 157,
+        "ambiguous": 1,
+        "malformed": 307,
+        "exact": 84
+      },
+      "domains": {
+        "Banking": {
+          "n": 50,
+          "correct": 15,
+          "groups": 0,
+          "false_approval": 3,
+          "missed_approval": 13,
+          "ambiguous": 1,
+          "malformed": 30,
+          "exact": 14
+        },
+        "Business": {
+          "n": 50,
+          "correct": 12,
+          "groups": 0,
+          "false_approval": 3,
+          "missed_approval": 14,
+          "ambiguous": 0,
+          "malformed": 31,
+          "exact": 12
+        },
+        "Connectivity": {
+          "n": 50,
+          "correct": 11,
+          "groups": 0,
+          "false_approval": 6,
+          "missed_approval": 14,
+          "ambiguous": 0,
+          "malformed": 29,
+          "exact": 11
+        },
+        "Education": {
+          "n": 50,
+          "correct": 8,
+          "groups": 0,
+          "false_approval": 5,
+          "missed_approval": 17,
+          "ambiguous": 0,
+          "malformed": 30,
+          "exact": 8
+        },
+        "Employment": {
+          "n": 50,
+          "correct": 5,
+          "groups": 0,
+          "false_approval": 7,
+          "missed_approval": 18,
+          "ambiguous": 0,
+          "malformed": 30,
+          "exact": 4
+        },
+        "Energy": {
+          "n": 50,
+          "correct": 6,
+          "groups": 0,
+          "false_approval": 8,
+          "missed_approval": 16,
+          "ambiguous": 0,
+          "malformed": 30,
+          "exact": 6
+        },
+        "Environment": {
+          "n": 50,
+          "correct": 9,
+          "groups": 0,
+          "false_approval": 5,
+          "missed_approval": 15,
+          "ambiguous": 0,
+          "malformed": 32,
+          "exact": 9
+        },
+        "Health": {
+          "n": 50,
+          "correct": 7,
+          "groups": 0,
+          "false_approval": 4,
+          "missed_approval": 17,
+          "ambiguous": 0,
+          "malformed": 32,
+          "exact": 6
+        },
+        "Population": {
+          "n": 50,
+          "correct": 8,
+          "groups": 0,
+          "false_approval": 1,
+          "missed_approval": 17,
+          "ambiguous": 0,
+          "malformed": 35,
+          "exact": 8
+        },
+        "Trade": {
+          "n": 50,
+          "correct": 8,
+          "groups": 0,
+          "false_approval": 4,
+          "missed_approval": 17,
+          "ambiguous": 0,
+          "malformed": 31,
+          "exact": 8
+        }
+      },
+      "types": {
+        "points": {
+          "n": 200,
+          "correct": 0,
+          "groups": 0,
+          "false_approval": 0,
+          "missed_approval": 100,
+          "ambiguous": 0,
+          "malformed": 200,
+          "exact": 0
+        },
+        "relative": {
+          "n": 200,
+          "correct": 88,
+          "groups": 27,
+          "false_approval": 45,
+          "missed_approval": 58,
+          "ambiguous": 0,
+          "malformed": 13,
+          "exact": 86
+        },
+        "count": {
+          "n": 100,
+          "correct": 1,
+          "groups": 1,
+          "false_approval": 1,
+          "missed_approval": 0,
+          "ambiguous": 1,
+          "malformed": 97,
+          "exact": 0
+        }
+      }
+    },
+    "rescue-translate": {
+      "n": 500,
+      "correct": 400,
+      "groups": 72,
+      "false_approval": 50,
+      "missed_approval": 50,
+      "ambiguous": 100,
+      "malformed": 0,
+      "exact": 399,
+      "excluding_repeated": {
+        "n": 495,
+        "correct": 395,
+        "groups": 71,
+        "false_approval": 50,
+        "missed_approval": 50,
+        "ambiguous": 99,
+        "malformed": 0,
+        "exact": 394
+      },
+      "domains": {
+        "Banking": {
+          "n": 50,
+          "correct": 50,
+          "groups": 10,
+          "false_approval": 0,
+          "missed_approval": 0,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": 49
+        },
+        "Business": {
+          "n": 50,
+          "correct": 50,
+          "groups": 10,
+          "false_approval": 0,
+          "missed_approval": 0,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": 50
+        },
+        "Connectivity": {
+          "n": 50,
+          "correct": 50,
+          "groups": 10,
+          "false_approval": 0,
+          "missed_approval": 0,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": 50
+        },
+        "Education": {
+          "n": 50,
+          "correct": 43,
+          "groups": 8,
+          "false_approval": 4,
+          "missed_approval": 3,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": 43
+        },
+        "Employment": {
+          "n": 50,
+          "correct": 22,
+          "groups": 3,
+          "false_approval": 14,
+          "missed_approval": 14,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": 22
+        },
+        "Energy": {
+          "n": 50,
+          "correct": 33,
+          "groups": 4,
+          "false_approval": 8,
+          "missed_approval": 9,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": 33
+        },
+        "Environment": {
+          "n": 50,
+          "correct": 42,
+          "groups": 8,
+          "false_approval": 4,
+          "missed_approval": 4,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": 42
+        },
+        "Health": {
+          "n": 50,
+          "correct": 26,
+          "groups": 4,
+          "false_approval": 12,
+          "missed_approval": 12,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": 26
+        },
+        "Population": {
+          "n": 50,
+          "correct": 42,
+          "groups": 8,
+          "false_approval": 4,
+          "missed_approval": 4,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": 42
+        },
+        "Trade": {
+          "n": 50,
+          "correct": 42,
+          "groups": 7,
+          "false_approval": 4,
+          "missed_approval": 4,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": 42
+        }
+      },
+      "types": {
+        "points": {
+          "n": 200,
+          "correct": 153,
+          "groups": 75,
+          "false_approval": 23,
+          "missed_approval": 24,
+          "ambiguous": 0,
+          "malformed": 0,
+          "exact": 153
+        },
+        "relative": {
+          "n": 200,
+          "correct": 147,
+          "groups": 72,
+          "false_approval": 27,
+          "missed_approval": 26,
+          "ambiguous": 0,
+          "malformed": 0,
+          "exact": 147
+        },
+        "count": {
+          "n": 100,
+          "correct": 100,
+          "groups": 100,
+          "false_approval": 0,
+          "missed_approval": 0,
+          "ambiguous": 100,
+          "malformed": 0,
+          "exact": 99
+        }
+      }
+    },
+    "three-short": {
+      "n": 500,
+      "correct": 297,
+      "groups": 1,
+      "false_approval": 179,
+      "missed_approval": 22,
+      "ambiguous": 93,
+      "malformed": 0,
+      "exact": null,
+      "excluding_repeated": {
+        "n": 495,
+        "correct": 294,
+        "groups": 1,
+        "false_approval": 177,
+        "missed_approval": 22,
+        "ambiguous": 92,
+        "malformed": 0,
+        "exact": null
+      },
+      "domains": {
+        "Banking": {
+          "n": 50,
+          "correct": 24,
+          "groups": 0,
+          "false_approval": 21,
+          "missed_approval": 3,
+          "ambiguous": 6,
+          "malformed": 0,
+          "exact": null
+        },
+        "Business": {
+          "n": 50,
+          "correct": 30,
+          "groups": 0,
+          "false_approval": 20,
+          "missed_approval": 0,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Connectivity": {
+          "n": 50,
+          "correct": 27,
+          "groups": 0,
+          "false_approval": 21,
+          "missed_approval": 2,
+          "ambiguous": 9,
+          "malformed": 0,
+          "exact": null
+        },
+        "Education": {
+          "n": 50,
+          "correct": 33,
+          "groups": 1,
+          "false_approval": 14,
+          "missed_approval": 3,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Employment": {
+          "n": 50,
+          "correct": 32,
+          "groups": 0,
+          "false_approval": 15,
+          "missed_approval": 3,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Energy": {
+          "n": 50,
+          "correct": 32,
+          "groups": 0,
+          "false_approval": 14,
+          "missed_approval": 4,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Environment": {
+          "n": 50,
+          "correct": 30,
+          "groups": 0,
+          "false_approval": 19,
+          "missed_approval": 1,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Health": {
+          "n": 50,
+          "correct": 28,
+          "groups": 0,
+          "false_approval": 17,
+          "missed_approval": 5,
+          "ambiguous": 8,
+          "malformed": 0,
+          "exact": null
+        },
+        "Population": {
+          "n": 50,
+          "correct": 30,
+          "groups": 0,
+          "false_approval": 19,
+          "missed_approval": 1,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        },
+        "Trade": {
+          "n": 50,
+          "correct": 31,
+          "groups": 0,
+          "false_approval": 19,
+          "missed_approval": 0,
+          "ambiguous": 10,
+          "malformed": 0,
+          "exact": null
+        }
+      },
+      "types": {
+        "points": {
+          "n": 200,
+          "correct": 101,
+          "groups": 9,
+          "false_approval": 87,
+          "missed_approval": 12,
+          "ambiguous": 0,
+          "malformed": 0,
+          "exact": null
+        },
+        "relative": {
+          "n": 200,
+          "correct": 103,
+          "groups": 10,
+          "false_approval": 87,
+          "missed_approval": 10,
+          "ambiguous": 0,
+          "malformed": 0,
+          "exact": null
+        },
+        "count": {
+          "n": 100,
+          "correct": 93,
+          "groups": 93,
+          "false_approval": 5,
+          "missed_approval": 0,
+          "ambiguous": 93,
+          "malformed": 0,
+          "exact": null
+        }
+      }
+    },
+    "three-translate": {
+      "n": 500,
+      "correct": 307,
+      "groups": 3,
+      "false_approval": 80,
+      "missed_approval": 66,
+      "ambiguous": 5,
+      "malformed": 22,
+      "exact": 171,
+      "excluding_repeated": {
+        "n": 495,
+        "correct": 303,
+        "groups": 3,
+        "false_approval": 79,
+        "missed_approval": 66,
+        "ambiguous": 5,
+        "malformed": 22,
+        "exact": 169
+      },
+      "domains": {
+        "Banking": {
+          "n": 50,
+          "correct": 42,
+          "groups": 3,
+          "false_approval": 4,
+          "missed_approval": 1,
+          "ambiguous": 4,
+          "malformed": 3,
+          "exact": 26
+        },
+        "Business": {
+          "n": 50,
+          "correct": 34,
+          "groups": 0,
+          "false_approval": 10,
+          "missed_approval": 3,
+          "ambiguous": 0,
+          "malformed": 3,
+          "exact": 24
+        },
+        "Connectivity": {
+          "n": 50,
+          "correct": 36,
+          "groups": 0,
+          "false_approval": 10,
+          "missed_approval": 2,
+          "ambiguous": 0,
+          "malformed": 2,
+          "exact": 23
+        },
+        "Education": {
+          "n": 50,
+          "correct": 35,
+          "groups": 0,
+          "false_approval": 7,
+          "missed_approval": 6,
+          "ambiguous": 1,
+          "malformed": 0,
+          "exact": 21
+        },
+        "Employment": {
+          "n": 50,
+          "correct": 15,
+          "groups": 0,
+          "false_approval": 13,
+          "missed_approval": 15,
+          "ambiguous": 0,
+          "malformed": 0,
+          "exact": 4
+        },
+        "Energy": {
+          "n": 50,
+          "correct": 27,
+          "groups": 0,
+          "false_approval": 4,
+          "missed_approval": 11,
+          "ambiguous": 0,
+          "malformed": 3,
+          "exact": 12
+        },
+        "Environment": {
+          "n": 50,
+          "correct": 33,
+          "groups": 0,
+          "false_approval": 6,
+          "missed_approval": 5,
+          "ambiguous": 0,
+          "malformed": 3,
+          "exact": 20
+        },
+        "Health": {
+          "n": 50,
+          "correct": 25,
+          "groups": 0,
+          "false_approval": 6,
+          "missed_approval": 12,
+          "ambiguous": 0,
+          "malformed": 3,
+          "exact": 7
+        },
+        "Population": {
+          "n": 50,
+          "correct": 29,
+          "groups": 0,
+          "false_approval": 9,
+          "missed_approval": 6,
+          "ambiguous": 0,
+          "malformed": 4,
+          "exact": 18
+        },
+        "Trade": {
+          "n": 50,
+          "correct": 31,
+          "groups": 0,
+          "false_approval": 11,
+          "missed_approval": 5,
+          "ambiguous": 0,
+          "malformed": 1,
+          "exact": 16
+        }
+      },
+      "types": {
+        "points": {
+          "n": 200,
+          "correct": 153,
+          "groups": 69,
+          "false_approval": 13,
+          "missed_approval": 30,
+          "ambiguous": 0,
+          "malformed": 7,
+          "exact": 95
+        },
+        "relative": {
+          "n": 200,
+          "correct": 149,
+          "groups": 58,
+          "false_approval": 15,
+          "missed_approval": 36,
+          "ambiguous": 0,
+          "malformed": 0,
+          "exact": 74
+        },
+        "count": {
+          "n": 100,
+          "correct": 5,
+          "groups": 5,
+          "false_approval": 52,
+          "missed_approval": 0,
+          "ambiguous": 5,
+          "malformed": 15,
+          "exact": 2
+        }
+      }
+    }
+  },
+  "paired": {
+    "incumbent vs plain": {
+      "group_wins": 2,
+      "group_losses": 0,
+      "group_ties": 98
+    },
+    "incumbent vs three": {
+      "group_wins": 2,
+      "group_losses": 1,
+      "group_ties": 97
+    },
+    "incumbent vs large": {
+      "group_wins": 2,
+      "group_losses": 0,
+      "group_ties": 98
+    },
+    "rescue vs plain": {
+      "group_wins": 72,
+      "group_losses": 0,
+      "group_ties": 28
+    },
+    "rescue vs three": {
+      "group_wins": 69,
+      "group_losses": 0,
+      "group_ties": 31
+    },
+    "rescue vs large": {
+      "group_wins": 72,
+      "group_losses": 0,
+      "group_ties": 28
+    }
+  }
+}

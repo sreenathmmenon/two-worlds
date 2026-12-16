@@ -1,0 +1,49 @@
+{
+  "review": false,
+  "status": "agreement",
+  "facts": {
+    "kind": "count",
+    "before": 64.3,
+    "after": 62.5,
+    "early_n": null,
+    "late_n": null,
+    "op": "<",
+    "value": null
+  },
+  "decision": {
+    "check": "At totals 1000, 1000, the counts are 643, 625. At totals 1000, 2000, they are 643, 1250.",
+    "missing": "Request both population totals.",
+    "worlds": [
+      [
+        1000,
+        1000,
+        643,
+        625
+      ],
+      [
+        1000,
+        2000,
+        643,
+        1250
+      ]
+    ],
+    "verdict": "INSUFFICIENT",
+    "rewrite": "The share moved from 64.3% to 62.5%."
+  },
+  "proof_source": "Adaption A, verified",
+  "audit": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 643 to 625, making the draft true. In another they move from 643 to 1250, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total households in 2011 and 2021.\", \"worlds\": [[1000, 1000, 643, 625], [1000, 2000, 643, 1250]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of households in England and Wales that owned their home was 64.3% in 2011 and 62.5% in 2021.\"}",
+  "translation": "{\"kind\":\"count\",\"before\":64.3,\"after\":62.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}",
+  "hashes": {
+    "adaption": "f0dd2a0d3c6478eef85e6e1639a075ddd0bd10f62a607c8f258c15b57488a484",
+    "independent": "c8b8eee7f11936b30b08b58cb0a70d92f7577948c8265070a24a56ab69e59103"
+  },
+  "concerns": [],
+  "request": {
+    "evidence": "The share of households in England and Wales owning their home fell from 64.3% in 2011 to 62.5% in 2021. Neither household total is supplied.",
+    "claim": "Fewer households owned their home in 2021.",
+    "exact": true
+  },
+  "precision": "Local MLX 4-bit Qwen3.5-4B, greedy, thinking off",
+  "scope": "Conditional arithmetic only. Check dates, population, units and wording before use.",
+  "seconds": 9.9
+}

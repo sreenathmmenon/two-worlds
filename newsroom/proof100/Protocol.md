@@ -1,0 +1,5 @@
+# Can the model demonstrate ambiguity?
+
+Exploratory follow-up chosen after the Field 500 labels were known. Reuse all 100 hidden-count questions from Field 500. None of the four threshold questions per group is included. All 100 answers are insufficient, so label accuracy alone is uninformative. Measure whether each model independently returns two feasible populations that reverse the headline in the requested order. Require a valid structured audit, an insufficient verdict, a non-empty request for missing information and two whole-number tables satisfying the known rates and the truth conditions. Free text quality and the correctness of the rewrite are outside this metric.
+
+Use the original audit prompt, original three audit demonstrations, local 4-bit MLX runtime, greedy decoding and a 320-token cap for the base, base with demonstrations, and Adaption A. No companion, no correction and no replacing model output with checker examples. Use the checker only to grade. This subset is not independent evidence of generalization. Only the proof format is new to this comparison.

@@ -1,0 +1,955 @@
+{
+  "gold-plain-translate": {
+    "n": 204,
+    "correct": 33,
+    "exact": 12,
+    "invalid": 146,
+    "proof": 3,
+    "false_approval": 9,
+    "missed": 58,
+    "positive": 72,
+    "unknown": 60,
+    "groups": 60,
+    "perfect": 1,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "INVALID": 49,
+        "CONTRADICTED": 9,
+        "SUPPORTED": 14
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 16,
+        "INVALID": 49,
+        "SUPPORTED": 7
+      },
+      "INSUFFICIENT": {
+        "CONTRADICTED": 7,
+        "INVALID": 48,
+        "SUPPORTED": 2,
+        "INSUFFICIENT": 3
+      }
+    }
+  },
+  "sources-plain-translate": {
+    "n": 36,
+    "correct": 4,
+    "exact": 3,
+    "invalid": 25,
+    "proof": 0,
+    "false_approval": 6,
+    "missed": 12,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 0,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "INVALID": 11,
+        "CONTRADICTED": 1
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 6,
+        "CONTRADICTED": 4,
+        "INVALID": 2
+      },
+      "INSUFFICIENT": {
+        "INVALID": 12
+      }
+    }
+  },
+  "bridge-plain-translate": {
+    "n": 48,
+    "correct": 16,
+    "exact": 12,
+    "invalid": 24,
+    "proof": 0,
+    "false_approval": 7,
+    "missed": 14,
+    "positive": 24,
+    "unknown": 0,
+    "groups": 24,
+    "perfect": 4,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "CONTRADICTED": 1,
+        "SUPPORTED": 10,
+        "INVALID": 13
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 6,
+        "INVALID": 11,
+        "SUPPORTED": 7
+      },
+      "INSUFFICIENT": {}
+    }
+  },
+  "gold-three-translate": {
+    "n": 204,
+    "correct": 73,
+    "exact": 53,
+    "invalid": 83,
+    "proof": 13,
+    "false_approval": 24,
+    "missed": 40,
+    "positive": 72,
+    "unknown": 60,
+    "groups": 60,
+    "perfect": 10,
+    "controls": 15,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 32,
+        "INVALID": 33,
+        "CONTRADICTED": 7
+      },
+      "CONTRADICTED": {
+        "INVALID": 29,
+        "CONTRADICTED": 28,
+        "SUPPORTED": 15
+      },
+      "INSUFFICIENT": {
+        "SUPPORTED": 9,
+        "CONTRADICTED": 17,
+        "INVALID": 21,
+        "INSUFFICIENT": 13
+      }
+    }
+  },
+  "sources-three-translate": {
+    "n": 36,
+    "correct": 22,
+    "exact": 20,
+    "invalid": 1,
+    "proof": 0,
+    "false_approval": 5,
+    "missed": 2,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 0,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 10,
+        "CONTRADICTED": 2
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 12
+      },
+      "INSUFFICIENT": {
+        "CONTRADICTED": 6,
+        "INVALID": 1,
+        "SUPPORTED": 5
+      }
+    }
+  },
+  "bridge-three-translate": {
+    "n": 48,
+    "correct": 48,
+    "exact": 48,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 0,
+    "missed": 0,
+    "positive": 24,
+    "unknown": 0,
+    "groups": 24,
+    "perfect": 24,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 24
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 24
+      },
+      "INSUFFICIENT": {}
+    }
+  },
+  "gold-incumbent-translate": {
+    "n": 204,
+    "correct": 0,
+    "exact": 0,
+    "invalid": 204,
+    "proof": 0,
+    "false_approval": 0,
+    "missed": 72,
+    "positive": 72,
+    "unknown": 60,
+    "groups": 60,
+    "perfect": 0,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "INVALID": 72
+      },
+      "CONTRADICTED": {
+        "INVALID": 72
+      },
+      "INSUFFICIENT": {
+        "INVALID": 60
+      }
+    }
+  },
+  "sources-incumbent-translate": {
+    "n": 36,
+    "correct": 0,
+    "exact": 0,
+    "invalid": 36,
+    "proof": 0,
+    "false_approval": 0,
+    "missed": 12,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 0,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "INVALID": 12
+      },
+      "CONTRADICTED": {
+        "INVALID": 12
+      },
+      "INSUFFICIENT": {
+        "INVALID": 12
+      }
+    }
+  },
+  "bridge-incumbent-translate": {
+    "n": 48,
+    "correct": 0,
+    "exact": 0,
+    "invalid": 48,
+    "proof": 0,
+    "false_approval": 0,
+    "missed": 24,
+    "positive": 24,
+    "unknown": 0,
+    "groups": 24,
+    "perfect": 0,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "INVALID": 24
+      },
+      "CONTRADICTED": {
+        "INVALID": 24
+      },
+      "INSUFFICIENT": {}
+    }
+  },
+  "gold-plain-short": {
+    "n": 204,
+    "correct": 102,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 37,
+    "missed": 28,
+    "positive": 72,
+    "unknown": 60,
+    "groups": 60,
+    "perfect": 0,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "INSUFFICIENT": 28,
+        "SUPPORTED": 44
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 34,
+        "INSUFFICIENT": 37,
+        "CONTRADICTED": 1
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 57,
+        "SUPPORTED": 3
+      }
+    }
+  },
+  "sources-plain-short": {
+    "n": 36,
+    "correct": 22,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 14,
+    "missed": 0,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 0,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 12
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 12
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 10,
+        "SUPPORTED": 2
+      }
+    }
+  },
+  "bridge-plain-short": {
+    "n": 48,
+    "correct": 21,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 24,
+    "missed": 3,
+    "positive": 24,
+    "unknown": 0,
+    "groups": 24,
+    "perfect": 0,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "INSUFFICIENT": 3,
+        "SUPPORTED": 21
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 24
+      },
+      "INSUFFICIENT": {}
+    }
+  },
+  "gold-three-short": {
+    "n": 204,
+    "correct": 116,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 25,
+    "missed": 37,
+    "positive": 72,
+    "unknown": 60,
+    "groups": 60,
+    "perfect": 10,
+    "controls": 1,
+    "confusion": {
+      "SUPPORTED": {
+        "INSUFFICIENT": 23,
+        "SUPPORTED": 35,
+        "CONTRADICTED": 14
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 24,
+        "INSUFFICIENT": 26,
+        "CONTRADICTED": 22
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 59,
+        "SUPPORTED": 1
+      }
+    }
+  },
+  "sources-three-short": {
+    "n": 36,
+    "correct": 24,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 12,
+    "missed": 0,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 0,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 12
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 12
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 12
+      }
+    }
+  },
+  "bridge-three-short": {
+    "n": 48,
+    "correct": 24,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 24,
+    "missed": 0,
+    "positive": 24,
+    "unknown": 0,
+    "groups": 24,
+    "perfect": 0,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 24
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 24
+      },
+      "INSUFFICIENT": {}
+    }
+  },
+  "gold-incumbent-short": {
+    "n": 204,
+    "correct": 146,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 24,
+    "missed": 22,
+    "positive": 72,
+    "unknown": 60,
+    "groups": 60,
+    "perfect": 20,
+    "controls": 11,
+    "confusion": {
+      "SUPPORTED": {
+        "INSUFFICIENT": 11,
+        "SUPPORTED": 50,
+        "CONTRADICTED": 11
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 22,
+        "CONTRADICTED": 41,
+        "INSUFFICIENT": 9
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 55,
+        "CONTRADICTED": 3,
+        "SUPPORTED": 2
+      }
+    }
+  },
+  "sources-incumbent-short": {
+    "n": 36,
+    "correct": 34,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 2,
+    "missed": 0,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 10,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 12
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 10,
+        "SUPPORTED": 2
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 12
+      }
+    }
+  },
+  "bridge-incumbent-short": {
+    "n": 48,
+    "correct": 21,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 15,
+    "missed": 12,
+    "positive": 24,
+    "unknown": 0,
+    "groups": 24,
+    "perfect": 0,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "CONTRADICTED": 12,
+        "SUPPORTED": 12
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 15,
+        "CONTRADICTED": 9
+      },
+      "INSUFFICIENT": {}
+    }
+  },
+  "gold-plain-audit": {
+    "n": 204,
+    "correct": 56,
+    "exact": 0,
+    "invalid": 99,
+    "proof": 0,
+    "false_approval": 0,
+    "missed": 70,
+    "positive": 72,
+    "unknown": 60,
+    "groups": 60,
+    "perfect": 0,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "INSUFFICIENT": 23,
+        "INVALID": 46,
+        "CONTRADICTED": 1,
+        "SUPPORTED": 2
+      },
+      "CONTRADICTED": {
+        "INSUFFICIENT": 25,
+        "INVALID": 45,
+        "CONTRADICTED": 2
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 52,
+        "INVALID": 8
+      }
+    }
+  },
+  "sources-plain-audit": {
+    "n": 36,
+    "correct": 12,
+    "exact": 0,
+    "invalid": 24,
+    "proof": 1,
+    "false_approval": 0,
+    "missed": 12,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 0,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "INVALID": 12
+      },
+      "CONTRADICTED": {
+        "INVALID": 12
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 12
+      }
+    }
+  },
+  "gold-three-audit": {
+    "n": 204,
+    "correct": 179,
+    "exact": 0,
+    "invalid": 13,
+    "proof": 0,
+    "false_approval": 1,
+    "missed": 11,
+    "positive": 72,
+    "unknown": 60,
+    "groups": 60,
+    "perfect": 49,
+    "controls": 11,
+    "confusion": {
+      "SUPPORTED": {
+        "INVALID": 6,
+        "INSUFFICIENT": 3,
+        "SUPPORTED": 61,
+        "CONTRADICTED": 2
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 67,
+        "INVALID": 1,
+        "INSUFFICIENT": 3,
+        "SUPPORTED": 1
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 51,
+        "INVALID": 6,
+        "CONTRADICTED": 3
+      }
+    }
+  },
+  "sources-three-audit": {
+    "n": 36,
+    "correct": 35,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 0,
+    "missed": 1,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 11,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 11,
+        "CONTRADICTED": 1
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 12
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 12
+      }
+    }
+  },
+  "gold-incumbent-audit": {
+    "n": 204,
+    "correct": 167,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 12,
+    "false_approval": 6,
+    "missed": 12,
+    "positive": 72,
+    "unknown": 60,
+    "groups": 60,
+    "perfect": 49,
+    "controls": 1,
+    "confusion": {
+      "SUPPORTED": {
+        "INSUFFICIENT": 12,
+        "SUPPORTED": 60
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 54,
+        "INSUFFICIENT": 14,
+        "SUPPORTED": 4
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 53,
+        "SUPPORTED": 2,
+        "CONTRADICTED": 5
+      }
+    }
+  },
+  "sources-incumbent-audit": {
+    "n": 36,
+    "correct": 35,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 7,
+    "false_approval": 1,
+    "missed": 0,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 11,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 12
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 11,
+        "SUPPORTED": 1
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 12
+      }
+    }
+  },
+  "bridge-rival-native": {
+    "n": 48,
+    "correct": 38,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 0,
+    "missed": 10,
+    "positive": 24,
+    "unknown": 0,
+    "groups": 24,
+    "perfect": 14,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "CONTRADICTED": 10,
+        "SUPPORTED": 14
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 24
+      },
+      "INSUFFICIENT": {}
+    }
+  },
+  "gold-rescue-translate": {
+    "n": 204,
+    "correct": 204,
+    "exact": 204,
+    "invalid": 0,
+    "proof": 60,
+    "false_approval": 0,
+    "missed": 0,
+    "positive": 72,
+    "unknown": 60,
+    "groups": 60,
+    "perfect": 60,
+    "controls": 24,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 72
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 72
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 60
+      }
+    },
+    "deltas": {
+      "plain": {
+        "correct": [
+          83.82,
+          78.54,
+          88.72
+        ],
+        "perfect": [
+          98.33,
+          95.0,
+          100.0
+        ],
+        "proof": [
+          95.0,
+          88.33,
+          100.0
+        ],
+        "exact": [
+          94.12,
+          89.66,
+          97.57
+        ]
+      },
+      "three": {
+        "correct": [
+          64.22,
+          54.95,
+          72.91
+        ],
+        "perfect": [
+          83.33,
+          73.33,
+          91.67
+        ],
+        "proof": [
+          78.33,
+          68.33,
+          88.33
+        ],
+        "exact": [
+          74.02,
+          65.2,
+          82.27
+        ]
+      },
+      "incumbent": {
+        "correct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "perfect": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "proof": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "exact": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      }
+    }
+  },
+  "sources-rescue-translate": {
+    "n": 36,
+    "correct": 36,
+    "exact": 36,
+    "invalid": 0,
+    "proof": 12,
+    "false_approval": 0,
+    "missed": 0,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 12,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 12
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 12
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 12
+      }
+    }
+  },
+  "bridge-rescue-translate": {
+    "n": 48,
+    "correct": 48,
+    "exact": 48,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 0,
+    "missed": 0,
+    "positive": 24,
+    "unknown": 0,
+    "groups": 24,
+    "perfect": 24,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 24
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 24
+      },
+      "INSUFFICIENT": {}
+    }
+  },
+  "gold-rescue-audit": {
+    "n": 204,
+    "correct": 187,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 19,
+    "false_approval": 1,
+    "missed": 9,
+    "positive": 72,
+    "unknown": 60,
+    "groups": 60,
+    "perfect": 58,
+    "controls": 9,
+    "confusion": {
+      "SUPPORTED": {
+        "INSUFFICIENT": 9,
+        "SUPPORTED": 63
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 66,
+        "INSUFFICIENT": 6
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 58,
+        "SUPPORTED": 1,
+        "CONTRADICTED": 1
+      }
+    }
+  },
+  "sources-rescue-audit": {
+    "n": 36,
+    "correct": 33,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 3,
+    "false_approval": 1,
+    "missed": 2,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 9,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 10,
+        "CONTRADICTED": 2
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 11,
+        "SUPPORTED": 1
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 12
+      }
+    }
+  },
+  "gold-rescue-short": {
+    "n": 204,
+    "correct": 155,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 12,
+    "missed": 28,
+    "positive": 72,
+    "unknown": 60,
+    "groups": 60,
+    "perfect": 33,
+    "controls": 7,
+    "confusion": {
+      "SUPPORTED": {
+        "INSUFFICIENT": 14,
+        "SUPPORTED": 44,
+        "CONTRADICTED": 14
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 12,
+        "CONTRADICTED": 51,
+        "INSUFFICIENT": 9
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 60
+      }
+    }
+  },
+  "sources-rescue-short": {
+    "n": 36,
+    "correct": 24,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 12,
+    "missed": 0,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 0,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 12
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 12
+      },
+      "INSUFFICIENT": {
+        "INSUFFICIENT": 12
+      }
+    }
+  },
+  "bridge-rescue-short": {
+    "n": 48,
+    "correct": 27,
+    "exact": 0,
+    "invalid": 0,
+    "proof": 0,
+    "false_approval": 20,
+    "missed": 1,
+    "positive": 24,
+    "unknown": 0,
+    "groups": 24,
+    "perfect": 3,
+    "controls": 0,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 23,
+        "CONTRADICTED": 1
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 20,
+        "CONTRADICTED": 4
+      },
+      "INSUFFICIENT": {}
+    }
+  }
+}

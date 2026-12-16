@@ -1,0 +1,7 @@
+# Can the decision change when the evidence changes?
+
+Twelve new fictional briefs, three versions per brief. Each headline concerns the number of people or items. Within a brief the headline and percentages stay fixed. The report either omits both totals, provides totals implying the headline, or provides totals refuting it. The order is shuffled. Each group contains one answer of each kind. Only the two totals can decide between the three answers.
+
+The primary metric is the number of entire triples correct out of twelve. Report correct decisions, exact fields, invalid translations, numerical proofs on the ambiguous versions, and false approvals too. Count unusable outputs as incorrect. Stock 4B, stock with the same three training demonstrations as before and Adaption C all use the same 4-bit base, greedy 160-token decoding, groups of six prompts per batch, fixed schema and original arithmetic checker. No language rule or fallback. Check all three labels against direct multiplication and a second verifier. Freeze the prompts, answers, evaluation code, training data fingerprint and model identifiers before decoding. No selection by outcome.
+
+These examples were written for this test after the specialist was chosen and after inspecting prior benchmarks. They share the training task and are a narrow test of changing denominators. There are only twelve distinct scenarios. This exercise is separate from the previous 204 questions and from the published rates. It cannot establish performance on arbitrary news.

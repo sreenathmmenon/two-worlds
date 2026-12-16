@@ -1,0 +1,14 @@
+{
+  "newsroom/transfer84/Protocol.md": "5319c14c5eda45b8009d219bde79ed70c1f4d888fc78962497b06eb6b9300075",
+  "newsroom/transfer84/prompts.jsonl": "1c7c73324f9ed4bd5b3fcac2cb169e978d1f40d444c3f1487fc71c1a9b05c27a",
+  "newsroom/transfer_batch.py": "e300ffce8429eebabec519a1d8ce184981cbbb63cb6a2b2ecbf0205e0b690e05",
+  "newsroom/specialist77/checkpoint.json": "aa0bd48ddb694cbed26c176cb06ae726ab43a4d63c4d8130e950a741647555e7",
+  "newsroom/engine.py": "18f60834a0a16794b604ecb24530afc0234d35b97ad8143d8c463217dc8882d1",
+  "newsroom/base-lock.json": "36f2153236c2540806819cbbe01413c7cbde1928c57d8d65ecd5a5476dec2e6f",
+  "score.py": "bba162b887fac1b7446ea16dfecb39e8b1b571fb57168a9d926f00a5d48dcbad",
+  "proof.py": "3779b9489275d852ceee7484610fc04b06ecebc5a53eda472658fef54db9d189",
+  "data/examples.json": "56497da07ab9652339c243c4edc73722f5934aec720547c20aea07b402c3a96e",
+  "data/bridge.jsonl": "07fad3c811fe7ba89610b5bf5aa2cdd1c84c549982acbc76ff250b3f03d84077",
+  "data/sources.jsonl": "5482f4d8292e465e790ac8796bb9543d393088b823c7f6c74f1c22c8d2fa36d9",
+  "results/rival-native.jsonl": "31f19e04144b7c6f76d2431bd51e34da4468b01ecb43a285812440f8ea66b3c4"
+}

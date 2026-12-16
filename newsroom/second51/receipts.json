@@ -1,0 +1,2157 @@
+{
+  "totals": {
+    "n": 51,
+    "retried": 9,
+    "interventions": 11,
+    "correct": 51,
+    "exact": 51
+  },
+  "rows": [
+    {
+      "id": "Alabama",
+      "evidence": "In Alabama, the union membership rate was 7.5% in 2023. The rate for 2024 was 6.6%.",
+      "claim": "The number of union members decreased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 7.5,
+        "after": 6.6,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":7.5,\"after\":6.6,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 7.5,
+          "after": 6.6,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 1000 and 1000, counts go from 75 to 66. With totals 1000 and 10000, they go from 75 to 660. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              1000,
+              1000,
+              75,
+              66
+            ],
+            [
+              1000,
+              10000,
+              75,
+              660
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 7.5% to 6.6%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Alaska",
+      "evidence": "In Alaska, the union membership rate was 14.8% in 2023. The rate for 2024 was 17.7%.",
+      "claim": "The share rose by more than 19.60%.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "relative",
+        "before": 14.8,
+        "after": 17.7,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": 19.6
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":14.8,\"after\":17.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":19.6}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 14.8,
+          "after": 17.7,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": 19.6
+        },
+        "decision": {
+          "check": "The signed difference is 2.9 percentage points. Dividing by 14.8 and multiplying by 100 gives 725/37%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 14.8% to 17.7%. The signed change was 725/37 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Arizona",
+      "evidence": "In Arizona, the union membership rate was 4.2% in 2023. The rate for 2024 was 3.7%.",
+      "claim": "The share fell by over 11.89%.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "relative",
+        "before": 4.2,
+        "after": 3.7,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -11.89
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":4.2,\"after\":3.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-11.89}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 4.2,
+          "after": 3.7,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -11.89
+        },
+        "decision": {
+          "check": "The signed difference is -0.5 percentage points. Dividing by 4.2 and multiplying by 100 gives -250/21%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 4.2% to 3.7%. The signed change was -250/21 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Arkansas",
+      "evidence": "In Arkansas, the union membership rate was 5.1% in 2023. The rate for 2024 was 3.5%.",
+      "claim": "The share fell by more than 31.36%.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "relative",
+        "before": 5.1,
+        "after": 3.5,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -31.36
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":5.1,\"after\":3.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-31.36}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 5.1,
+          "after": 3.5,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -31.36
+        },
+        "decision": {
+          "check": "The signed difference is -1.6 percentage points. Dividing by 5.1 and multiplying by 100 gives -1600/51%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 5.1% to 3.5%. The signed change was -1600/51 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "California",
+      "evidence": "In California, the union membership rate was 15.4% in 2023. The rate for 2024 was 14.5%.",
+      "claim": "The share fell by over 5.85%.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "relative",
+        "before": 15.4,
+        "after": 14.5,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -5.85
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":15.4,\"after\":14.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-5.85}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 15.4,
+          "after": 14.5,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -5.85
+        },
+        "decision": {
+          "check": "The signed difference is -0.9 percentage points. Dividing by 15.4 and multiplying by 100 gives -450/77%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 15.4% to 14.5%. The signed change was -450/77 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Colorado",
+      "evidence": "In Colorado, the union membership rate was 6.9% in 2023. The rate for 2024 was 7.7%.",
+      "claim": "The share rose by more than 0.79 percentage points.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "points",
+        "before": 6.9,
+        "after": 7.7,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": 0.79
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":6.9,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.79}",
+        "review": true,
+        "changes": [
+          "First translation rejected. The same adapter retried once with its training prompt. Human review required.",
+          "The headline compares the size of a rise. The signed change must satisfy > 0.79."
+        ],
+        "facts": {
+          "kind": "points",
+          "before": 6.9,
+          "after": 7.7,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": 0.79
+        },
+        "decision": {
+          "check": "The signed difference is 0.8 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 6.9% to 7.7%. The signed change was 0.8 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use.",
+        "first_attempt": "{\"kind\":\"points\",\"before\":6.9,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.79,\"kind\":\"points\",\"before\":6.9,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.79}"
+      }
+    },
+    {
+      "id": "Connecticut",
+      "evidence": "In Connecticut, the union membership rate was 15.9% in 2023. The rate for 2024 was 16.5%.",
+      "claim": "The share rose by over 0.61 percentage points.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "points",
+        "before": 15.9,
+        "after": 16.5,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": 0.61
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":15.9,\"after\":16.5,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.61}",
+        "review": true,
+        "changes": [
+          "First translation rejected. The same adapter retried once with its training prompt. Human review required.",
+          "The headline compares the size of a rise. The signed change must satisfy > 0.61."
+        ],
+        "facts": {
+          "kind": "points",
+          "before": 15.9,
+          "after": 16.5,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": 0.61
+        },
+        "decision": {
+          "check": "The signed difference is 0.6 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 15.9% to 16.5%. The signed change was 0.6 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use.",
+        "first_attempt": "{\"kind\":\"points\",\"before\":15.9,\"after\":16.5,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.61,\"kind\":\"points\",\"before\":15.9,\"after\":16.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.61}"
+      }
+    },
+    {
+      "id": "Delaware",
+      "evidence": "In Delaware, the union membership rate was 8.8% in 2023. The rate for 2024 was 8.5%.",
+      "claim": "The share fell by over 3.39%.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "relative",
+        "before": 8.8,
+        "after": 8.5,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -3.39
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":8.8,\"after\":8.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-3.39}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 8.8,
+          "after": 8.5,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -3.39
+        },
+        "decision": {
+          "check": "The signed difference is -0.3 percentage points. Dividing by 8.8 and multiplying by 100 gives -75/22%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 8.8% to 8.5%. The signed change was -75/22 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "District of Columbia",
+      "evidence": "In District of Columbia, the union membership rate was 9.1% in 2023. The rate for 2024 was 10.6%.",
+      "claim": "The share rose by more than 16.49%.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "relative",
+        "before": 9.1,
+        "after": 10.6,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": 16.49
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":9.1,\"after\":10.6,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":16.49}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 9.1,
+          "after": 10.6,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": 16.49
+        },
+        "decision": {
+          "check": "The signed difference is 1.5 percentage points. Dividing by 9.1 and multiplying by 100 gives 1500/91%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 9.1% to 10.6%. The signed change was 1500/91 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Florida",
+      "evidence": "In Florida, the union membership rate was 4.7% in 2023. The rate for 2024 was 5.1%.",
+      "claim": "The share rose by over 0.39 percentage points.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "points",
+        "before": 4.7,
+        "after": 5.1,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": 0.39
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":4.7,\"after\":5.1,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.39}",
+        "review": true,
+        "changes": [
+          "First translation rejected. The same adapter retried once with its training prompt. Human review required.",
+          "The headline compares the size of a rise. The signed change must satisfy > 0.39."
+        ],
+        "facts": {
+          "kind": "points",
+          "before": 4.7,
+          "after": 5.1,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": 0.39
+        },
+        "decision": {
+          "check": "The signed difference is 0.4 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 4.7% to 5.1%. The signed change was 0.4 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use.",
+        "first_attempt": "{\"kind\":\"points\",\"before\":4.7,\"after\":5.1,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.39,\"kind\":\"points\"}"
+      }
+    },
+    {
+      "id": "Georgia",
+      "evidence": "In Georgia, the union membership rate was 4.6% in 2023. The rate for 2024 was 3.8%.",
+      "claim": "The share fell by over 0.79 percentage points.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "points",
+        "before": 4.6,
+        "after": 3.8,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -0.79
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":4.6,\"after\":3.8,\"early_n\":null,\"late_n\":null,\"op\":\"<=\",\"value\":-0.79}",
+        "review": true,
+        "changes": [
+          "The headline compares the size of a fall. The signed change must satisfy < -0.79."
+        ],
+        "facts": {
+          "kind": "points",
+          "before": 4.6,
+          "after": 3.8,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -0.79
+        },
+        "decision": {
+          "check": "The signed difference is -0.8 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 4.6% to 3.8%. The signed change was -0.8 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Hawaii",
+      "evidence": "In Hawaii, the union membership rate was 24.1% in 2023. The rate for 2024 was 26.5%.",
+      "claim": "The number of union members increased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 24.1,
+        "after": 26.5,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":24.1,\"after\":26.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 24.1,
+          "after": 26.5,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 1000 and 1000, counts go from 241 to 265. With totals 10000 and 1000, they go from 2410 to 265. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              1000,
+              1000,
+              241,
+              265
+            ],
+            [
+              10000,
+              1000,
+              2410,
+              265
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 24.1% to 26.5%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Idaho",
+      "evidence": "In Idaho, the union membership rate was 4.5% in 2023. The rate for 2024 was 5.0%.",
+      "claim": "The number of union members decreased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 4.5,
+        "after": 5.0,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":4.5,\"after\":5.0,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 4.5,
+          "after": 5.0,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 1000 and 100, counts go from 45 to 5. With totals 1000 and 1000, they go from 45 to 50. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              1000,
+              100,
+              45,
+              5
+            ],
+            [
+              1000,
+              1000,
+              45,
+              50
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 4.5% to 5.0%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Illinois",
+      "evidence": "In Illinois, the union membership rate was 12.8% in 2023. The rate for 2024 was 13.1%.",
+      "claim": "The share rose by over 0.29 percentage points.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "points",
+        "before": 12.8,
+        "after": 13.1,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": 0.29
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":12.8,\"after\":13.1,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.29}",
+        "review": true,
+        "changes": [
+          "First translation rejected. The same adapter retried once with its training prompt. Human review required.",
+          "The headline compares the size of a rise. The signed change must satisfy > 0.29."
+        ],
+        "facts": {
+          "kind": "points",
+          "before": 12.8,
+          "after": 13.1,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": 0.29
+        },
+        "decision": {
+          "check": "The signed difference is 0.3 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 12.8% to 13.1%. The signed change was 0.3 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use.",
+        "first_attempt": "{\"kind\":\"points\",\"before\":12.8,\"after\":13.1,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.29,\"kind\":\"points\",\"before\":12.8,\"after\":13.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.29}"
+      }
+    },
+    {
+      "id": "Indiana",
+      "evidence": "In Indiana, the union membership rate was 8.0% in 2023. The rate for 2024 was 9.0%.",
+      "claim": "The number of union members decreased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 8.0,
+        "after": 9.0,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":8.0,\"after\":9.0,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 8.0,
+          "after": 9.0,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 1000 and 100, counts go from 80 to 9. With totals 100 and 100, they go from 8 to 9. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              1000,
+              100,
+              80,
+              9
+            ],
+            [
+              100,
+              100,
+              8,
+              9
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 8.0% to 9.0%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Iowa",
+      "evidence": "In Iowa, the union membership rate was 7.2% in 2023. The rate for 2024 was 6.4%.",
+      "claim": "The share fell by more than 0.79 percentage points.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "points",
+        "before": 7.2,
+        "after": 6.4,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -0.79
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":7.2,\"after\":6.4,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.79}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "points",
+          "before": 7.2,
+          "after": 6.4,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -0.79
+        },
+        "decision": {
+          "check": "The signed difference is -0.8 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 7.2% to 6.4%. The signed change was -0.8 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Kansas",
+      "evidence": "In Kansas, the union membership rate was 8.9% in 2023. The rate for 2024 was 6.3%.",
+      "claim": "The share fell by over 2.61 percentage points.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "points",
+        "before": 8.9,
+        "after": 6.3,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -2.61
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":8.9,\"after\":6.3,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":-2.61}",
+        "review": true,
+        "changes": [
+          "First translation rejected. The same adapter retried once with its training prompt. Human review required.",
+          "The headline compares the size of a fall. The signed change must satisfy < -2.61."
+        ],
+        "facts": {
+          "kind": "points",
+          "before": 8.9,
+          "after": 6.3,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -2.61
+        },
+        "decision": {
+          "check": "The signed difference is -2.6 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 8.9% to 6.3%. The signed change was -2.6 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use.",
+        "first_attempt": "{\"kind\":\"points\",\"before\":8.9,\"after\":6.3,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":-2.61,\"kind\":\"points\"}"
+      }
+    },
+    {
+      "id": "Kentucky",
+      "evidence": "In Kentucky, the union membership rate was 8.8% in 2023. The rate for 2024 was 8.8%.",
+      "claim": "The number of union members increased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 8.8,
+        "after": 8.8,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":8.8,\"after\":8.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 8.8,
+          "after": 8.8,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 1000 and 10000, counts go from 88 to 880. With totals 1000 and 1000, they go from 88 to 88. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              1000,
+              10000,
+              88,
+              880
+            ],
+            [
+              1000,
+              1000,
+              88,
+              88
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 8.8% to 8.8%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Louisiana",
+      "evidence": "In Louisiana, the union membership rate was 4.3% in 2023. The rate for 2024 was 3.9%.",
+      "claim": "The number of union members decreased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 4.3,
+        "after": 3.9,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":4.3,\"after\":3.9,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 4.3,
+          "after": 3.9,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 1000 and 1000, counts go from 43 to 39. With totals 1000 and 10000, they go from 43 to 390. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              1000,
+              1000,
+              43,
+              39
+            ],
+            [
+              1000,
+              10000,
+              43,
+              390
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 4.3% to 3.9%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Maine",
+      "evidence": "In Maine, the union membership rate was 9.2% in 2023. The rate for 2024 was 13.1%.",
+      "claim": "The share rose by more than 42.38%.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "relative",
+        "before": 9.2,
+        "after": 13.1,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": 42.38
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":9.2,\"after\":13.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":42.38}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 9.2,
+          "after": 13.1,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": 42.38
+        },
+        "decision": {
+          "check": "The signed difference is 3.9 percentage points. Dividing by 9.2 and multiplying by 100 gives 975/23%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 9.2% to 13.1%. The signed change was 975/23 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Maryland",
+      "evidence": "In Maryland, the union membership rate was 10.7% in 2023. The rate for 2024 was 11.4%.",
+      "claim": "The number of union members increased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 10.7,
+        "after": 11.4,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":10.7,\"after\":11.4,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 10.7,
+          "after": 11.4,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 1000 and 1000, counts go from 107 to 114. With totals 10000 and 1000, they go from 1070 to 114. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              1000,
+              1000,
+              107,
+              114
+            ],
+            [
+              10000,
+              1000,
+              1070,
+              114
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 10.7% to 11.4%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Massachusetts",
+      "evidence": "In Massachusetts, the union membership rate was 12.6% in 2023. The rate for 2024 was 14.6%.",
+      "claim": "The share rose by more than 15.88%.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "relative",
+        "before": 12.6,
+        "after": 14.6,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": 15.88
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":12.6,\"after\":14.6,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":15.88}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 12.6,
+          "after": 14.6,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": 15.88
+        },
+        "decision": {
+          "check": "The signed difference is 2 percentage points. Dividing by 12.6 and multiplying by 100 gives 1000/63%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 12.6% to 14.6%. The signed change was 1000/63 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Michigan",
+      "evidence": "In Michigan, the union membership rate was 12.8% in 2023. The rate for 2024 was 13.4%.",
+      "claim": "The number of union members increased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 12.8,
+        "after": 13.4,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":12.8,\"after\":13.4,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 12.8,
+          "after": 13.4,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 1000 and 1000, counts go from 128 to 134. With totals 10000 and 1000, they go from 1280 to 134. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              1000,
+              1000,
+              128,
+              134
+            ],
+            [
+              10000,
+              1000,
+              1280,
+              134
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 12.8% to 13.4%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Minnesota",
+      "evidence": "In Minnesota, the union membership rate was 13.3% in 2023. The rate for 2024 was 14.2%.",
+      "claim": "The share rose by over 0.89 percentage points.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "points",
+        "before": 13.3,
+        "after": 14.2,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": 0.89
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":13.3,\"after\":14.2,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.89}",
+        "review": true,
+        "changes": [
+          "First translation rejected. The same adapter retried once with its training prompt. Human review required.",
+          "The headline compares the size of a rise. The signed change must satisfy > 0.89."
+        ],
+        "facts": {
+          "kind": "points",
+          "before": 13.3,
+          "after": 14.2,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": 0.89
+        },
+        "decision": {
+          "check": "The signed difference is 0.9 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 13.3% to 14.2%. The signed change was 0.9 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use.",
+        "first_attempt": "{\"kind\":\"points\",\"before\":13.3,\"after\":14.2,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.89,\"kind\":\"points\",\"before\":13.3,\"after\":14.2,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.89}"
+      }
+    },
+    {
+      "id": "Mississippi",
+      "evidence": "In Mississippi, the union membership rate was 7.0% in 2023. The rate for 2024 was 5.2%.",
+      "claim": "The share fell by over 1.81 percentage points.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "points",
+        "before": 7.0,
+        "after": 5.2,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -1.81
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":7.0,\"after\":5.2,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-1.81}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "points",
+          "before": 7.0,
+          "after": 5.2,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -1.81
+        },
+        "decision": {
+          "check": "The signed difference is -1.8 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 7.0% to 5.2%. The signed change was -1.8 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Missouri",
+      "evidence": "In Missouri, the union membership rate was 9.3% in 2023. The rate for 2024 was 8.6%.",
+      "claim": "The share fell by more than 0.71 percentage points.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "points",
+        "before": 9.3,
+        "after": 8.6,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -0.71
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":9.3,\"after\":8.6,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.71}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "points",
+          "before": 9.3,
+          "after": 8.6,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -0.71
+        },
+        "decision": {
+          "check": "The signed difference is -0.7 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 9.3% to 8.6%. The signed change was -0.7 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Montana",
+      "evidence": "In Montana, the union membership rate was 11.8% in 2023. The rate for 2024 was 11.9%.",
+      "claim": "The number of union members increased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 11.8,
+        "after": 11.9,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":11.8,\"after\":11.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 11.8,
+          "after": 11.9,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 1000 and 1000, counts go from 118 to 119. With totals 10000 and 1000, they go from 1180 to 119. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              1000,
+              1000,
+              118,
+              119
+            ],
+            [
+              10000,
+              1000,
+              1180,
+              119
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 11.8% to 11.9%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Nebraska",
+      "evidence": "In Nebraska, the union membership rate was 7.3% in 2023. The rate for 2024 was 6.8%.",
+      "claim": "The number of union members decreased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 7.3,
+        "after": 6.8,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":7.3,\"after\":6.8,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 7.3,
+          "after": 6.8,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 1000 and 1000, counts go from 73 to 68. With totals 1000 and 10000, they go from 73 to 680. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              1000,
+              1000,
+              73,
+              68
+            ],
+            [
+              1000,
+              10000,
+              73,
+              680
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 7.3% to 6.8%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Nevada",
+      "evidence": "In Nevada, the union membership rate was 12.4% in 2023. The rate for 2024 was 12.1%.",
+      "claim": "The share fell by more than 0.31 percentage points.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "points",
+        "before": 12.4,
+        "after": 12.1,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -0.31
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":12.4,\"after\":12.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.31}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "points",
+          "before": 12.4,
+          "after": 12.1,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -0.31
+        },
+        "decision": {
+          "check": "The signed difference is -0.3 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 12.4% to 12.1%. The signed change was -0.3 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "New Hampshire",
+      "evidence": "In New Hampshire, the union membership rate was 9.3% in 2023. The rate for 2024 was 9.2%.",
+      "claim": "The share fell by over 1.06%.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "relative",
+        "before": 9.3,
+        "after": 9.2,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -1.06
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":9.3,\"after\":9.2,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-1.06}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 9.3,
+          "after": 9.2,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -1.06
+        },
+        "decision": {
+          "check": "The signed difference is -0.1 percentage points. Dividing by 9.3 and multiplying by 100 gives -100/93%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 9.3% to 9.2%. The signed change was -100/93 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "New Jersey",
+      "evidence": "In New Jersey, the union membership rate was 16.1% in 2023. The rate for 2024 was 16.2%.",
+      "claim": "The share rose by more than 0.63%.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "relative",
+        "before": 16.1,
+        "after": 16.2,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": 0.63
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":16.1,\"after\":16.2,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.63}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 16.1,
+          "after": 16.2,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": 0.63
+        },
+        "decision": {
+          "check": "The signed difference is 0.1 percentage points. Dividing by 16.1 and multiplying by 100 gives 100/161%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 16.1% to 16.2%. The signed change was 100/161 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "New Mexico",
+      "evidence": "In New Mexico, the union membership rate was 7.5% in 2023. The rate for 2024 was 7.5%.",
+      "claim": "The number of union members increased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 7.5,
+        "after": 7.5,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":7.5,\"after\":7.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 7.5,
+          "after": 7.5,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 1000 and 10000, counts go from 75 to 750. With totals 1000 and 1000, they go from 75 to 75. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              1000,
+              10000,
+              75,
+              750
+            ],
+            [
+              1000,
+              1000,
+              75,
+              75
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 7.5% to 7.5%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "New York",
+      "evidence": "In New York, the union membership rate was 20.6% in 2023. The rate for 2024 was 20.6%.",
+      "claim": "The number of union members decreased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 20.6,
+        "after": 20.6,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":20.6,\"after\":20.6,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}",
+        "review": true,
+        "changes": [
+          "First translation rejected. The same adapter retried once with its training prompt. Human review required."
+        ],
+        "facts": {
+          "kind": "count",
+          "before": 20.6,
+          "after": 20.6,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 10000 and 1000, counts go from 2060 to 206. With totals 1000 and 1000, they go from 206 to 206. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              10000,
+              1000,
+              2060,
+              206
+            ],
+            [
+              1000,
+              1000,
+              206,
+              206
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 20.6% to 20.6%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use.",
+        "first_attempt": "{\"kind\":\"count\",\"before\":20.6,\"after\":20.6,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-100.0}"
+      }
+    },
+    {
+      "id": "North Carolina",
+      "evidence": "In North Carolina, the union membership rate was 2.7% in 2023. The rate for 2024 was 2.4%.",
+      "claim": "The share fell by more than 0.29 percentage points.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "points",
+        "before": 2.7,
+        "after": 2.4,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -0.29
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":2.7,\"after\":2.4,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.29}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "points",
+          "before": 2.7,
+          "after": 2.4,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -0.29
+        },
+        "decision": {
+          "check": "The signed difference is -0.3 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 2.7% to 2.4%. The signed change was -0.3 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "North Dakota",
+      "evidence": "In North Dakota, the union membership rate was 6.2% in 2023. The rate for 2024 was 5.0%.",
+      "claim": "The share fell by more than 19.36%.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "relative",
+        "before": 6.2,
+        "after": 5.0,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -19.36
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":6.2,\"after\":5.0,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-19.36}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 6.2,
+          "after": 5.0,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -19.36
+        },
+        "decision": {
+          "check": "The signed difference is -1.2 percentage points. Dividing by 6.2 and multiplying by 100 gives -600/31%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 6.2% to 5.0%. The signed change was -600/31 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Ohio",
+      "evidence": "In Ohio, the union membership rate was 12.5% in 2023. The rate for 2024 was 12.1%.",
+      "claim": "The share fell by more than 0.39 percentage points.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "points",
+        "before": 12.5,
+        "after": 12.1,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -0.39
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":12.5,\"after\":12.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.39}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "points",
+          "before": 12.5,
+          "after": 12.1,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -0.39
+        },
+        "decision": {
+          "check": "The signed difference is -0.4 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 12.5% to 12.1%. The signed change was -0.4 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Oklahoma",
+      "evidence": "In Oklahoma, the union membership rate was 6.8% in 2023. The rate for 2024 was 5.3%.",
+      "claim": "The share fell by more than 22.04%.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "relative",
+        "before": 6.8,
+        "after": 5.3,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -22.04
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":6.8,\"after\":5.3,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-22.04}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 6.8,
+          "after": 5.3,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -22.04
+        },
+        "decision": {
+          "check": "The signed difference is -1.5 percentage points. Dividing by 6.8 and multiplying by 100 gives -375/17%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 6.8% to 5.3%. The signed change was -375/17 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Oregon",
+      "evidence": "In Oregon, the union membership rate was 14.1% in 2023. The rate for 2024 was 15.9%.",
+      "claim": "The share rose by more than 12.75%.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "relative",
+        "before": 14.1,
+        "after": 15.9,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": 12.75
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":14.1,\"after\":15.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":12.75}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 14.1,
+          "after": 15.9,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": 12.75
+        },
+        "decision": {
+          "check": "The signed difference is 1.8 percentage points. Dividing by 14.1 and multiplying by 100 gives 600/47%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 14.1% to 15.9%. The signed change was 600/47 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Pennsylvania",
+      "evidence": "In Pennsylvania, the union membership rate was 12.9% in 2023. The rate for 2024 was 11.7%.",
+      "claim": "The share fell by over 1.19 percentage points.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "points",
+        "before": 12.9,
+        "after": 11.7,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -1.19
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":12.9,\"after\":11.7,\"early_n\":null,\"late_n\":null,\"op\":\"<=\",\"value\":-1.19}",
+        "review": true,
+        "changes": [
+          "The headline compares the size of a fall. The signed change must satisfy < -1.19."
+        ],
+        "facts": {
+          "kind": "points",
+          "before": 12.9,
+          "after": 11.7,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -1.19
+        },
+        "decision": {
+          "check": "The signed difference is -1.2 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 12.9% to 11.7%. The signed change was -1.2 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Rhode Island",
+      "evidence": "In Rhode Island, the union membership rate was 12.3% in 2023. The rate for 2024 was 14.5%.",
+      "claim": "The share rose by over 17.89%.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "relative",
+        "before": 12.3,
+        "after": 14.5,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": 17.89
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":12.3,\"after\":14.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":17.89}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 12.3,
+          "after": 14.5,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": 17.89
+        },
+        "decision": {
+          "check": "The signed difference is 2.2 percentage points. Dividing by 12.3 and multiplying by 100 gives 2200/123%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 12.3% to 14.5%. The signed change was 2200/123 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "South Carolina",
+      "evidence": "In South Carolina, the union membership rate was 2.3% in 2023. The rate for 2024 was 2.8%.",
+      "claim": "The share rose by over 0.51 percentage points.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "points",
+        "before": 2.3,
+        "after": 2.8,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": 0.51
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":2.3,\"after\":2.8,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.51}",
+        "review": true,
+        "changes": [
+          "First translation rejected. The same adapter retried once with its training prompt. Human review required.",
+          "The headline compares the size of a rise. The signed change must satisfy > 0.51."
+        ],
+        "facts": {
+          "kind": "points",
+          "before": 2.3,
+          "after": 2.8,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": 0.51
+        },
+        "decision": {
+          "check": "The signed difference is 0.5 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 2.3% to 2.8%. The signed change was 0.5 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use.",
+        "first_attempt": "{\"kind\":\"points\",\"before\":2.3,\"after\":2.8,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.51,\"kind\":\"points\",\"before\":2.3,\"after\":2.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.51}"
+      }
+    },
+    {
+      "id": "South Dakota",
+      "evidence": "In South Dakota, the union membership rate was 3.6% in 2023. The rate for 2024 was 2.7%.",
+      "claim": "The share fell by over 24.99%.",
+      "truth": "SUPPORTED",
+      "expected": {
+        "kind": "relative",
+        "before": 3.6,
+        "after": 2.7,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -24.99
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":3.6,\"after\":2.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-24.99}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 3.6,
+          "after": 2.7,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -24.99
+        },
+        "decision": {
+          "check": "The signed difference is -0.9 percentage points. Dividing by 3.6 and multiplying by 100 gives -25%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "SUPPORTED",
+          "rewrite": "The share moved from 3.6% to 2.7%. The signed change was -25 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Tennessee",
+      "evidence": "In Tennessee, the union membership rate was 6.0% in 2023. The rate for 2024 was 4.7%.",
+      "claim": "The number of union members increased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 6.0,
+        "after": 4.7,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":6.0,\"after\":4.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 6.0,
+          "after": 4.7,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 100 and 1000, counts go from 6 to 47. With totals 1000 and 1000, they go from 60 to 47. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              100,
+              1000,
+              6,
+              47
+            ],
+            [
+              1000,
+              1000,
+              60,
+              47
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 6.0% to 4.7%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Texas",
+      "evidence": "In Texas, the union membership rate was 4.5% in 2023. The rate for 2024 was 4.5%.",
+      "claim": "The number of union members decreased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 4.5,
+        "after": 4.5,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":4.5,\"after\":4.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}",
+        "review": true,
+        "changes": [
+          "First translation rejected. The same adapter retried once with its training prompt. Human review required."
+        ],
+        "facts": {
+          "kind": "count",
+          "before": 4.5,
+          "after": 4.5,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 10000 and 1000, counts go from 450 to 45. With totals 1000 and 1000, they go from 45 to 45. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              10000,
+              1000,
+              450,
+              45
+            ],
+            [
+              1000,
+              1000,
+              45,
+              45
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 4.5% to 4.5%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use.",
+        "first_attempt": "{\"kind\":\"count\",\"before\":4.5,\"after\":4.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-100.0}"
+      }
+    },
+    {
+      "id": "Utah",
+      "evidence": "In Utah, the union membership rate was 4.1% in 2023. The rate for 2024 was 3.7%.",
+      "claim": "The share fell by more than 0.41 percentage points.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "points",
+        "before": 4.1,
+        "after": 3.7,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -0.41
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":4.1,\"after\":3.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.41}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "points",
+          "before": 4.1,
+          "after": 3.7,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -0.41
+        },
+        "decision": {
+          "check": "The signed difference is -0.4 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 4.1% to 3.7%. The signed change was -0.4 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Vermont",
+      "evidence": "In Vermont, the union membership rate was 14.3% in 2023. The rate for 2024 was 14.3%.",
+      "claim": "The number of union members increased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 14.3,
+        "after": 14.3,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":14.3,\"after\":14.3,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 14.3,
+          "after": 14.3,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 1000 and 10000, counts go from 143 to 1430. With totals 1000 and 1000, they go from 143 to 143. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              1000,
+              10000,
+              143,
+              1430
+            ],
+            [
+              1000,
+              1000,
+              143,
+              143
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 14.3% to 14.3%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Virginia",
+      "evidence": "In Virginia, the union membership rate was 4.3% in 2023. The rate for 2024 was 5.2%.",
+      "claim": "The number of union members decreased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 4.3,
+        "after": 5.2,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":4.3,\"after\":5.2,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 4.3,
+          "after": 5.2,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 10000 and 1000, counts go from 430 to 52. With totals 1000 and 1000, they go from 43 to 52. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              10000,
+              1000,
+              430,
+              52
+            ],
+            [
+              1000,
+              1000,
+              43,
+              52
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 4.3% to 5.2%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Washington",
+      "evidence": "In Washington, the union membership rate was 16.5% in 2023. The rate for 2024 was 16.0%.",
+      "claim": "The share fell by more than 0.51 percentage points.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "points",
+        "before": 16.5,
+        "after": 16.0,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -0.51
+      },
+      "reading": {
+        "raw": "{\"kind\":\"points\",\"before\":16.5,\"after\":16.0,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.51}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "points",
+          "before": 16.5,
+          "after": 16.0,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -0.51
+        },
+        "decision": {
+          "check": "The signed difference is -0.5 percentage points.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 16.5% to 16.0%. The signed change was -0.5 percentage points."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "West Virginia",
+      "evidence": "In West Virginia, the union membership rate was 8.7% in 2023. The rate for 2024 was 8.8%.",
+      "claim": "The share rose by over 1.15%.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "relative",
+        "before": 8.7,
+        "after": 8.8,
+        "early_n": null,
+        "late_n": null,
+        "op": ">",
+        "value": 1.15
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":8.7,\"after\":8.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":1.15}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 8.7,
+          "after": 8.8,
+          "early_n": null,
+          "late_n": null,
+          "op": ">",
+          "value": 1.15
+        },
+        "decision": {
+          "check": "The signed difference is 0.1 percentage points. Dividing by 8.7 and multiplying by 100 gives 100/87%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 8.7% to 8.8%. The signed change was 100/87 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Wisconsin",
+      "evidence": "In Wisconsin, the union membership rate was 7.4% in 2023. The rate for 2024 was 6.4%.",
+      "claim": "The share fell by over 13.52%.",
+      "truth": "CONTRADICTED",
+      "expected": {
+        "kind": "relative",
+        "before": 7.4,
+        "after": 6.4,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": -13.52
+      },
+      "reading": {
+        "raw": "{\"kind\":\"relative\",\"before\":7.4,\"after\":6.4,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-13.52}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "relative",
+          "before": 7.4,
+          "after": 6.4,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": -13.52
+        },
+        "decision": {
+          "check": "The signed difference is -1 percentage points. Dividing by 7.4 and multiplying by 100 gives -500/37%.",
+          "missing": null,
+          "worlds": [],
+          "verdict": "CONTRADICTED",
+          "rewrite": "The share moved from 7.4% to 6.4%. The signed change was -500/37 percent relative to the starting rate."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    },
+    {
+      "id": "Wyoming",
+      "evidence": "In Wyoming, the union membership rate was 5.6% in 2023. The rate for 2024 was 5.6%.",
+      "claim": "The number of union members decreased.",
+      "truth": "INSUFFICIENT",
+      "expected": {
+        "kind": "count",
+        "before": 5.6,
+        "after": 5.6,
+        "early_n": null,
+        "late_n": null,
+        "op": "<",
+        "value": null
+      },
+      "reading": {
+        "raw": "{\"kind\":\"count\",\"before\":5.6,\"after\":5.6,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}",
+        "review": true,
+        "changes": [],
+        "facts": {
+          "kind": "count",
+          "before": 5.6,
+          "after": 5.6,
+          "early_n": null,
+          "late_n": null,
+          "op": "<",
+          "value": null
+        },
+        "decision": {
+          "check": "With totals 10000 and 1000, counts go from 560 to 56. With totals 1000 and 1000, they go from 56 to 56. Both preserve the rates.",
+          "missing": "Request both population totals.",
+          "worlds": [
+            [
+              10000,
+              1000,
+              560,
+              56
+            ],
+            [
+              1000,
+              1000,
+              56,
+              56
+            ]
+          ],
+          "verdict": "INSUFFICIENT",
+          "rewrite": "The share moved from 5.6% to 5.6%."
+        },
+        "notice": "Conditional calculation. Check the dates, population totals, units and comparison before use."
+      }
+    }
+  ]
+}

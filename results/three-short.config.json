@@ -1,0 +1,41 @@
+{
+  "name": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "gpu": "Tesla T4",
+  "precision": "torch.bfloat16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "thinking": false,
+  "sampling": false,
+  "condition": "three",
+  "batch": 8,
+  "limit": 12,
+  "mode": "short",
+  "demos": [
+    {
+      "role": "user",
+      "content": "Use only the given evidence. Figures are exact and populations are positive whole numbers. SUPPORTED means the claim must be true. CONTRADICTED means it must be false. INSUFFICIENT means either is possible. Check quantities, units and missing totals. Return exactly one label, without explanation.\nEvidence: In April, 40% of tickets were refunded. In September, 11% were refunded. The total numbers of tickets were unknown and unknown, respectively.\nClaim: The count of tickets refunded in September matched that in April."
+    },
+    {
+      "role": "assistant",
+      "content": "INSUFFICIENT"
+    },
+    {
+      "role": "user",
+      "content": "Use only the given evidence. Figures are exact and populations are positive whole numbers. SUPPORTED means the claim must be true. CONTRADICTED means it must be false. INSUFFICIENT means either is possible. Check quantities, units and missing totals. Return exactly one label, without explanation.\nEvidence: September report on entries withdrawn \u2014 6.3% (total unknown). Prior report for April \u2014 28.8% (total unknown).\nClaim: The rate decreased by 22.5 percent relative to its initial level."
+    },
+    {
+      "role": "assistant",
+      "content": "CONTRADICTED"
+    },
+    {
+      "role": "user",
+      "content": "Use only the given evidence. Figures are exact and populations are positive whole numbers. SUPPORTED means the claim must be true. CONTRADICTED means it must be false. INSUFFICIENT means either is possible. Check quantities, units and missing totals. Return exactly one label, without explanation.\nEvidence: In a group of 1698 people, the running club has 419 members and the chess club has 404. People can join zero, one or both clubs.\nClaim: Fewer than 405 people are in both groups."
+    },
+    {
+      "role": "assistant",
+      "content": "SUPPORTED"
+    }
+  ],
+  "run_hash": "e9765ddbbd18ccebafcb271169789b411df5cbe2541964c4545bd19cf7bbf14b"
+}

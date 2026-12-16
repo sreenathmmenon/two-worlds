@@ -1,0 +1,53 @@
+# Two Worlds
+
+**Would you print “Fewer workers belonged to a union” if the membership rate fell from 10.3% to 10.1%?** In the [US release](https://www.bls.gov/news.release/archives/union2_01192023.htm), estimated membership actually grew by 273,000. Two Worlds shows why the rates alone cannot settle the headline.
+
+[**Try the interactive investigation**](https://sreenathmmenon.github.io/two-worlds/) · [Download the Adaption adapter](https://huggingface.co/sreenathmenon/Two-Worlds-Qwen3.5-4B) · [Audit individual responses](https://sreenathmmenon.github.io/two-worlds/newsroom/specialist77/Judge%20walkthrough.html) · [Scorecard](scorecard.json)
+
+Choose an answer, switch the second workforce from 10,000 to 11,000 and reveal the published estimates. The interactive report uses recorded model responses. All of its calculations run in the browser.
+
+## What changed after training?
+
+Adaption AutoScientist fine-tuned Qwen3.5-4B on [1,069 verified training examples](newsroom/Two-Worlds-Translator.csv). The LoRA adapter translates a source excerpt and a draft into numbers, units, totals and a comparison. The same arithmetic checker evaluates all three models. If the facts permit opposite outcomes, it constructs two populations and verifies both. Editors can see the assumptions, the missing evidence and a narrower rewrite.
+
+| First response, same 4-bit MLX runtime | Base | Base + 3 examples | Two Worlds C |
+| --- | ---: | ---: | ---: |
+| Correct verdicts on 204 synthetic claims | 31 | 114 | **200** |
+| Exact readings with two verified counterexamples on 51 state and D.C. cases | 0 | 14 | **38** |
+| Correct verdicts on 51 later-year claims, balanced across three labels | 14 | 24 | **42** |
+| False approvals among the 34 unsupported or false later-year claims | 9 | 8 | **0** |
+| Correct verdicts on 120 signed comparisons | 38 | **80** | 50 |
+
+The [training chart](newsroom/specialist77/Platform.png) shows a separate 77% to 23% platform preference. The 204 questions were reused for model development. The state exercises use original claims and BLS figures. The [first study](newsroom/bls51/) scores complete proofs because every case lacks totals. The [later study](newsroom/forward51/) includes 17 supported, 17 contradicted and 17 undecidable claims. Nine unusable specialist outputs count as misses.
+
+One retry plus identical field checks yielded 51/51 correct decisions on the later study, versus 28 and 24. This was a retrospective replay. [Inspect the 11 interventions and 40 unchanged cases](newsroom/second51/receipts.json). Signed comparisons remain a weakness. See [all results and limitations](newsroom/specialist77/README.md). These exercises assume exact displayed rates. They do not measure sampling uncertainty or establish the reliability of a source.
+
+## Reproduce the evidence
+
+Download the [source ZIP](https://github.com/sreenathmmenon/two-worlds/archive/refs/heads/main.zip), extract it and open `Start here.html` offline. With Python 3.12 or newer, run this from the extracted folder.
+
+```sh
+python3 -S verify_results.py
+```
+
+This checks SHA-256 hashes and recomputes scores from stored responses in a temporary folder. It needs neither weights nor network access. See [the evaluation protocol](newsroom/specialist77/Protocol.md) and [later test design](newsroom/forward51/Protocol.md).
+
+## Run a new claim
+
+Use the [model repository](https://huggingface.co/sreenathmenon/Two-Worlds-Qwen3.5-4B) for the full inference code and adapter. The supplied loader maps Adaption's tensor names. On Apple Silicon with Python 3.12 and the Hugging Face CLI, use a fresh environment.
+
+```sh
+hf download sreenathmenon/Two-Worlds-Qwen3.5-4B --local-dir two-worlds-model
+cd two-worlds-model
+python3 -m pip install -r requirements-mlx.txt
+python3 fetch_model.py
+python3 predict.py --evidence 'The share rose from 20% to 30%. The two totals are unknown.' --claim 'More readers returned.'
+```
+
+The first run downloads a pinned public base. Inspect the extracted fields before using the answer. For this example, 20 of 100 to 30 of 100 and 200 of 1,000 to 30 of 100 give opposite conclusions. The adapter and checker should ask for both totals.
+
+## Scope and attribution
+
+The released checkpoint is **Adaption C**. Earlier auditors, Colab experiments and the multi-model desk are preserved as research history. Replaying their stored outputs works without those additional weights. The historical desk launcher requires separate local checkpoints. Use the specialist instructions above for fresh inference. The CUDA loader has been syntax-checked only.
+
+See [data sources](Data.md), [training and evaluation notes](newsroom/Review.md), [license](LICENSE) and [notices](NOTICE). The adapter SHA-256 is `d487227bce74abf34c9bec69ceff91d98fe1152754aa8811514bec636475e8ae`.

@@ -1,0 +1,5 @@
+# One second reading after an unusable program
+
+This is a retrospective engineering test. All scores for C's first answer remain unchanged. Permit exactly one retry with the original training instruction when the exact checker rejects C's first program. Keep the same evidence and claim. Never consult labels to choose whether to retry or to select an answer. Freeze the template, ordered prompts, weights and scoring code before running. Evaluate every failure on the 204 original cases, 36 new denominator cases and 120 signed comparisons. Score under the original arithmetic checker. On signed comparisons also show the separate frozen direction rule. A retry always warrants human review. No new tuning or selection of prompts by individual outcome.
+
+This asks whether the Adaption checkpoint can recover on its own. There is no third model in the measured retry. It is not a cross-model competition result. Report the cost in additional generations and the count of newly generated wrong decisions.

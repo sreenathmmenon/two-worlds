@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Two Worlds · Check the headline</title><style>INSERT_STYLE
+header p{max-width:780px}.figures{display:flex;gap:42px;flex-wrap:wrap;margin-top:23px}.figures b{display:block;color:#d5f4b8;font:42px/1.1 Georgia}.figures span{font-size:13px}img{width:100%;max-width:740px}h3{margin-top:8px}.result{font-weight:bold;letter-spacing:.04em}#tables{white-space:pre-wrap}.mistake{color:#a03928}article p{color:#425c54}.hero{background:#eef0e6;padding:18px 22px;border-radius:8px}#inputs{line-height:1.65}a{font-weight:600}.row{gap:8px}small{letter-spacing:1px}.reveal{margin:10px 0 0;padding:14px;border:1px solid #acb9a6;border-radius:7px}.reveal summary{font-weight:650}button:focus-visible,select:focus-visible{outline:3px solid #c26932}header a{color:#e3f5d9}header small{margin-bottom:18px}
+</style></head><body>
+<header><div><small>Two Worlds &nbsp; / &nbsp; Adaption AutoScientist · Qwen3.5-4B</small>
+<h1>Can we print this headline?</h1><p>An editor sees a falling percentage. Before reporting that fewer people were affected, check whether two populations could fit the figures and tell opposite stories.</p>
+<div class="figures"><div><b>77%</b><span>Adaption preference win rate</span></div><div><b>200 / 204</b><span>Exact interpretations</span></div><div><b>60 / 60</b><span>Complete groups with the checker</span></div></div>
+</div></header>
+<main><section><div class="double"><article><small>01 &nbsp; / &nbsp; A census test</small><h2>“Fewer households owned their homes.”</h2><p>Home ownership in England and Wales fell from 64.3% to 62.5%. Do the percentages alone settle the headline?</p>
+<details class="reveal"><summary>Reveal the census counts</summary><h3>15.0 million → 15.5 million</h3><p>More households owned homes in 2021. The percentage fell because the total number of households grew faster. The figures are rounded.</p><a href="https://www.ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/housingenglandandwales/census2021">Read the census release ↗</a></details></article>
+<article><small>02 &nbsp; / &nbsp; The proof</small><h3>Both outcomes fit the share.</h3><p>Keep the percentages fixed. Change only the hypothetical totals.</p><div class="scroll"><table><thead><tr><th>Headline</th><th>2011</th><th>2021</th></tr></thead><tbody><tr><td>True</td><td>643 / 1,000</td><td>625 / 1,000</td></tr><tr class="ours"><td>False</td><td>643 / 1,000</td><td>1,250 / 2,000</td></tr></tbody></table></div>
+<p class="sub">The Adaption auditor proposed both. A separate Adaption translator extracted the facts, and the checker verified both examples.</p><a href="Census-receipt.json">Read the inference receipt</a></article></div></section>
+<section><small>03 &nbsp; / &nbsp; Two evaluations</small><h2>What did training change?</h2>
+<p>On Adaption’s head-to-head evaluation, the translation specialist won 77% versus 23% for the base. This is a preference result on the training task. The independent arithmetic test below measures different outcomes.</p>
+<details class="reveal"><summary>See the original Adaption chart</summary><img alt="Platform chart showing 23% base and 77% adapted" src="data:image/png;base64,INSERT_IMAGE"></details>
+<div class="scroll"><table><thead><tr><th>Same checker for all</th><th>Correct / 204</th><th>Exact / 204</th><th>All three / 60</th><th>Proofs / 60</th><th>Invalid</th></tr></thead><tbody id="board"></tbody></table></div>
+<p class="sub">The model supplies the quantities and comparison. The checker computes the decision and builds possible worlds. Each group asks three related questions. A single mistake loses the group. An additional 24 control cases test whether a missing total always prevents a decision. Four zero-rate controls failed the specialist’s schema check. They count as wrong. We reused a synthetic test set after seeing earlier models’ results. Each model used the same 4-bit base and schema instructions.</p>
+<h3>Did the model just get better at writing JSON?</h3><p id="paired"></p>
+<p class="sub" id="usable"></p><button id="semantic">Inspect the changed decisions ↓</button></section>
+<section><small>04 &nbsp; / &nbsp; Try to break the result</small><h2>Inspect the exact input and raw answer</h2>
+<div class="row"><select aria-label="Model" id="model"><option value="specialist">Adaption C</option><option value="three">Base with three examples</option><option value="plain">Base alone</option></select>
+<select aria-label="Show cases" id="subset"><option value="all">Every claim</option><option value="miss">Errors</option><option value="both">Ambiguous claims</option><option value="control">Zero and boundary controls</option><option value="flip">Fixed vs three examples</option><option value="meaning">Both valid, only C correct</option></select>
+<button id="prev">← Back</button><button id="next">Next →</button><span id="count" aria-live="polite"></span></div>
+<div id="entry"><div class="hero"><small id="type"></small><p id="inputs"></p><h3 id="headline"></h3></div><div class="double" style="margin-top:12px"><article><small>Reference</small><div class="result" id="gold"></div><p id="math"></p><details><summary>Expected fields</summary><pre id="expected"></pre></details></article>
+<article><small>Model and checker</small><div class="result" id="actual"></div><p id="explanation"></p><details open><summary>Unedited model response</summary><pre id="raw"></pre></details><details id="compare"><summary id="alternate"></summary><pre id="peer"></pre></details></article></div></div></section>
+<section><small>05 &nbsp; / &nbsp; A new test after choosing C</small>
+<h2>Same headline. Different totals.</h2>
+<p>We wrote twelve new fictional briefs. Each headline appears three times with the same two percentages. The population totals are hidden, then set to support or contradict the headline. The shuffled questions, scoring code and answers were fixed before prediction. All three decisions must be right to earn one group.</p>
+<div class="scroll"><table><thead><tr><th>Same checker for all</th><th>Correct / 36</th><th>Exact / 36</th><th>All three / 12</th><th>Proofs / 12</th><th>Invalid</th></tr></thead><tbody id="newBoard"></tbody></table></div>
+<p>All three errors for C occurred with the totals withheld. Each response supplied −1 where the count schema requires a null value. The checker rejected these responses. In a separate <a href="../switch36/Orchard-receipt.json">live replay of story 3</a>, the app supplied a second reading from the independent model and held the result for review. The original failure still counts.</p>
+<label for="stories">See all three versions of a headline</label><select id="stories" style="width:100%;margin:12px 0;white-space:normal"></select>
+<div id="scenario" aria-live="polite"></div>
+<p class="sub">This small test isolates count claims. Only 12 stories are distinct. <a href="../switch36/Protocol.md">Read the design</a> · <a href="../switch36/gold.jsonl">Inspect the cases</a> · <a href="../switch36/specialist.jsonl">Read C’s answers</a></p>
+</section><section><small>06 &nbsp; / &nbsp; Generalization and failure analysis</small><h2>A larger fall has a more negative sign.</h2>
+<p id="direction"></p><p>“Fell by more than 5%” requires a signed change below −5%. The app checks this reading and flags conflicting interpretations for an editor. The rule was developed on an earlier evaluation. Uncorrected results appear first.</p>
+<details class="reveal"><summary>What happens when C cannot supply a usable reading?</summary><p id="backup"></p><a href="../direction120/backup.json">Inspect all fallback decisions</a></details><h3>Could the auditor write a valid proof by itself?</h3><p id="audits"></p><p class="sub">These 100 questions are the hidden-count subset of Field 500. The proof check examines the two numerical examples and their truth order. It does not grade the prose or establish real population totals.</p>
+</section>
+<footer><small>Methods and files</small><p>Training used 1,069 original verified translations, checklist verification, original targets and no extra domain rows. The private AutoScientist run used three epochs with rank-64 LoRA. All local comparisons shown here used four-bit inference. The synthetic held-out data were already known from previous experiments. This comparison is a follow-up. The broader Field 500 experiment used a different translator on an L4.</p>
+<p><a href="Protocol.md">Protocol</a> · <a href="scores.json">Metrics</a> · <a href="../field500/Read%20the%20evidence.html">Field 500</a> · <a href="../Review.md">Reproduction</a> · <a href="../editorial/README.md">Editorial alternative</a></p></footer></main>
+<script>
+const d=INSERT_DATA;
+const $=id=>document.getElementById(id), text=(id,v)=>$(id).textContent=v
+for(const [tag,name] of [['plain','4B base'],['three','4B + three examples'],['specialist','4B Adaption C']]){
+ const sw=d.switch[tag],row=$('newBoard').insertRow();if(tag==='specialist')row.className='ours'
+ for(const field of [name,sw.correct,sw.exact,sw.perfect,sw.proof,sw.invalid])row.insertCell().textContent=field
+ const r=d.summary['heldout-'+tag],tr=$('board').insertRow();if(tag==='specialist')tr.className='ours'
+ for(const field of [name,r.correct,r.exact,r.perfect,r.proof,r.invalid])tr.insertCell().textContent=field
+}
+const storyKeys=Object.keys(d.stories).sort((a,b)=>Number(a.split('-')[1])-Number(b.split('-')[1]))
+for(const [i,key] of storyKeys.entries())$('stories').add(new Option((i+1)+' · '+d.stories[key][0].claim,key))
+function showStory(){
+ const variants=d.stories[$('stories').value],order=['INSUFFICIENT','SUPPORTED','CONTRADICTED']
+ const add=(parent,type,txt)=>{let el=document.createElement(type);el.textContent=txt;parent.appendChild(el);return el}
+ $('scenario').replaceChildren()
+ for(let verdict of order){
+  const r=variants.find(t=>t.truth===verdict),p=add($('scenario'),'details','');p.className='reveal'
+  const suffix=r.evidence.split('. ').at(-1)
+  add(p,'summary',suffix+'   ·   '+verdict)
+  add(p,'p',r.evidence)
+  for(let [id,name] of [['specialist','Adaption C'],['three','Three examples'],['plain','Base']]){
+    const a=r.decisions[id],line=add(p,'b',name+'  /  '+a.pred)
+    if(a.pred!==verdict)line.className='mistake'
+    add(p,'pre',a.raw)
+  }
+ }
+}
+$('stories').onchange=showStory;showStory()
+const diag=d.diagnostic
+text('paired','Against three examples, C fixed '+diag.gains+' decisions and lost '+diag.losses+'. In '+diag.format+' fixes the baseline gave an unusable program. In the other '+diag.meaning+', both programs ran, but only the specialist reached the right answer.')
+text('usable','On the '+diag.usable+' claims both systems could parse, C recovered every field on '+diag.fields[0]+' and the prompted model on '+diag.fields[1]+'. Verdicts were correct on '+diag.verdict[0]+' and '+diag.verdict[1]+' respectively. This diagnostic excludes failures to parse. The table above counts every claim.')
+$('semantic').onclick=()=>{$('model').value='specialist';$('subset').value='meaning';update();$('model').focus()}
+let n=0,rows=[],model
+function update(){let f=$('subset').value;model=$('model').value;n=0;rows=d.gold.filter(r=>({all:true,miss:!r.models[model].mark.correct,both:r.answer.verdict==='INSUFFICIENT',control:r.models[model].mark.control,meaning:r.models.specialist.mark.correct&&!r.models.three.mark.invalid&&!r.models.three.mark.correct,flip:r.models[model].mark.correct&&!r.models.three.mark.correct})[f]);render()}
+function render(){
+ let r=rows[n];$('prev').disabled=n===0;$('next').disabled=n>=rows.length-1;$('entry').hidden=!r;text('count',r?(n+1)+' of '+rows.length:'No matching cases');if(!r)return
+ let a=r.models[model];text('type',r.group+' / '+r.program.kind+' / '+r.id);text('inputs',r.evidence);text('headline',r.claim);text('gold',r.answer.verdict);text('math',r.answer.check);text('expected',JSON.stringify(r.program,null,2));text('actual',a.mark.pred);$('actual').className='result'+(a.mark.correct?'':' mistake');text('explanation',a.decision?.check||'Invalid program. The checker declined to issue a verdict.');text('raw',a.raw)
+ let showC=model!=='specialist',peer=r.models[showC?'specialist':'three'];text('alternate',(showC?'Adaption C':'Three examples')+' · '+peer.mark.pred);text('peer',peer.raw);$('compare').open=$('subset').value==='meaning'
+}
+$('model').onchange=update;$('subset').onchange=update;$('prev').onclick=()=>{n--;render()};$('next').onclick=()=>{n++;render()};update()
+let s=d.summary['direction-specialist'],q=d.summary['direction-three'],b=d.summary['direction-plain']
+text('direction','On 120 additional signed-comparison questions, the specialist got '+s.old+' correct with the arithmetic checker, versus '+b.old+' for the base and '+q.old+' for three examples. With the language rule applied to every model, the scores were '+s.new+', '+b.new+' and '+q.new+', respectively.')
+text('backup','Replaying the saved answers, the desk used the independent Colab translator B for '+d.fallback.fallbacks+' invalid programs. With the sign rule, this yielded '+d.fallback.new+' correct decisions and '+d.fallback.after+' false approvals. B alone with the rule got '+d.independent.new+' right. This is a retrospective test of the translation path. The live desk also runs the auditor and flags every fallback for review.')
+text('audits','On 100 ambiguous count claims, the original Adaption auditor A gave '+d.proof.adaption.valid_proofs+' valid proofs. The plain and three-example models gave '+d.proof.plain.valid_proofs+' and '+d.proof.three.valid_proofs+'. The combined A + C system produced '+d.paired.verified+' mathematically valid proofs with matching fields. The checker supplied replacements when the original proof failed. The review gate flagged '+d.paired.review+' cases for an editor.')
+</script></body></html>

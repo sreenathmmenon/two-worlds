@@ -1,0 +1,17 @@
+{
+  "plain": {
+    "valid_proofs": 0,
+    "correct_in_format": 0,
+    "n": 100
+  },
+  "three": {
+    "valid_proofs": 0,
+    "correct_in_format": 51,
+    "n": 100
+  },
+  "adaption": {
+    "valid_proofs": 31,
+    "correct_in_format": 100,
+    "n": 100
+  }
+}

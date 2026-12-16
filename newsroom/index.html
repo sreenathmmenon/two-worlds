@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two Worlds · The numbers desk</title>
+<style>
+:root{--ink:#103a32;--dark:#082e28;--muted:#516761;--paper:#f7f5ee;--line:#d7ddd3;--red:#a23c27;--mint:#c7eeae}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.45 system-ui,sans-serif}
+header{background:var(--dark);color:#fffdf6}nav,main{max-width:1220px;margin:auto;padding:0 4%}nav,section,.row{display:flex;align-items:center;justify-content:space-between;gap:14px}nav{height:78px}
+.logo{font:30px Georgia;display:flex;align-items:center;gap:15px;letter-spacing:-1px}.mark{border:2px solid var(--mint);border-radius:50%;display:block;width:30px;height:30px;position:relative;margin-right:10px}.mark:after{content:"";border:2px solid white;position:absolute;inset:-2px;transform:translateX(12px);border-radius:50%}
+small,.cap,label{display:block;text-transform:uppercase;letter-spacing:1.5px;font:700 11px/1.5 system-ui;color:var(--muted)}nav small{color:var(--mint)}h1,h2,h3,p{margin:0}h1,h2,h3{font:normal clamp(35px,4vw,60px)/1.08 Georgia;letter-spacing:-.045em}h2{font-size:38px}h3{font-size:25px;letter-spacing:-.025em}p{color:var(--muted);font-size:15px}
+section{padding:37px 0 29px;align-items:flex-end;border-bottom:1px solid var(--ink)}section p{max-width:345px}
+main{padding-bottom:38px}.grid{display:grid;grid-template-columns:43fr 57fr;gap:4%;margin:28px 0}.presets{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0 23px}
+button,textarea{font:inherit;color:inherit}button{background:none;border:1px solid #b1bfb6;border-radius:6px;cursor:pointer;padding:9px 13px;font-weight:600;font-size:13px}button:hover,button[aria-pressed=true]{background:#e2eadc;border-color:var(--ink)}button:disabled{opacity:.55;cursor:wait}
+textarea{display:block;border:1px solid #b4bfb4;background:#fffef9;border-radius:6px;resize:vertical;width:100%;margin:7px 0 16px;padding:14px;font-size:16px;line-height:1.5}#claim{font:23px/1.24 Georgia}input{accent-color:var(--ink)}.check{display:flex;gap:7px;font:14px system-ui;letter-spacing:0;text-transform:none;align-items:center}
+#run{display:flex;justify-content:space-between;width:100%;background:var(--ink);color:white;font:600 16px system-ui;padding:16px 19px;margin:19px 0 12px;border:0}#run:hover{background:#205747}a{color:var(--ink);text-underline-offset:3px}
+aside{background:#fffef9;border:1px solid var(--line);padding:clamp(19px,2.4vw,35px);border-radius:9px;align-self:start;min-height:440px}
+#empty{margin:28px 0}.graphic{margin:32px 0 25px;background:var(--dark);border-radius:8px;padding:22px;color:white}.graphic small{color:var(--mint)}.graphic strong{font:36px Georgia}.graphic svg{width:100%;height:115px;display:block}.graphic text{fill:white;font:16px Georgia}#status{margin:0 0 14px;font-weight:bold;font-size:12px;text-transform:uppercase;letter-spacing:1.2px}
+#warning{background:#fff1df;color:#863918;padding:13px;margin:14px 0;border-left:3px solid var(--red);font-size:14px;white-space:pre-line}
+#why,#empty p{margin-top:12px}.cases{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:17px}.card{background:#e8f1e3;border-radius:6px;padding:14px;display:grid;gap:8px}.card+div{background:#f9e9de}.card strong{font:28px Georgia}.card span{font-size:13px}.copy{border-top:1px solid var(--line);margin:18px 0;padding-top:16px}.copy h3{margin-top:7px}.copy p{margin:10px 0}#provenance{font-size:13px;margin-top:6px}#reveal{margin-top:16px;padding:13px 15px;background:#e3f0ea;border-radius:6px}.source{padding-top:14px}.source h3{margin:6px 0 8px}summary{cursor:pointer;font-weight:600;font-size:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f3ec;font:13px/1.5 monospace;padding:13px}footer{border-top:1px solid var(--line);padding:15px 0}footer p,form p{font-size:13px}
+[hidden]{display:none!important}:focus-visible{outline:3px solid #d07a36;outline-offset:3px}
+@media(max-width:800px){section,.grid{display:block}section p,aside{margin-top:18px}nav small{font-size:9px;max-width:100px;text-align:right}.logo{font-size:25px}.cases{grid-template-columns:1fr}h2{font-size:32px}section{padding:25px 0}.grid{margin:20px 0}}
+</style>
+</head><body><header><nav><div class="logo"><i class="mark"></i>Two Worlds</div><small>Numbers desk &nbsp; / &nbsp; Local inference</small></nav></header>
+<main><section><h1>Can we print this?</h1><p>Give the desk two rates and a headline. See what the numbers establish and which facts an editor still needs.</p></section>
+<div class="grid"><form id="form">
+<small>Start with a story</small><div class="presets" id="presets"></div>
+<label for="ev">Evidence · earlier rate first</label><textarea id="ev" rows="5" maxlength="1400" required></textarea>
+<label for="claim">Proposed headline</label><textarea id="claim" rows="2" maxlength="300" required></textarea>
+<label class="check"><input type="checkbox" id="exact"> Treat both rates as exact for this calculation</label>
+<button id="run" type="submit"><span>Check the headline</span><span>→</span></button>
+<p>Adaption A + C · An invalid translation triggers one retry with C. If that fails, a separate Colab model can offer another reading. Text stays on this Mac. Use one share measured twice. Check the source, population and time order yourself.</p>
+</form><aside aria-live="polite" id="desk"><div id="status">Awaiting a claim</div>
+<div id="empty"><h2>One share, two possible stories.</h2>
+<div class="graphic"><small>What can a falling share hide?</small>
+<svg viewBox="0 0 365 115" role="img" aria-label="The same decrease in share can accompany higher or lower counts."><path d="M10 59 H100 C180 59 156 21 243 21 M100 59 C180 59 156 96 243 96" stroke="#a9dcc9" stroke-width="2.5" fill="none"/><circle cx="10" cy="59" r="6" fill="#fff"/><circle cx="243" cy="21" r="6" fill="#c7eeae"/><circle cx="243" cy="96" r="6" fill="#f1ab8f"/><text x="257" y="27">More people</text><text x="257" y="102">Fewer people</text></svg></div>
+<p>Two Adaption models read the headline. One writes an audit and the other extracts the numbers. An exact checker tests the arithmetic and constructs examples when both outcomes fit.</p></div>
+<div id="out" hidden><h2 id="heading"></h2><div id="warning" hidden></div><p id="why"></p><div class="cases" id="cases"></div><p id="ask"></p><p id="provenance"></p>
+<details id="reveal" hidden><summary>Reveal the census counts</summary><div class="source"><small>Observed · ONS census</small><h3>15.0 million → 15.5 million</h3><p>More households owned their homes even as the share fell. The model received only the two percentages. These rounded counts come from the census linked below.</p></div></details>
+<div class="copy"><small>Suggested wording · verify these fields</small><h3 id="rewrite"></h3><p id="reading"></p></div>
+<details id="candidate" hidden><summary>Inspect the count check</summary><p id="proposal"></p><pre id="proposedFields"></pre></details>
+<details id="trace"><summary>Inspect both raw readings and the proof</summary><pre id="details"></pre></details>
+<div class="row copy"><button type="button" id="download">Download report ↓</button><small id="time"></small></div></div></aside></div>
+<footer><p><a href="https://www.ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/housingenglandandwales/census2021" rel="noreferrer" target="_blank">Census source ↗</a> &nbsp; England and Wales, 2011–2021. Census questions withhold totals. All example worlds are hypothetical. The library is illustrative. <a href="https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=PH" rel="noreferrer" target="_blank">Philippines energy figures ↗</a> are rounded for the exercise. Live inference uses a 4-bit base and may differ from the recorded GPU runs.</p></footer></main>
+<script>
+const $=id=>document.getElementById(id)
+const ons='The share of households in England and Wales owning their home fell from 64.3% in 2011 to 62.5% in 2021. Neither household total is supplied.'
+const scenes=[['Census',ons,'Fewer households owned their home in 2021.'],['Unit trap',ons,'The share fell by 1.8% relative to 2011.'],['Library','Last year 20% of the 500 library members returned. This year 30% of the 200 members returned.','More members returned this year.'],['A decline','The renewable share of final energy consumption in the Philippines went from 32.4% in 2014 to 28.0% in 2021. No totals were supplied.','The share fell by more than 15.6% relative to its initial value.'],['Your own','','']]
+let report
+function reset(){report=null;$('empty').hidden=false;$('out').hidden=true;$('status').textContent='Awaiting a claim';$('trace').open=false}
+function choose(i){reset();Array.from($('presets').children).forEach((b,j)=>b.setAttribute('aria-pressed',i===j));$('ev').value=scenes[i][1];$('claim').value=scenes[i][2];$('exact').checked=i!==scenes.length-1;if(i===scenes.length-1)$('ev').focus()}
+scenes.forEach(([name],i)=>{let b=document.createElement('button');b.type='button';b.textContent=name;b.onclick=()=>choose(i);$('presets').append(b)})
+choose(0)
+$('form').oninput=()=>{reset();for(let b of $('presets').children)b.setAttribute('aria-pressed',false)}
+function draw(r){
+ report=r;$('empty').hidden=true;$('out').hidden=false
+ let d=r.decision,f=r.facts
+ $('status').textContent=r.review?'Hold for review':'Both readings agree · check the source'
+ $('heading').textContent=({INSUFFICIENT:'Both stories fit.',CONTRADICTED:'The arithmetic contradicts it.',SUPPORTED:'The arithmetic supports it.'})[d?.verdict]||'No reliable decision.'
+ $('warning').hidden=!r.concerns.length;$('warning').textContent=r.concerns.join('\n')
+ $('why').textContent=d?.worlds?.length?'Two hypothetical populations preserve the displayed rates and reverse the verdict.':d?.check||''
+ $('cases').replaceChildren()
+ ;(d?.worlds||[]).forEach(([a,b,x,y],i)=>{let div=document.createElement('div');div.className='card';for(let [tag,text] of [['small',i?'B / Headline false':'A / Headline true'],['strong',x+' → '+y],['span','Counts out of '+a+' and '+b]]){let el=document.createElement(tag);el.textContent=text;div.append(el)}$('cases').append(div)})
+ $('ask').textContent=d?.missing||'';$('ask').style.marginTop='12px'
+ $('rewrite').textContent=d?.rewrite||'Check the evidence and try again.'
+ $('provenance').textContent=d?.worlds?.length?(r.proof_source==='exact checker'?'The exact checker constructed these examples.':'The Adaption model proposed both examples. The checker verified them.'):''
+ $('reveal').open=false;$('reveal').hidden=r.request.evidence!==ons||r.request.claim!==scenes[0][2]
+ if(f?.kind==='relative'&&d){
+   const pct=100*(f.after-f.before)/f.before,points=f.after-f.before
+   const fmt=x=>new Intl.NumberFormat('en',{maximumFractionDigits:3}).format(Math.abs(x))
+   const verb=pct>0?'rose':pct<0?'fell':'changed'
+   $('why').textContent='The share '+verb+' by '+fmt(points)+' percentage points. Dividing the change by '+f.before+'% gives a relative change of approximately '+(pct<0?'−':'')+fmt(pct)+'%.'
+   $('rewrite').textContent='The share moved from '+f.before+'% to '+f.after+'%, a relative change of about '+(pct<0?'−':'')+fmt(pct)+'%.'
+ }
+ $('reading').textContent=f&&f.kind!=='overlap'?'Read as '+f.kind+' · '+f.before+'% → '+f.after+'% · '+(f.kind==='count'?'later '+f.op+' earlier':'change '+f.op+' '+f.value):''
+ $('candidate').hidden=!r.count_review;$('candidate').open=!!r.count_review
+ if(r.count_review){$('proposal').textContent='For review only. '+r.count_review.decision.check;$('proposedFields').textContent=JSON.stringify(r.count_review.facts,null,2)}
+ $('time').textContent=r.seconds+' seconds';$('details').textContent=JSON.stringify(r,null,2)
+}
+$('form').onsubmit=async e=>{
+ e.preventDefault();reset();$('empty').hidden=true;$('status').textContent='Reading the evidence with both models…'
+ let body=JSON.stringify({evidence:$('ev').value,claim:$('claim').value,exact:$('exact').checked})
+ for(let el of $('form').elements)el.disabled=true
+ try{let response=await fetch('/audit',{method:'POST',headers:{'Content-Type':'application/json'},body});let r=await response.json();if(!response.ok)throw Error(r.error||'Unable to check this input.');draw(r)}
+ catch(e){$('status').textContent=e.message||'No decision. Check the local server.'}
+ finally{for(let el of $('form').elements)el.disabled=false}
+}
+$('download').onclick=()=>{if(!report)return;let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}));link.download='Two-Worlds-review.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)}
+</script></body></html>

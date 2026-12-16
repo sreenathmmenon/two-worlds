@@ -1,0 +1,59 @@
+{
+  "specialist": {
+    "retried": 9,
+    "original": {
+      "correct": 47,
+      "exact": 42,
+      "invalid": 0,
+      "false_approval": 0,
+      "proof": 17
+    },
+    "reviewed": {
+      "correct": 51,
+      "exact": 51,
+      "invalid": 0,
+      "false_approval": 0,
+      "proof": 17
+    },
+    "changed": 9,
+    "regressed": 0
+  },
+  "plain": {
+    "retried": 13,
+    "original": {
+      "correct": 22,
+      "exact": 15,
+      "invalid": 0,
+      "false_approval": 13,
+      "proof": 0
+    },
+    "reviewed": {
+      "correct": 24,
+      "exact": 17,
+      "invalid": 0,
+      "false_approval": 12,
+      "proof": 0
+    },
+    "changed": 2,
+    "regressed": 0
+  },
+  "three": {
+    "retried": 6,
+    "original": {
+      "correct": 26,
+      "exact": 6,
+      "invalid": 0,
+      "false_approval": 8,
+      "proof": 5
+    },
+    "reviewed": {
+      "correct": 28,
+      "exact": 14,
+      "invalid": 0,
+      "false_approval": 7,
+      "proof": 5
+    },
+    "changed": 8,
+    "regressed": 0
+  }
+}

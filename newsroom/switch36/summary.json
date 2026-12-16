@@ -1,0 +1,41 @@
+{
+  "plain": {
+    "n": 36,
+    "correct": 8,
+    "exact": 0,
+    "invalid": 22,
+    "proof": 0,
+    "false_approval": 0,
+    "missed": 11,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 0
+  },
+  "three": {
+    "n": 36,
+    "correct": 12,
+    "exact": 8,
+    "invalid": 16,
+    "proof": 2,
+    "false_approval": 5,
+    "missed": 7,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 0
+  },
+  "specialist": {
+    "n": 36,
+    "correct": 33,
+    "exact": 33,
+    "invalid": 3,
+    "proof": 9,
+    "false_approval": 0,
+    "missed": 0,
+    "positive": 12,
+    "unknown": 12,
+    "groups": 12,
+    "perfect": 9
+  }
+}

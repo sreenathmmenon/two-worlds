@@ -1,0 +1,41 @@
+{
+  "name": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "gpu": "NVIDIA L4",
+  "precision": "torch.bfloat16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "thinking": false,
+  "sampling": false,
+  "condition": "three",
+  "batch": 24,
+  "limit": 320,
+  "mode": "audit",
+  "demos": [
+    {
+      "role": "user",
+      "content": "Audit the draft against the supplied evidence only. Figures are exact and populations are positive whole numbers. Use SUPPORTED if it must hold, CONTRADICTED if it cannot hold, or INSUFFICIENT if both outcomes fit. Return JSON with keys check, missing, worlds, verdict, rewrite. For insufficient evidence give two hypothetical worlds, true first and false second. For other verdicts use an empty list. Write a short factual replacement based only on the evidence. Each world is [earlier total, later total, earlier count, later count].\nEvidence: In 2024, 29% of the reports were reviewed. Earlier figures: In 2021, 95% of the reports were reviewed.\nClaim: The reports that were reviewed in 2024 were fewer than those in 2021."
+    },
+    {
+      "role": "assistant",
+      "content": "{\"check\": \"Both hypothetical pairs of totals match the evidence but give different verdicts. In one possible case the counts move from 95 to 29, making the draft true. In another they move from 95 to 116, making it false. Neither population is asserted as observed. The evidence leaves the claim open.\", \"missing\": \"Total reports in 2021 and 2024.\", \"worlds\": [[100, 100, 95, 29], [100, 400, 95, 116]], \"verdict\": \"INSUFFICIENT\", \"rewrite\": \"The share of reports that were reviewed was 95% in 2021 and 29% in 2024.\"}"
+    },
+    {
+      "role": "user",
+      "content": "Audit the draft against the supplied evidence only. Figures are exact and populations are positive whole numbers. Use SUPPORTED if it must hold, CONTRADICTED if it cannot hold, or INSUFFICIENT if both outcomes fit. Return JSON with keys check, missing, worlds, verdict, rewrite. For insufficient evidence give two hypothetical worlds, true first and false second. For other verdicts use an empty list. Write a short factual replacement based only on the evidence. Each world is [earlier total, later total, earlier count, later count].\nEvidence: In 2021, 75% of the rooms were occupied. In 2024, 63% of the rooms were occupied.\nClaim: The measured decrease in the share was 12 percentage points."
+    },
+    {
+      "role": "assistant",
+      "content": "{\"check\": \"12 percentage points; 12 / 75 x 100 = 16% relative decrease. The point change is the difference in rates. Relative change divides that difference by the starting rate. The figures support the claim.\", \"missing\": null, \"worlds\": [], \"verdict\": \"SUPPORTED\", \"rewrite\": \"The share of rooms that were occupied fell by 12 percentage points.\"}"
+    },
+    {
+      "role": "user",
+      "content": "Audit the draft against the supplied evidence only. Figures are exact and populations are positive whole numbers. Use SUPPORTED if it must hold, CONTRADICTED if it cannot hold, or INSUFFICIENT if both outcomes fit. Return JSON with keys check, missing, worlds, verdict, rewrite. For insufficient evidence give two hypothetical worlds, true first and false second. For other verdicts use an empty list. Write a short factual replacement based only on the evidence. Each world is [both, baking only, gardening only, neither].\nEvidence: Of 157 readers, 26 enjoy baking and 57 enjoy gardening. Readers may like both or neither.\nClaim: At least 27 people reported both baking and gardening."
+    },
+    {
+      "role": "assistant",
+      "content": "{\"check\": \"Lower bound = max(0, 26 + 57 - 157) = 0. Upper bound = min(26, 57) = 26. The possible overlap is the entire interval from 0 through 26. The claim must be checked against both endpoints. The claim conflicts with the figures.\", \"missing\": null, \"worlds\": [], \"verdict\": \"CONTRADICTED\", \"rewrite\": \"Between 0 and 26 people inclusive indicated both interests.\"}"
+    }
+  ],
+  "run_hash": "543f66a164843203782645581fd94f4c11405884ea5eb8ca44a853f10f05368a"
+}

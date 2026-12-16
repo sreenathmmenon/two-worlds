@@ -1,0 +1,41 @@
+{
+  "name": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "gpu": "NVIDIA L4",
+  "precision": "torch.bfloat16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "thinking": false,
+  "sampling": false,
+  "condition": "deskthree",
+  "batch": 20,
+  "limit": 160,
+  "mode": "translate",
+  "demos": [
+    {
+      "role": "user",
+      "content": "Translate this evidence and headline to a single JSON object for an exact checker. Use only these fields. For counts, percentage-point differences or relative percent changes use {\"kind\":\"count\" or \"points\" or \"relative\",\"before\":earlier percent,\"after\":later percent,\"early_n\":earlier total or null,\"late_n\":later total or null,\"op\":\"<\" or \">\" or \"=\" or \"<=\" or \">=\",\"value\":null for counts or signed claimed change}. Compare later count to earlier count, or signed change to value. For two sets use {\"kind\":\"overlap\",\"n\":population,\"a\":first set size,\"b\":second set size,\"op\":comparison,\"value\":claimed intersection threshold}. Preserve the order of the named sets. Use numeric percentages on the 0 to 100 scale. No extra fields or prose.\nEvidence: In May, 44% of maps were digitized. In August, 46% were digitized. The total numbers of maps were unknown and unknown, respectively.\nClaim: The count of maps digitized in August fell short of that in May."
+    },
+    {
+      "role": "assistant",
+      "content": "{\"kind\":\"count\",\"before\":44,\"after\":46,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"
+    },
+    {
+      "role": "user",
+      "content": "Translate this evidence and headline to a single JSON object for an exact checker. Use only these fields. For counts, percentage-point differences or relative percent changes use {\"kind\":\"count\" or \"points\" or \"relative\",\"before\":earlier percent,\"after\":later percent,\"early_n\":earlier total or null,\"late_n\":later total or null,\"op\":\"<\" or \">\" or \"=\" or \"<=\" or \">=\",\"value\":null for counts or signed claimed change}. Compare later count to earlier count, or signed change to value. For two sets use {\"kind\":\"overlap\",\"n\":population,\"a\":first set size,\"b\":second set size,\"op\":comparison,\"value\":claimed intersection threshold}. Preserve the order of the named sets. Use numeric percentages on the 0 to 100 scale. No extra fields or prose.\nEvidence: In 2016, 37.5% of tables were reserved. In 2024, 9.3% were reserved. The total numbers of tables were unknown and unknown, respectively.\nClaim: The rate decreased by 28.2 percent relative to its initial level."
+    },
+    {
+      "role": "assistant",
+      "content": "{\"kind\":\"relative\",\"before\":37.5,\"after\":9.3,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":-28.2}"
+    },
+    {
+      "role": "user",
+      "content": "Translate this evidence and headline to a single JSON object for an exact checker. Use only these fields. For counts, percentage-point differences or relative percent changes use {\"kind\":\"count\" or \"points\" or \"relative\",\"before\":earlier percent,\"after\":later percent,\"early_n\":earlier total or null,\"late_n\":later total or null,\"op\":\"<\" or \">\" or \"=\" or \"<=\" or \">=\",\"value\":null for counts or signed claimed change}. Compare later count to earlier count, or signed change to value. For two sets use {\"kind\":\"overlap\",\"n\":population,\"a\":first set size,\"b\":second set size,\"op\":comparison,\"value\":claimed intersection threshold}. Preserve the order of the named sets. Use numeric percentages on the 0 to 100 scale. No extra fields or prose.\nEvidence: Of 1715 people surveyed, 105 like archery and 369 like cycling. Each person could choose either, both or neither.\nClaim: At least 0 people are in both groups."
+    },
+    {
+      "role": "assistant",
+      "content": "{\"kind\":\"overlap\",\"n\":1715,\"a\":105,\"b\":369,\"op\":\">=\",\"value\":0}"
+    }
+  ],
+  "run_hash": "acaf9d64b98b96997be0b52bbd123a47ca60a2c8e06dbcd1a0f98e10aa6c4108"
+}
