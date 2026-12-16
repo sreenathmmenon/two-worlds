@@ -24,6 +24,8 @@ One retry plus identical field checks yielded 51/51 correct decisions on the lat
 
 ## Reproduce the evidence
 
+[Open the audit in Colab](https://colab.research.google.com/github/sreenathmmenon/two-worlds/blob/main/Audit.ipynb) and choose **Runtime → Run all**. The notebook recomputes the 153 first-pass decisions from the later study and lets you inspect any jurisdiction on a CPU. [Read the notebook here](Audit.ipynb).
+
 Download the [source ZIP](https://github.com/sreenathmmenon/two-worlds/archive/refs/heads/main.zip), extract it and open `Start here.html` offline. With Python 3.12 or newer, run this from the extracted folder.
 
 ```sh
