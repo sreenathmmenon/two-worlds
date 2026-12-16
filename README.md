@@ -2,7 +2,7 @@
 
 **Would you print “Fewer workers belonged to a union” if the membership rate fell from 10.3% to 10.1%?** In the [US release](https://www.bls.gov/news.release/archives/union2_01192023.htm), estimated membership actually grew by 273,000. Two Worlds shows why the rates alone cannot settle the headline.
 
-[**Try the interactive investigation**](https://sreenathmmenon.github.io/two-worlds/) · [Download the Adaption adapter](https://huggingface.co/sreenathmenon/Two-Worlds-Qwen3.5-4B) · [Audit individual responses](https://sreenathmmenon.github.io/two-worlds/newsroom/specialist77/Judge%20walkthrough.html) · [Scorecard](scorecard.json)
+[**Try the interactive investigation**](https://sreenathmmenon.github.io/two-worlds/) · [Hugging Face weights](https://huggingface.co/sreenathmenon/Two-Worlds-Qwen3.5-4B) · [Kaggle weights](https://www.kaggle.com/models/sreenathmenon/two-worlds) · [Audit individual responses](https://sreenathmmenon.github.io/two-worlds/newsroom/specialist77/Judge%20walkthrough.html) · [Scorecard](scorecard.json)
 
 Choose an answer, switch the second workforce from 10,000 to 11,000 and reveal the published estimates. The interactive report uses recorded model responses. All of its calculations run in the browser.
 
@@ -23,6 +23,8 @@ The [training chart](newsroom/specialist77/Platform.png) shows a separate 77% to
 One retry plus identical field checks yielded 51/51 correct decisions on the later study, versus 28 and 24. This was a retrospective replay. [Inspect the 11 interventions and 40 unchanged cases](newsroom/second51/receipts.json). Signed comparisons remain a weakness. See [all results and limitations](newsroom/specialist77/README.md). These exercises assume exact displayed rates. They do not measure sampling uncertainty or establish the reliability of a source.
 
 ## Reproduce the evidence
+
+[Run the offline Kaggle notebook](https://www.kaggle.com/code/sreenathmenon/two-worlds-audit-153-answers-from-three-models) to check the SHA-256 of the mounted adapter, count the 256 tensors and replay all 153 later-year responses with its own checker. Version 1 ran successfully on Kaggle.
 
 [Open the audit in Colab](https://colab.research.google.com/github/sreenathmmenon/two-worlds/blob/main/Audit.ipynb) and choose **Runtime → Run all**. The notebook recomputes the 153 first-pass decisions from the later study and lets you inspect any jurisdiction on a CPU. [Read the notebook here](Audit.ipynb).
 
