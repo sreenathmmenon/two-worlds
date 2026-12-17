@@ -1,20 +1,44 @@
 # Two Worlds
 
-**Would you print “Fewer workers belonged to a union” if the membership rate fell from 10.3% to 10.1%?** In the [US release](https://www.bls.gov/news.release/archives/union2_01192023.htm), estimated membership actually grew by 273,000. Two Worlds shows why the rates alone cannot settle the headline.
+**The US union membership rate fell from 10.3% to 10.1% in 2022. How many members did unions lose?** [They gained an estimated 273,000](https://www.bls.gov/news.release/archives/union2_01192023.htm).
 
-[**Try the interactive investigation**](https://sreenathmenon.com/two-worlds/) · [Hugging Face weights](https://huggingface.co/sreenathmmenon/Two-Worlds-Qwen3.5-4B) · [Kaggle weights](https://www.kaggle.com/models/sreenathmenon/two-worlds) · [Audit individual responses](https://sreenathmenon.com/two-worlds/newsroom/specialist77/Judge%20walkthrough.html) · [Scorecard](scorecard.json)
+Two Worlds gives an editor a way to challenge the headline. A fine-tuned Qwen3.5-4B reads the claim and the figures. A shared arithmetic checker builds two populations that fit both rates and lead to opposite conclusions. That gives the editor a question to take back to the reporter. **How large was the workforce in each year?**
 
-Choose an answer, switch the second workforce from 10,000 to 11,000 and reveal the published estimates. The interactive report uses recorded model responses. All of its calculations run in the browser.
+[**Try the investigation**](https://sreenathmenon.com/two-worlds/) · [**Compare first answers**](https://sreenathmenon.com/two-worlds/#census) · [**Inspect the 44 recoveries**](https://sreenathmenon.com/two-worlds/review.html) · [**Replay ten studies**](https://github.com/sreenathmmenon/two-worlds/blob/main/Review.md)
 
-## A newsroom test you can challenge
+[![The same fall in rates can mean either 81 more members or 20 fewer](two-worlds-figure.png)](https://sreenathmenon.com/two-worlds/)
 
-[**Change one denominator**](https://sreenathmenon.com/two-worlds/) · [**Inspect every correction**](https://sreenathmenon.com/two-worlds/review.html) · [**Reproduce all ten studies**](https://github.com/sreenathmmenon/two-worlds/blob/main/Review.md)
+[Scorecard](scorecard.json) · [Hugging Face](https://huggingface.co/sreenathmmenon/Two-Worlds-Qwen3.5-4B) · [Kaggle](https://www.kaggle.com/models/sreenathmenon/two-worlds) · [Open in Colab](https://colab.research.google.com/github/sreenathmmenon/two-worlds/blob/main/Audit.ipynb) · [Audit raw answers](https://sreenathmenon.com/two-worlds/newsroom/specialist77/Judge%20walkthrough.html)
 
-A reporter sees a falling percentage. An editor wants to know whether the number of people fell. Two Worlds can show two populations that fit the same rates and give opposite answers. That gives the editor a precise follow-up question before publication.
+[Original submission](https://github.com/sreenathmmenon/two-worlds/tree/6a5a0d082023844255f82a642f9fe88485783d49) · [Download the submitted snapshot](https://github.com/sreenathmmenon/two-worlds/archive/6a5a0d082023844255f82a642f9fe88485783d49.zip)
 
-**What the fine-tune learned.** On 153 Census exercises published before inference, the Adaption specialist extracted every field correctly **105 times on the first attempt**, compared with 21 for the same base given three examples and 3 for the plain base. It approved 37 supported drafts and **zero of 102** contradicted or undecidable ones. The three-example model approved 23 supported drafts and 21 others.
+The interactive report uses recorded model responses. The calculations run locally in the browser.
 
-**What the reviewer adds.** Every reader gets the same arithmetic checker and review rules. Compare the full extraction, including the unit, direction and threshold, so a lucky verdict earns no credit in this table.
+## Five times as many exact readings on Census data
+
+I [published the test before inference](https://github.com/sreenathmmenon/two-worlds/commit/d628847308a76370854b9e5d38e12de06dd66fb7). The plain base, the same model given three examples and the trained specialist read the same 153 drafts. All seven fields had to match, including the unit, direction and threshold.
+
+| First attempt | Plain 4B | Three examples | Two Worlds |
+| --- | ---: | ---: | ---: |
+| Exact readings out of 153 | 3 | 21 | **105** |
+| Supported drafts approved out of 51 | 8 | 23 | **37** |
+| Unsupported drafts approved out of 102 | 13 | 21 | **0** |
+
+That is **+54.9 percentage points** in exact extraction over the three-example baseline. All 44 invalid readings counted as misses. After inspecting those cases, I built a reviewer that recovered all 44 in a separate replay without another model call. [Inspect all 459 first decisions](https://github.com/sreenathmmenon/two-worlds/blob/main/newsroom/acs/decisions.csv).
+
+## Three more tests across labor, electricity and synthetic examples
+
+- **Labor, first attempt.** Two Worlds and the three-example baseline each approved 13 of 51 drafts based on Bureau of Labor Statistics figures. All 13 specialist approvals had support. Only five of the prompted baseline’s did. Two specialist approvals had a correct verdict with incorrect fields. [Compare the approvals](https://sreenathmenon.com/two-worlds/#approvals).
+- **Electricity, after review.** I locked 48 new claims from Our World in Data before generation. With identical review, the specialist matched every field on **48 of 48**, versus 39 prompted and 36 plain. It used two retries. On the 36 percentage-point claims, correct specialist verdicts rose from 19 under the previous review to 36. [Inspect the geography, evidence and arithmetic](https://sreenathmenon.com/two-worlds/review.html#energy).
+- **Synthetic boundary cases, after review.** Two Worlds matched all 60 readings, versus 36 for the prompted base and 34 for the plain base. The specialist used one retry. None of the 108 rate pairs in the two new challenges appeared in training. [Check the cases](https://sreenathmenon.com/two-worlds/review.html#fresh).
+
+I wrote the draft claims using figures from external publishers. Each test checks arithmetic on the displayed values. In 38 electricity cases, rounding alone could change the verdict. Editors can see those flags and request higher precision.
+
+## How the model learned to ask for evidence
+
+I built **206 sets of three examples**. Each set keeps the claim and rates fixed. Vary or hide the totals and the answer changes among supported, contradicted and insufficient evidence. Across a separate rewrite audit, Adaption Visualize exposed 55 changed verdicts in 1,676 comparable pairs. I checked [1,069 training examples](https://github.com/sreenathmmenon/two-worlds/blob/main/newsroom/Two-Worlds-Translator.csv) with Adaptive Data and an independent verifier, then fine-tuned the LoRA with AutoScientist.
+
+## Exact readings with the same review rules
 
 | Exact readings after review | Plain 4B | Three examples | Two Worlds |
 | --- | ---: | ---: | ---: |
@@ -26,13 +50,7 @@ I kept all 44 invalid Census generations. The reviewer recovered 30 percentage-p
 
 The studies test arithmetic on displayed values. In the electricity test, 38 verdicts could change if the one-decimal inputs were rounded. The [review lab](https://sreenathmenon.com/two-worlds/review.html#energy) flags them. The live reader also holds conflicting units uncovered after the comparison. That safeguard left all 907 specialist records unchanged. The studies share some formats and cannot establish accuracy on arbitrary news articles.
 
-## Which headlines would you approve?
-
-On a separate [51-claim labor study](https://sreenathmenon.com/two-worlds/#approvals), the three-example model and Two Worlds each approved 13 claims. **Five of the prompt’s approvals and all 13 of the specialist’s were supported.** Only one approval overlapped. Two specialist approvals had incorrect fields despite the correct verdict. Nine invalid first responses counted as misses.
-
-[Try your own numbers](https://sreenathmenon.com/two-worlds/#lab) with or without totals. Toggle rounding to see what a reported zero can hide. This calculator runs locally. The scored comparisons use saved model responses.
-
-## Does it transfer to another publisher?
+## Detailed Census results
 
 I [froze 153 exercises before inference](https://github.com/sreenathmmenon/two-worlds/commit/d628847308a76370854b9e5d38e12de06dd66fb7) using [US Census Bureau rates](https://www2.census.gov/library/publications/2025/demo/acsbr-024.pdf#page=8) from a new publisher and topic. For every state and D.C., I wrote three drafts about the same two rates. None of the 51 pairs appeared in the adapter training set.
 
@@ -51,9 +69,9 @@ On the first attempt, Two Worlds approved 37 of the 51 supported drafts. It appr
 
 See [the study and the separate review workload](newsroom/acs/Results.md). The first-pass table excludes retries.
 
-## What changed after training?
+## More first-response comparisons
 
-Adaption AutoScientist fine-tuned Qwen3.5-4B on [1,069 verified training examples](newsroom/Two-Worlds-Translator.csv). The LoRA adapter translates a source excerpt and a draft into numbers, units, totals and a comparison. The same arithmetic checker evaluates the plain base model, the base model prompted with three examples and the trained specialist. If the facts permit opposite outcomes, it constructs two populations and verifies both. Editors can see the assumptions, the missing evidence and a narrower rewrite.
+The LoRA adapter translates a source excerpt and a draft into numbers, units, totals and a comparison. The same arithmetic checker evaluates the plain base model, the base model prompted with three examples and the trained specialist. If the facts permit opposite outcomes, it constructs two populations and verifies both. Editors can see the assumptions, the missing evidence and a narrower rewrite.
 
 | First response, same 4-bit MLX runtime | Base | Base + 3 examples | Two Worlds C |
 | --- | ---: | ---: | ---: |
