@@ -1,0 +1,18 @@
+{
+  "newsroom/acs_score.py": "c3b1cab8da995f117fc4e4e071b531f7d7ac30bf7bacdf29dd789af64f9a6f4a",
+  "newsroom/acs_batch.py": "61f69dafe90a8da4bf7b3112d47c76ad922f358592c31ef7dc1d04ce74bb4e79",
+  "newsroom/engine.py": "18f60834a0a16794b604ecb24530afc0234d35b97ad8143d8c463217dc8882d1",
+  "newsroom/base-lock.json": "36f2153236c2540806819cbbe01413c7cbde1928c57d8d65ecd5a5476dec2e6f",
+  "newsroom/specialist77/checkpoint.json": "aa0bd48ddb694cbed26c176cb06ae726ab43a4d63c4d8130e950a741647555e7",
+  "newsroom/specialist77/adapter_config.json": "9f54dc30819501798cdb5160251b30a67f9eb45a825824759c1a4cbd4e7d6467",
+  "newsroom/Two-Worlds-Translator.csv": "ddfe53ed1b8b9f9fe5ae629cbf9abf631d636781f78963fc145f2cbbc8ad4bf5",
+  "newsroom/requirements-mlx.txt": "7e78c2524430f10affdea8889d4051747fdc0d9bf4a51b929c98df2ef2a4c9b0",
+  "data/examples.json": "56497da07ab9652339c243c4edc73722f5934aec720547c20aea07b402c3a96e",
+  "score.py": "bba162b887fac1b7446ea16dfecb39e8b1b571fb57168a9d926f00a5d48dcbad",
+  "proof.py": "3779b9489275d852ceee7484610fc04b06ecebc5a53eda472658fef54db9d189",
+  "verify.py": "b9ef6343853c91f8055d32694d86077dfb30fd24a60f8870e2902b9bbceb2f00",
+  "newsroom/acs/Protocol.md": "f89e8ce45fb68f9f1654f7bf0d7d3ff9e9b96deee58d8cc08fea8a2239b16c80",
+  "newsroom/acs/source.csv": "9c89732bb183d5c3fdd19ef525f11eb28d0def8174a6f07c05c2a33b597c0a0c",
+  "newsroom/acs/prompts.jsonl": "069208163ce8ecffef1b0249a81a45b11baaf31d7663f92fba95b848decb1044",
+  "newsroom/acs/gold.jsonl": "846d79dafcf3181b85a637babe341cb73275111d3691e3d4809ff0ae6ab85500"
+}
