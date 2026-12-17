@@ -15,6 +15,16 @@ Move the workforce slider, then reveal the published counts. No sign-in or downl
 
 **What actually happened?** In 2022, US union membership [grew by an estimated 273,000](https://www.bls.gov/news.release/archives/union2_01192023.htm) as the rate fell. The workforce grew faster. Both hypothetical examples above fit the rates, so an editor needs both workforce totals to check a claim about the count.
 
+## What would an editor approve?
+
+**22 more justified approvals. 40 fewer unsupported ones.** Across 335 first responses, Two Worlds approved **105 of 123** supported claims and **0 of 212** claims without sufficient support. The three-example base approved **83** and **40** respectively. Two Worlds had 60 invalid readings versus 24 for the prompted base. All counted as misses.
+
+On a new Canadian exercise both readers got all 110 rate comparisons right. With totals missing, Two Worlds proved both outcomes on 14 of 21 first attempts. The prompted base proved none. Overall, Two Worlds got **124/131 exact on the first attempt** and **131/131 after seven retries**. On the same four-bit setup, the released adapter also led four fresh training runs across the three studies, **269/335 exact versus 246/335** for the closest rerun.
+
+[**Inspect the evidence and all 335 decisions →**](https://sreenathmenon.com/two-worlds/field-check.html) · [Original submission](https://github.com/sreenathmmenon/two-worlds/tree/6a5a0d082023844255f82a642f9fe88485783d49)
+
+*Post-submission evaluation · 17 December 2026. This descriptive comparison combines an internally scored Statistics Canada exercise with two earlier US studies. The released model and checker are unchanged.*
+
 ## External challenges
 
 **5× as many exact readings on Census data.** On the first attempt, Two Worlds extracted every field correctly on **105 of 153** drafts. The same Qwen3.5-4B model got 21 with three examples and 3 without them. That puts Two Worlds **54.9 percentage points ahead** of the prompted baseline.

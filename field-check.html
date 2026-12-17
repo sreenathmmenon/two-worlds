@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two Worlds · 335 decisions under review</title>
+<meta name="description" content="What can an editor safely approve? Compare Two Worlds with two baselines, inspect a Canadian employment reversal and audit 335 first responses.">
+<style>:root{--ink:#10382f;--muted:#506269;--accent:#135f53;--warm:#a54220;--line:#cbd7d4;--paper:#f8f6ef}
+*{box-sizing:border-box}
+body{font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);margin:0}
+main,header,footer{max-width:1060px;margin:auto;padding:26px clamp(16px,4vw,42px)}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line)}
+header strong{font:bold 24px Georgia,serif;letter-spacing:-1px}
+nav{display:flex;flex-wrap:wrap;gap:18px;font-size:14px}
+a{color:var(--accent);text-underline-offset:4px}
+a:focus-visible,summary:focus-visible{outline:3px solid #bb5900;outline-offset:4px}
+h1,h2,h3,p{margin:0 0 .75em}
+h1,h2{font:normal clamp(32px,5.4vw,62px)/1.05 Georgia,serif;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,44px)}
+h3{font-size:19px}
+section{padding:36px 0;border-bottom:1px solid var(--line)}
+p{max-width:78ch}
+small,.note,footer{font-size:.88rem;color:var(--muted)}
+.tag{display:block;font-size:12px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.14em;margin-bottom:12px}
+.card{background:white;padding:clamp(14px,2.8vw,28px);border:1px solid var(--line);border-radius:16px}
+.hero{background:var(--ink);color:#fcfcf6;margin:24px 0 12px;border:0}
+.hero .tag,.hero a{color:#a0ecd0}
+.hero summary{background:#bdedc9;color:#133c34;padding:14px 18px;border-radius:9px;margin-bottom:18px}
+summary{cursor:pointer;font-weight:600;padding:14px 0}
+summary:hover{text-decoration:underline;text-underline-offset:3px}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:14px;margin:18px 0}
+.big{display:block;font:normal clamp(30px,4vw,46px)/1.2 Georgia,serif;letter-spacing:-.03em}
+.scroll{overflow-x:auto;margin:12px 0 18px;border:1px solid var(--line);border-radius:12px;background:white}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}
+th,td{padding:12px 10px;text-align:right;white-space:nowrap;border-bottom:1px solid #e1e6e3}
+thead{font-size:13px;color:var(--muted);background:#eff3f0}
+tbody tr:last-child>*{border:none}
+tr>:first-child{text-align:left;padding-left:14px}
+tr.chosen{background:#dff4e9;color:#16483d;font-weight:700}
+.bad{color:var(--warm)}
+code,pre{font-size:13px;overflow-wrap:anywhere;white-space:pre-wrap}
+pre{padding:12px;background:#f3f5f3;border-radius:8px}
+details.case{border-top:1px solid var(--line);padding:3px 0}
+.case summary{font-size:15px}
+.case summary small{font-weight:400;padding-left:6px}
+.cases{margin:20px 0}
+li{margin-bottom:8px}
+@media(max-width:650px){main{padding-top:4px}section{padding:26px 0}header{padding-bottom:14px}body{font-size:16px}th,td{font-size:14px;padding:9px}nav{gap:12px}}
+@media print{body{background:white;font-size:11pt}.hero,.hero a,.hero .tag{background:white;color:black}.hero summary,nav,.cases{display:none}.hero details>*{display:block}.scroll{overflow:visible}tr,.card{break-inside:avoid}td,th{font-size:10px;padding:5px}section{padding:15px 0}}
+
+.hero .big{margin-bottom:.3em}.big{font-variant-numeric:tabular-nums}h1{max-width:22ch}.card p:last-child{margin:0}.button{display:inline-block;padding:10px 16px;background:#105644;color:white;border-radius:9px;font-weight:650;text-decoration:none}.button:hover{text-decoration:underline}.split .card{font-size:16px}.split .card .big{color:#135f53;margin-bottom:6px}.scroll{overscroll-behavior-x:contain}footer{border-top:1px solid var(--line)}summary{cursor:pointer}.hero summary{color:#10382f}small a{color:inherit}
+</style></head><body>
+<header><strong><a href="index.html">Two Worlds</a> / Field check</strong><nav><a href="#canada">Canada</a><a href="#repeats">Training runs</a><a href="#audit">Data &amp; method</a></nav></header>
+<main>
+<section>
+<span class="tag">17 December 2026 · Post-submission evaluation</span>
+<h1>Which headlines would you let through?</h1>
+<p>We put the same 335 claims to a plain model, a model prompted with three examples and the released Two Worlds adapter. Each used the same arithmetic checker. On their first attempts, Two Worlds approved <b>22 more supported claims</b> than the prompted base and made <b>40 fewer unsupported approvals</b>.</p>
+<div class="split"><div class="card"><span class="big">105 / 123</span>Supported claims approved by Two Worlds. The prompted base approved 83.</div><div class="card"><span class="big">0 / 212</span>Approvals without sufficient support. The prompted base made 40.</div><div class="card"><span class="big">60 / 335</span>Invalid first readings counted as misses. The prompted base had 24.</div></div>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">Reader</th><th scope="col">Justified /123</th><th scope="col">Unsupported /212</th><th scope="col">Invalid /335</th></tr></thead><tbody><tr class="chosen"><th scope="row">Two Worlds</th><td>105</td><td>0</td><td>60</td></tr>
+<tr><th scope="row">Base + 3 examples</th><td>83</td><td>40</td><td>24</td></tr>
+<tr><th scope="row">Plain base</th><td>37</td><td>28</td><td>136</td></tr>
+</tbody></table></div>
+<p class="note">A descriptive comparison across three exercises, including two earlier US studies. Approval means the checker returned SUPPORTED. An invalid reading counts as a miss and cannot approve a claim. The model, checker and <a href="https://github.com/sreenathmmenon/two-worlds/tree/6a5a0d082023844255f82a642f9fe88485783d49">submitted snapshot</a> remain unchanged.</p>
+<a class="button" href="field-check.csv" download>Download all 335 decisions ↓</a>
+</section>
+<section id="canada"><span class="tag">01 / New source · Statistics Canada</span>
+<h2>The employment rate fell. Did fewer people have jobs?</h2>
+<p>In September 2024 the rate fell from <b>60.8% to 60.7%</b>. The draft says employment rose. The reader sees only that claim and the two rates. Does the evidence settle it?</p>
+<div class="hero card"><span class="tag">Two Worlds · first attempt</span><h2>Both outcomes fit.</h2>
+<p>Keep the population at 1,000 and employment falls from 608 to 607. Let the second population grow to 10,000 and employment rises from 608 to 6,070. Both scenarios preserve the rates. The reader needs both population totals.</p>
+<details><summary>Reveal the actual employment figures</summary>
+<span class="big">+46,700 employed</span>
+<p>Employment grew from 20,535,700 to 20,582,400. The population grew by 110,000. The employment rate fell because the population grew faster. These figures are survey estimates.</p>
+<a href="https://www150.statcan.gc.ca/n1/daily-quotidien/241011/dq241011a-eng.htm">September release</a> · <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/241011/t001a-eng.htm">Original Table 1</a></details></div>
+<h3>Where training made a difference</h3>
+<p>Two Worlds and the prompted base tied on all 55 published rate changes and all 55 one-number edits. When the question switched to employment counts, the prompted base approved 11 claims and rejected 10. The supplied rates could establish neither conclusion.</p>
+<p>Two Worlds gave two valid opposing examples for <b>14 of 21</b> count claims immediately. Its remaining seven outputs were invalid. The existing review process recovered all seven with one retry each. All 21 still require editorial judgment.</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">Reader</th><th scope="col">Real /55</th><th scope="col">Edits /55</th><th scope="col">Proofs /21</th><th scope="col">Unsafe /21</th><th scope="col">Exact /131</th><th scope="col">Reviewed /131</th><th scope="col">Retries</th></tr></thead><tbody><tr class="chosen"><th scope="row">Two Worlds</th><td>55</td><td>55</td><td>14</td><td>0</td><td>124</td><td>131</td><td>7</td></tr>
+<tr><th scope="row">Base + 3 examples</th><td>55</td><td>55</td><td>0</td><td>11</td><td>110</td><td>110</td><td>0</td></tr>
+<tr><th scope="row">Plain base</th><td>23</td><td>20</td><td>0</td><td>3</td><td>43</td><td>43</td><td>6</td></tr>
+</tbody></table></div>
+<p class="note">Real and Edits require all seven fields. Proofs require two valid opposing scenarios. Unsafe counts approvals of count claims from rates alone. Reviewed shows exact fields after applying the same review rules to each reader. Real, Edits, Proofs, Unsafe and Exact refer to first responses.</p>
+<details><summary>Inspect all 21 months and the withheld employment figures</summary><p>In three months the rate and count moved in opposite directions. In another three the displayed rate was flat. Two Worlds supplied valid proofs on all six immediately. This breakdown was examined after scoring. Select a month for the source table.</p><div class="scroll" tabindex="0"><table><thead><tr><th scope="col">Period</th><th scope="col">Previous rate</th><th scope="col">Current rate</th><th scope="col">Employment change</th><th scope="col">Direction</th><th scope="col">First response</th></tr></thead><tbody><tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/240209/t001a-eng.htm">January 2024</a></th><td>61.7%</td><td>61.6%</td><td>+37,300</td><td>opposite</td><td>Exact</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/240308/t001a-eng.htm">February 2024</a></th><td>61.6%</td><td>61.5%</td><td>+40,700</td><td>opposite</td><td>Exact</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/240510/t001a-eng.htm">April 2024</a></th><td>61.4%</td><td>61.4%</td><td>+90,400</td><td>flat rate</td><td>Exact</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/241011/t001a-eng.htm">September 2024</a></th><td>60.8%</td><td>60.7%</td><td>+46,700</td><td>opposite</td><td>Exact</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/241206/t001a-eng.htm">November 2024</a></th><td>60.6%</td><td>60.6%</td><td>+50,500</td><td>flat rate</td><td>Exact</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/250110/t001a-eng.htm">December 2024</a></th><td>60.6%</td><td>60.8%</td><td>+90,900</td><td>aligned</td><td>Exact</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/250207/t001a-eng.htm">January 2025</a></th><td>61.0%</td><td>61.1%</td><td>+76,000</td><td>aligned</td><td>Exact</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/250404/t001a-eng.htm">March 2025</a></th><td>61.1%</td><td>60.9%</td><td>-32,600</td><td>aligned</td><td>Invalid</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/250711/t001a-eng.htm">June 2025</a></th><td>60.8%</td><td>60.9%</td><td>+83,100</td><td>aligned</td><td>Exact</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/250808/t001a-eng.htm">July 2025</a></th><td>60.9%</td><td>60.7%</td><td>-40,800</td><td>aligned</td><td>Invalid</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/250905/t001a-eng.htm">August 2025</a></th><td>60.7%</td><td>60.5%</td><td>-65,500</td><td>aligned</td><td>Invalid</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/251010/t001a-eng.htm">September 2025</a></th><td>60.5%</td><td>60.6%</td><td>+60,400</td><td>aligned</td><td>Exact</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/251107/t001a-eng.htm">October 2025</a></th><td>60.6%</td><td>60.8%</td><td>+66,600</td><td>aligned</td><td>Exact</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/251205/t001a-eng.htm">November 2025</a></th><td>60.8%</td><td>60.9%</td><td>+53,600</td><td>aligned</td><td>Exact</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260206/t001a-eng.htm">January 2026</a></th><td>60.9%</td><td>60.8%</td><td>-24,800</td><td>aligned</td><td>Invalid</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260313/t001a-eng.htm">February 2026</a></th><td>60.8%</td><td>60.6%</td><td>-83,900</td><td>aligned</td><td>Invalid</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260605/t001a-eng.htm">May 2026</a></th><td>60.5%</td><td>60.7%</td><td>+87,800</td><td>aligned</td><td>Exact</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260807/t001a-eng.htm">July 2026</a></th><td>60.8%</td><td>60.9%</td><td>+75,100</td><td>aligned</td><td>Exact</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260904/t001a-eng.htm">August 2026</a></th><td>60.9%</td><td>60.8%</td><td>-41,700</td><td>aligned</td><td>Invalid</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261009/t001a-eng.htm">September 2026</a></th><td>60.8%</td><td>60.6%</td><td>-68,300</td><td>aligned</td><td>Invalid</td></tr>
+<tr><th scope="row"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261204/t001a-eng.htm">November 2026</a></th><td>60.5%</td><td>60.5%</td><td>+23,900</td><td>flat rate</td><td>Exact</td></tr>
+</tbody></table></div></details>
+</section>
+<section id="repeats"><span class="tag">02 / Training and reproducibility</span>
+<h2>Would another training run do better?</h2>
+<p>The released adapter led on exact extraction in each of the three exercises on the same four-bit setup. It recovered all seven fields on <b>269 of 335</b> first attempts. The closest of four new checkpoints reached <b>246</b>. The original also reproduced all 204 saved US first responses exactly, including its errors.</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">Reader</th><th scope="col">Canada /131</th><th scope="col">Census /153</th><th scope="col">BLS /51</th><th scope="col">Exact /335</th></tr></thead><tbody><tr class="chosen"><th scope="row">Two Worlds</th><td>124</td><td>105</td><td>40</td><td>269</td></tr>
+<tr><th scope="row">Base + 3 examples</th><td>110</td><td>21</td><td>5</td><td>136</td></tr>
+<tr><th scope="row">Plain base</th><td>43</td><td>3</td><td>11</td><td>57</td></tr>
+<tr><th scope="row">Adaption rerun 1</th><td>110</td><td>90</td><td>19</td><td>219</td></tr>
+<tr><th scope="row">Adaption rerun 2</th><td>123</td><td>67</td><td>20</td><td>210</td></tr>
+<tr><th scope="row">Colab seed 17121</th><td>110</td><td>80</td><td>29</td><td>219</td></tr>
+<tr><th scope="row">Colab seed 17122</th><td>110</td><td>104</td><td>32</td><td>246</td></tr>
+</tbody></table></div>
+<p>All seven rows use the same Qwen3.5-4B four-bit MLX base, the same prompts and arithmetic checker, and greedy decoding with a 160-token limit. Every trained condition used the same 1,069 original pairs. The US base answers come from the archived studies. All Canadian readings and all trained-model readings were run anew.</p>
+<details><summary>How the four checkpoints were trained</summary>
+<p><b>Adaption AutoScientist.</b> Three launch requests yielded two identifiable new exports. Both have the same 18 reported settings and 66 training steps. All 256 adapter tensors differed between the two exports. AutoScientist selected a peak learning rate of 0.00005 and zero dropout. The submitted run used 0.0001 and 0.05. These are repeats of the selected recipe. The platform did not expose a seed control.</p>
+<p><b>Controlled seed test.</b> On an A100 we held a separate training implementation fixed and varied the seed. Both runs used rank 64, alpha 128, dropout 0.05, peak learning rate 0.0001, three epochs and 66 updates. These exploratory runs cannot establish the platform’s internal training order or reproduce every implementation choice.</p>
+<p>In a separate native BF16 check, the two seeds scored 249 and 258 exact out of 335. Seed 17122 reached 111/153 on Census in BF16 and 104/153 on the common four-bit setup. Runtime, batching and precision differed. Only the four-bit results are compared above. No new checkpoint replaced the released model.</p></details>
+</section>
+<section id="audit"><span class="tag">03 / Audit the results</span><h2>What the evidence covers</h2>
+<p>This follow-up adds a Canadian exercise to two earlier US exercises. The 335-case total weights each question equally. It is a descriptive result across related cases. Real newsroom error rates remain unknown.</p>
+<p><b>Canada · 131 cases.</b> We screened 36 consecutive <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm">Labour Force Survey releases</a> from December 2023 to November 2026. We used the national seasonally adjusted figures in each release’s Table 1. Thirty-four releases contributed cases. None of the 34 distinct unordered rate pairs appeared in adapter training.</p>
+<p>We took explicit directional percentage-point fragments in the first 850 characters of the lead, then raised each magnitude by 0.1 point for the paired edit. We also extracted explicit employment directions in the first 110 characters. We supplied standardized dated rates, withheld totals and checked displayed arithmetic with a second implementation. The published claims may be true with full information. We test only what the supplied rates establish.</p>
+<p>Cases, scoring definitions and prompts were fixed locally before Canadian inference. The primary outcome was exact first-pass extraction on the 55 published rate fragments. Both the prompted base and Two Worlds scored 55/55. The plain base scored 23/55. The 58.2-point difference from the plain base had a 95% paired bootstrap interval of 50.0 to 66.7 points across 33 contributing releases, with 10,000 resamples. Repeated wording and adjacent months limit generalization.</p>
+<p><b>United States · 204 cases.</b> The earlier <a href="https://github.com/sreenathmmenon/two-worlds/blob/6a5a0d082023844255f82a642f9fe88485783d49/newsroom/acs/Protocol.md">Census health insurance study</a> has 153 cases. The <a href="https://github.com/sreenathmmenon/two-worlds/blob/6a5a0d082023844255f82a642f9fe88485783d49/newsroom/forward51/Protocol.md">BLS union membership follow-up</a> has 51. These are replays. I designed and scored these exercises using external sources. They measure evidence checking on structured examples. They do not measure performance in a human editorial trial.</p>
+<p><a href="field-check.csv" download>Download the case table</a> · <a href="https://github.com/sreenathmmenon/two-worlds/tree/6a5a0d082023844255f82a642f9fe88485783d49">Original submission</a> · <a href="index.html">Interactive demo</a></p>
+<p class="note">The CSV gives the reference fields and verdict, each reader’s first decision and exactness flag, and separate Canadian review results for the released model. Count an unsupported approval when the decision is SUPPORTED and the reference is not. A 1 in an exactness column means all fields match. The original ten-study replay remains separate.</p>
+</section></main>
+<footer><p>Adapted from Statistics Canada, Labour Force Survey, December 2023 through November 2026, Table 1 and accompanying releases. <a href="https://www.statcan.gc.ca/en/terms-conditions/open-licence">Statistics Canada Open Licence</a>. The interpretations are my own.</p>Two Worlds · Supplementary research · 17 December 2026 <a href="index.html">Return to the demo ↑</a></footer></body></html>

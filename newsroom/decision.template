@@ -101,6 +101,12 @@ nav a[href="https://github.com/sreenathmmenon/two-worlds/tree/6a5a0d082023844255
 <a href="#approvals"><small>Labor · First attempt ↘</small><strong>13 of 13</strong><span>Every specialist approval had support. Five of 13 baseline approvals did.</span></a>
 <a href="review.html#energy"><small>Electricity · After review ↗</small><strong>48 of 48</strong><span>Exact readings across 48 geographies. The two controls got 39 and 36.</span></a>
 </div>
+<article style="margin:22px 0;padding:clamp(16px,3vw,26px);border:1px solid #c0d4c0;border-radius:16px;background:#eef5e8">
+<small>Post-submission evaluation · 17 December 2026 · Same model</small>
+<h3>22 more justified approvals. 40 fewer unsupported ones.</h3>
+<p>Across 335 first responses, Two Worlds approved <strong>105 of 123</strong> supported claims and <strong>0 of 212</strong> others. The three-example base approved 83 and 40. Invalid readings counted as misses, 60 for Two Worlds and 24 for the prompted base.</p>
+<a href="field-check.html">Explore the Canadian follow-up, two US replays and four retraining runs ↗</a>
+</article>
 <section id="prooflab">
 <small>External data &nbsp; / &nbsp; US Census Bureau · BLS · Our World in Data</small>
 <h2>What changed after training?</h2>
