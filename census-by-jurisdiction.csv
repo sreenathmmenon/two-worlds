@@ -1,0 +1,52 @@
+jurisdiction,exact_two_worlds,exact_three_example,exact_plain,correct_two_worlds,correct_three_example,correct_plain
+Alabama,2,0,1,2,1,1
+Alaska,3,0,0,3,2,0
+Arizona,1,1,0,1,1,0
+Arkansas,2,0,0,2,2,0
+California,3,1,0,3,2,1
+Colorado,2,1,0,2,2,0
+Connecticut,1,0,0,1,1,1
+Delaware,3,0,0,3,2,0
+District of Columbia,1,1,0,1,2,0
+Florida,2,0,0,2,2,0
+Georgia,2,0,0,2,1,0
+Hawaii,2,0,0,2,2,0
+Idaho,1,0,0,1,1,0
+Illinois,3,1,0,3,2,0
+Indiana,1,1,0,1,1,0
+Iowa,2,0,0,2,2,0
+Kansas,3,0,0,3,1,0
+Kentucky,2,2,0,2,2,0
+Louisiana,2,0,0,2,1,0
+Maine,3,0,0,3,1,0
+Maryland,2,1,0,2,1,0
+Massachusetts,2,0,0,2,2,0
+Michigan,2,1,0,2,1,0
+Minnesota,2,2,0,2,2,0
+Mississippi,2,0,0,3,1,1
+Missouri,3,0,0,3,2,0
+Montana,1,1,0,1,1,0
+Nebraska,2,0,0,2,2,0
+Nevada,2,0,0,2,1,0
+New Hampshire,3,0,0,3,1,0
+New Jersey,1,0,0,1,1,1
+New Mexico,3,0,0,3,2,0
+New York,1,1,0,1,1,0
+North Carolina,2,0,1,3,1,1
+North Dakota,2,1,0,2,1,0
+Ohio,2,1,0,2,2,0
+Oklahoma,2,0,0,2,0,1
+Oregon,3,0,0,3,1,1
+Pennsylvania,1,1,0,1,1,0
+Rhode Island,2,0,0,2,2,0
+South Carolina,3,1,0,3,2,1
+South Dakota,3,0,0,3,0,1
+Tennessee,2,0,0,2,1,1
+Texas,3,0,0,3,2,0
+Utah,1,1,0,1,1,0
+Vermont,2,0,0,2,2,0
+Virginia,3,1,0,3,2,0
+Washington,2,1,0,2,2,0
+West Virginia,0,0,1,0,1,1
+Wisconsin,3,0,0,3,2,0
+Wyoming,2,0,0,2,1,0

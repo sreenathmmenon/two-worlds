@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Two Worlds · 335 decisions under review</title>
+<title>Two Worlds · Field checks and match evidence</title>
 <meta name="description" content="What can an editor safely approve? Compare Two Worlds with two baselines, inspect a Canadian employment reversal and audit 335 first responses.">
 <style>:root{--ink:#10382f;--muted:#506269;--accent:#135f53;--warm:#a54220;--line:#cbd7d4;--paper:#f8f6ef}
 *{box-sizing:border-box}
@@ -47,10 +47,20 @@ li{margin-bottom:8px}
 @media print{body{background:white;font-size:11pt}.hero,.hero a,.hero .tag{background:white;color:black}.hero summary,nav,.cases{display:none}.hero details>*{display:block}.scroll{overflow:visible}tr,.card{break-inside:avoid}td,th{font-size:10px;padding:5px}section{padding:15px 0}}
 
 .hero .big{margin-bottom:.3em}.big{font-variant-numeric:tabular-nums}h1{max-width:22ch}.card p:last-child{margin:0}.button{display:inline-block;padding:10px 16px;background:#105644;color:white;border-radius:9px;font-weight:650;text-decoration:none}.button:hover{text-decoration:underline}.split .card{font-size:16px}.split .card .big{color:#135f53;margin-bottom:6px}.scroll{overscroll-behavior-x:contain}footer{border-top:1px solid var(--line)}summary{cursor:pointer}.hero summary{color:#10382f}small a{color:inherit}
+
+.update{border:1px solid #b9d5c7;background:#e8f3eb;border-radius:16px;padding:clamp(16px,3vw,25px);margin:14px 0 0}.update .split{margin:8px 0 12px;gap:22px}.update .split a{font-size:16px;color:var(--ink);text-decoration:none}.update b{font:normal clamp(23px,3vw,31px)/1.35 Georgia,serif;letter-spacing:-.025em}.update strong{display:block;color:var(--accent);margin-top:6px;text-decoration:underline}.update>a{font-size:14px}.subhead{margin-top:22px}section[id]{scroll-margin-top:12px}
 </style></head><body>
 <header><strong><a href="index.html">Two Worlds</a> / Field check</strong><nav><a href="#canada">Canada</a><a href="#repeats">Training runs</a><a href="#audit">Data &amp; method</a></nav></header>
 <main>
-<section>
+<aside aria-label="Research update" class="update">
+<span class="tag">18 December 2026 · New analysis of the same model</span>
+<div class="split">
+<a href="#matches"><b>12 of 16 reversals</b><br>Two Worlds solved both versions when the rate and count moved in opposite directions. Both base models scored zero. <strong>Explore the matches →</strong></a>
+<a href="#jurisdictions"><b>41 ahead · 10 tied · 0 behind</b><br>Exact readings against the three-example model across all 51 Census jurisdictions. <strong>Check the breakdown →</strong></a>
+</div>
+<a href="#original-study">Go to the original 335 decisions ↓</a>
+</aside>
+<section id="original-study">
 <span class="tag">17 December 2026 · Post-submission evaluation</span>
 <h1>Which headlines would you let through?</h1>
 <p>We put the same 335 claims to a plain model, a model prompted with three examples and the released Two Worlds adapter. Each used the same arithmetic checker. On their first attempts, Two Worlds approved <b>22 more supported claims</b> than the prompted base and made <b>40 fewer unsupported approvals</b>.</p>
@@ -62,6 +72,45 @@ li{margin-bottom:8px}
 <p class="note">A descriptive comparison across three exercises, including two earlier US studies. Approval means the checker returned SUPPORTED. An invalid reading counts as a miss and cannot approve a claim. The model, checker and <a href="https://github.com/sreenathmmenon/two-worlds/tree/6a5a0d082023844255f82a642f9fe88485783d49">submitted snapshot</a> remain unchanged.</p>
 <a class="button" href="field-check.csv" download>Download all 335 decisions ↓</a>
 </section>
+<section id="matches">
+<span class="tag">18 December 2026 · Post-submission study · English Premier League</span>
+<h2>Fewer shots on target?</h2>
+<p>Aston Villa’s share of shots on target fell from <b>25% to 20%</b>. Could the number on target have risen? We tested the same claim twice, first with the percentages alone and then with the actual shot totals.</p>
+<div class="hero card"><span class="tag">26 and 30 December 2024 · Aston Villa</span><h3>“The number of shots on target increased.”</h3>
+<p>With 20 attempts in each match the count would fall from five to four. With four attempts in the first match and 20 in the second, it would rise from one to four. Both fit the rates.</p>
+<details><summary>Reveal the match totals</summary><span class="big">1 of 4 → 4 of 20</span><p>The share fell five percentage points while the count quadrupled. Two Worlds returned <b>insufficient evidence</b> with only the rates and <b>supported</b> once it saw the totals. See source lines 174 and 187.</p></details></div>
+<h3 class="subhead">The test rewards changing a verdict when the evidence changes</h3>
+<p>We scored a pair only if both first verdicts were correct. Two Worlds completed <b>59 of 91 pairs</b>, the plain base one and the three-example base none. A rule that always defers with hidden totals and follows the rate with visible totals completed 58. On the 16 pairs where the rate and count moved in opposite directions, Two Worlds completed <b>12</b>. All three comparisons scored zero.</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">Reader</th><th scope="col">Pairs /91</th><th scope="col">Reversals /16</th><th scope="col">Hidden /91</th><th scope="col">Shown /91</th><th scope="col">Exact /182</th></tr></thead><tbody>
+<tr class="chosen"><th scope="row">Two Worlds</th><td>59</td><td>12</td><td>83</td><td>59</td><td>142</td></tr>
+<tr><th scope="row">Base + 3 examples</th><td>0</td><td>0</td><td>4</td><td>41</td><td>31</td></tr>
+<tr><th scope="row">Plain base</th><td>1</td><td>0</td><td>1</td><td>40</td><td>0</td></tr>
+<tr><th scope="row">Rate shortcut</th><td>58</td><td>0</td><td>81</td><td>68</td><td>—</td></tr>
+</tbody></table></div>
+<p class="note">Hidden and shown count correct verdicts. Exact requires all seven fields on an individual reading. The shortcut returns only a verdict. With visible totals alone, it outscored Two Worlds by nine verdicts.</p>
+<h3>Which claims got through?</h3>
+<p>Two Worlds approved <b>34 of 47 supported claims</b> and <b>none of 135 unsupported or unresolved claims</b>. Every invalid response counted as a miss and could not approve a claim.</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">Reader</th><th scope="col">Justified /47</th><th scope="col">Unsupported /135</th><th scope="col">Invalid /182</th><th scope="col">Zero-rate pairs /10</th></tr></thead><tbody>
+<tr class="chosen"><th scope="row">Two Worlds</th><td>34</td><td>0</td><td>40</td><td>4</td></tr>
+<tr><th scope="row">Base + 3 examples</th><td>30</td><td>26</td><td>79</td><td>0</td></tr>
+<tr><th scope="row">Plain base</th><td>7</td><td>29</td><td>40</td><td>1</td></tr>
+<tr><th scope="row">Rate shortcut</th><td>27</td><td>10</td><td>0</td><td>0</td></tr>
+</tbody></table></div>
+<details class="case"><summary>What went wrong on 40 first readings?</summary><p>All 40 misses occurred on “decreased” drafts. The adapter supplied a number where the count schema requires a null threshold. The other six fields matched. It got 92 of 92 increase verdicts and 50 of 90 decrease verdicts. We found this pattern after the run and left every miss in the score.</p><p>The three-example base got four hidden verdicts right. All four corresponding visible responses were invalid. It still got 41 individual visible verdicts right.</p></details>
+<details class="case"><summary>How we selected and scored the matches</summary>
+<p>We used <a href="https://www.football-data.co.uk/mmz4281/2425/E0.csv">Football-Data’s 2024–25 English Premier League file</a> and its <a href="https://www.football-data.co.uk/notes.txt">field definitions</a>. For each club, pair consecutive league matches by date. Of 740 pairs from 380 fixtures, 91 across 18 clubs had both shares exactly representable with at most two decimals in percent. This favors particular shot totals. Fixtures recur. No rate pair occurred in adapter training, even reversed.</p>
+<p>The low bit of the SHA-256 digest of the CSV pair key chooses the draft direction (1 for increased). We wrote the drafts. Actual shots on target determine the full-evidence answer. With totals hidden, both directions are possible for positive rates. An exact zero can still decide a comparison.</p>
+<p>We locked our protocol, prompts and references locally before inference. All three readers used Qwen3.5-4B in four-bit MLX, the same schema and arithmetic checker, greedy decoding, batches of six and a 160-token limit. Each response was scored once, with no retry or correction. A second scoring implementation agreed on all 546 verdicts and exactness flags. A dedicated parser could handle this fixed wording. The results apply to this exercise.</p>
+<p class="note">Local protocol manifest SHA-256</p><code>70d827a555ce704eef764f1f5170d2df5f58f375902f39656069ef4b49114ea7</code></details>
+<p class="subhead"><a class="button" download href="match-readings.csv">Download all 546 first responses ↓</a></p>
+<p class="note">182 questions × 3 readers. The CSV includes the reference fields, raw outputs and source line numbers. The shortcut appears alongside each reader for comparison. This test is separate from the 335 decisions above.</p></section>
+<section id="jurisdictions"><span class="tag">18 December 2026 · New analysis of existing Census responses</span>
+<h2>Does one jurisdiction drive the result?</h2>
+<p>We grouped the 153 original Census drafts into 51 sets of three. For an exact reading every field must match, including the comparison direction and threshold. Two Worlds earned <b>105 exact readings</b> against 21 for the prompted model and three for the plain base.</p>
+<div class="split"><div class="card"><span class="big">41 ahead</span>More exact readings than the three-example base.</div><div class="card"><span class="big">10 tied</span>Same number of exact readings in the jurisdiction.</div><div class="card"><span class="big">0 behind</span>No jurisdiction had fewer exact readings for Two Worlds.</div></div>
+<p>Remove any one jurisdiction and the lead stays between <b>54 and 56 percentage points</b>. On individual drafts, Two Worlds alone got 97 exact and the prompted model alone got 13 exact. This reanalysis uses previously reported first responses.</p>
+<details class="case"><summary>Exact extraction and verdicts measure different things</summary><p>For verdicts, Two Worlds led in 27 jurisdictions, tied in 22 and trailed in two. The original totals were 107 correct verdicts against 73 prompted and 12 plain. A correct verdict can follow from a wrong field.</p><p>Resampling 51 whole jurisdictions with replacement 20,000 times (seed 171226) gave a central 95% range of +45.8 to +64.1 percentage points for exact extraction and +15.0 to +30.1 for correct verdicts against the prompted base. Repeated templates and a single publisher limit generalization.</p></details>
+<p class="subhead"><a class="button" download href="census-by-jurisdiction.csv">Download the 51 comparisons ↓</a> · <a href="https://github.com/sreenathmmenon/two-worlds/tree/6a5a0d082023844255f82a642f9fe88485783d49/newsroom/acs">Original records</a></p></section>
 <section id="canada"><span class="tag">01 / New source · Statistics Canada</span>
 <h2>The employment rate fell. Did fewer people have jobs?</h2>
 <p>In September 2024 the rate fell from <b>60.8% to 60.7%</b>. The draft says employment rose. The reader sees only that claim and the two rates. Does the evidence settle it?</p>
@@ -124,8 +173,8 @@ li{margin-bottom:8px}
 <p><b>Canada · 131 cases.</b> We screened 36 consecutive <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm">Labour Force Survey releases</a> from December 2023 to November 2026. We used the national seasonally adjusted figures in each release’s Table 1. Thirty-four releases contributed cases. None of the 34 distinct unordered rate pairs appeared in adapter training.</p>
 <p>We took explicit directional percentage-point fragments in the first 850 characters of the lead, then raised each magnitude by 0.1 point for the paired edit. We also extracted explicit employment directions in the first 110 characters. We supplied standardized dated rates, withheld totals and checked displayed arithmetic with a second implementation. The published claims may be true with full information. We test only what the supplied rates establish.</p>
 <p>Cases, scoring definitions and prompts were fixed locally before Canadian inference. The primary outcome was exact first-pass extraction on the 55 published rate fragments. Both the prompted base and Two Worlds scored 55/55. The plain base scored 23/55. The 58.2-point difference from the plain base had a 95% paired bootstrap interval of 50.0 to 66.7 points across 33 contributing releases, with 10,000 resamples. Repeated wording and adjacent months limit generalization.</p>
-<p><b>United States · 204 cases.</b> The earlier <a href="https://github.com/sreenathmmenon/two-worlds/blob/6a5a0d082023844255f82a642f9fe88485783d49/newsroom/acs/Protocol.md">Census health insurance study</a> has 153 cases. The <a href="https://github.com/sreenathmmenon/two-worlds/blob/6a5a0d082023844255f82a642f9fe88485783d49/newsroom/forward51/Protocol.md">BLS union membership follow-up</a> has 51. These are replays. I designed and scored these exercises using external sources. They measure evidence checking on structured examples. They do not measure performance in a human editorial trial.</p>
+<p><b>United States · 204 cases.</b> The earlier <a href="https://github.com/sreenathmmenon/two-worlds/blob/6a5a0d082023844255f82a642f9fe88485783d49/newsroom/acs/Protocol.md">Census health insurance study</a> has 153 cases. The <a href="https://github.com/sreenathmmenon/two-worlds/blob/6a5a0d082023844255f82a642f9fe88485783d49/newsroom/forward51/Protocol.md">BLS union membership follow-up</a> has 51. These are replays. I designed and scored these exercises using external sources. They measure evidence checking on structured examples.</p>
 <p><a href="field-check.csv" download>Download the case table</a> · <a href="https://github.com/sreenathmmenon/two-worlds/tree/6a5a0d082023844255f82a642f9fe88485783d49">Original submission</a> · <a href="index.html">Interactive demo</a></p>
 <p class="note">The CSV gives the reference fields and verdict, each reader’s first decision and exactness flag, and separate Canadian review results for the released model. Count an unsupported approval when the decision is SUPPORTED and the reference is not. A 1 in an exactness column means all fields match. The original ten-study replay remains separate.</p>
 </section></main>
-<footer><p>Adapted from Statistics Canada, Labour Force Survey, December 2023 through November 2026, Table 1 and accompanying releases. <a href="https://www.statcan.gc.ca/en/terms-conditions/open-licence">Statistics Canada Open Licence</a>. The interpretations are my own.</p>Two Worlds · Supplementary research · 17 December 2026 <a href="index.html">Return to the demo ↑</a></footer></body></html>
+<footer><p>Adapted from Statistics Canada, Labour Force Survey, December 2023 through November 2026, Table 1 and accompanying releases. <a href="https://www.statcan.gc.ca/en/terms-conditions/open-licence">Statistics Canada Open Licence</a>. The interpretations are my own.</p>Two Worlds · Supplementary research · 17–18 December 2026 <a href="index.html">Return to the demo ↑</a></footer></body></html>
