@@ -71,7 +71,7 @@ One retry plus identical field checks yielded 51/51 correct decisions on the lat
 
 [Run the offline Kaggle notebook](https://www.kaggle.com/code/sreenathmenon/two-worlds-audit-153-answers-from-three-models) to check the SHA-256 of the mounted adapter, count the 256 tensors and replay all 153 later-year responses with its own checker. Version 1 ran successfully on Kaggle.
 
-[Open the audit in Colab](https://colab.research.google.com/github/sreenathmmenon/two-worlds/blob/main/Audit.ipynb) and choose **Runtime → Run all**. The notebook recomputes 612 first responses on a CPU across the 51 labor and 153 Census exercises. It also lists the approvals that both models share. [Read the notebook here](Audit.ipynb).
+[Open the audit in Colab](https://colab.research.google.com/github/sreenathmmenon/two-worlds/blob/main/Audit.ipynb) and choose **Runtime → Run all**. The notebook recomputes 612 first responses on a CPU across the 51 labor and 153 Census exercises. It also recomputes the reviewed decisions on electricity, synthetic and Census claims and lets you inspect any of the 44 recovered readings. [Read the notebook here](Audit.ipynb).
 
 Download the [source ZIP](https://github.com/sreenathmmenon/two-worlds/archive/refs/heads/main.zip), extract it and open `Start here.html` offline. With Python 3.12 or newer, run this from the extracted folder.
 
