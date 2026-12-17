@@ -107,3 +107,158 @@ function resetTrace(){
  receipt()
 }
 el('traceScope').onchange=resetTrace;el('traceRegion').onchange=receipt;resetTrace()
+
+// Read-only first attempts. Each receipt includes original output, gold fields and verdict.
+const wording={SUPPORTED:'Supported',CONTRADICTED:'Contradicted',INSUFFICIENT:'Insufficient evidence',INVALID:'Invalid output'}
+function rawStudy(target,r){
+ const parent=el(target)
+ parent.replaceChildren()
+ keys.forEach((key,i)=>{
+  const result=r[key]
+  add(parent,'b',names[i]+' · '+wording[result.verdict]+(result.exact?' · exact fields':' · fields differ'))
+  add(parent,'pre',result.raw || '(empty output)')
+ })
+ add(parent,'b','Reference fields')
+ add(parent,'pre',JSON.stringify(r.program,null,2))
+}
+function inspectApproval(r,button){
+ document.querySelectorAll('.ticks button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)))
+ put('approvalState',r.id+' · '+button.title)
+ put('approvalClaim','“'+r.claim+'”')
+ put('approvalFacts',r.evidence)
+ put('approvalGold','Reference · '+wording[r.answer.verdict])
+ put('approvalProof',r.answer.check+' '+(r.answer.missing||''))
+ rawStudy('approvalRaw',r)
+}
+for(const [key,title] of [['three','Base with three examples'],['specialist','Two Worlds']]){
+ const a=data.score.forward_approvals[key]
+ const card=add(el('tickets'),'article','')
+ add(card,'small',title)
+ add(card,'h3',a.supported+' of '+a.total+' backed by evidence')
+ const strip=add(card,'div','')
+ strip.className='ticks'
+ for(const r of data.later.filter(x=>x[key].verdict==='SUPPORTED')){
+  const good=r.answer.verdict==='SUPPORTED'
+  const button=add(strip,'button',good?'✓':'×')
+  if(!good)button.className='wrong'
+  button.title=title+' approved · '+wording[r.answer.verdict]
+  button.setAttribute('aria-label',r.id+' · '+button.title)
+  button.onclick=()=>inspectApproval(r,button)
+  if(key==='three'&&r.id==='Michigan')button.dataset.start='yes'
+ }
+ add(card,'span',a.exact+' exact readings · '+(a.total-a.supported)+' false approvals').className='sub'
+}
+document.querySelector('.ticks [data-start]').click()
+const censusResults=data.score.acs
+const groupNames=Object.keys(data.published)
+const censusGroup=name=>data.census.filter(r=>r.group===name)
+const roundedGap=r=>Math.round(10*(r.program.after-r.program.before))/10
+const differs=r=>roundedGap(r)!==Number(data.published[r.group])
+const correct=r=>r.specialist.verdict===r.answer.verdict
+keys.forEach((key,i)=>{
+ const s=censusResults[key]
+ const t=data.score.acs_review[key]
+ row('acsReviewScores',[names[i],t.correct,t.exact,t.retried,t.intervention,t.hold,t.false_approval],i===2)
+ row('acsScores',[names[i],s.exact,s.correct,s.complete,s.false_approval,s.invalid],i===2)
+})
+for(const [number,label] of [
+ [censusResults.specialist.exact+' / 153','exact readings by Two Worlds'],
+ [censusResults.three.exact+' / 153','exact readings with three examples'],
+ [censusResults.plain.exact+' / 153','exact readings by the plain base']
+]){
+ const item=add(el('acsTop'),'div','')
+ add(item,'b',number)
+ add(item,'span',label)
+}
+const kinds=['count','points','relative']
+let chosenKind=0
+function renderCensus(){
+ const name=el('acsArea').value
+ el('acsDetail').hidden=!name
+ if(!name)return
+ const group=censusGroup(name)
+ const r=group.find(c=>c.program.kind===kinds[chosenKind])
+ const total=group.filter(correct).length
+ put('acsLabel',name+' · Two Worlds got '+total+' of 3 verdicts right')
+ put('acsFacts',r.evidence)
+ Array.from(el('acsKinds').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===chosenKind)))
+ put('acsDraft','“'+r.claim+'”')
+ put('acsGold','Reference · '+wording[r.answer.verdict])
+ put('acsProof',r.answer.check+' '+(r.answer.missing||''))
+ el('acsVerdicts').replaceChildren()
+ keys.forEach((key,i)=>{
+  const m=r[key],box=add(el('acsVerdicts'),'div','')
+  add(box,'small',names[i])
+  add(box,'b',wording[m.verdict])
+  const desc=m.exact?'Exact fields':m.verdict===r.answer.verdict?'Correct label, fields differ':'Miss'
+  add(box,'span',desc).className='sub'
+ })
+ put('acsRounding','Subtracting the displayed rates gives '+roundedGap(r).toFixed(1)+' percentage points. The published change is '+data.published[name]+' points.'+(differs(r)?' The Census Bureau used unrounded values. Both calculations can be correct.':''))
+ const w=data.witness[name]
+ el('showRounding').hidden=false
+ el('roundProof').hidden=true
+ el('showRounding').onclick=()=>{
+  put('roundProof',w.before+'% → '+w.after+'% gives a change of '+w.change+' points. Round each number separately to one decimal place to recover all three published figures. This is one possible pair. The actual unrounded survey estimates are unknown here.')
+  el('roundProof').hidden=false
+  el('showRounding').hidden=true
+ }
+ el('acsAssisted').replaceChildren()
+ keys.forEach((k,i)=>{
+  const a=r[k].review
+  add(el('acsAssisted'),'b',names[i]+' · '+(wording[a.verdict]||'Held for review')+(a.exact?' · exact fields':''))
+  add(el('acsAssisted'),'p',[...a.changes,a.hold].filter(Boolean).join(' ')||'Original reading retained.')
+  if(a.retry!==null)add(el('acsAssisted'),'pre',a.retry)
+ })
+ rawStudy('acsRaw',r)
+}
+function pickCensus(){
+ const filter=el('acsFilter').value
+ const choices=groupNames.filter(name=>{
+  const g=censusGroup(name)
+  return {all:true,miss:g.some(r=>!correct(r)),invalid:g.some(r=>r.specialist.verdict==='INVALID'),round:differs(g[0]),complete:g.every(correct)}[filter]
+ })
+ el('acsArea').replaceChildren(...choices.map(n=>new Option(n,n)))
+ if(!choices.length)el('acsArea').add(new Option('No matching jurisdictions',''))
+ el('acsArea').disabled=!choices.length
+ el('acsNext').disabled=choices.length<2
+ if(filter==='all')el('acsArea').value='California'
+ selectCensus()
+}
+function selectCensus(){
+ const group=censusGroup(el('acsArea').value)
+ const filter=el('acsFilter').value
+ const miss=group.find(r=>filter==='invalid'?r.specialist.verdict==='INVALID':!correct(r))
+ chosenKind=miss&&['invalid','miss'].includes(filter)?kinds.indexOf(miss.program.kind):0
+ renderCensus()
+}
+el('acsNext').onclick=()=>{
+ const s=el('acsArea')
+ s.selectedIndex=(s.selectedIndex+1)%s.options.length
+ selectCensus()
+}
+el('acsFilter').onchange=pickCensus
+el('acsArea').onchange=selectCensus
+Array.from(el('acsKinds').children).forEach((b,i)=>b.onclick=()=>{chosenKind=i;renderCensus()})
+pickCensus()
+
+function ownRates(){
+ const result=el('customResult')
+ result.replaceChildren()
+ try{
+  const lines=demonstrate(...['rateA','rateB','totalA','totalB'].map(id=>el(id).value),el('precision').checked)
+  lines.forEach((line,i)=>add(result,i?'p':'b',line))
+ }catch(error){add(result,'b',error.message)}
+}
+el('lab').oninput=ownRates
+Array.from(el('presets').children).forEach((button,i)=>button.onclick=()=>{
+ const values=[['0','2','',''],['0','2','',''],['10.3','10.1','10000','11000']][i]
+ ;['rateA','rateB','totalA','totalB'].forEach((id,j)=>{el(id).value=values[j]})
+ el('precision').checked=i===1
+ ownRates()
+})
+function openLab(){
+ if(location.hash==='#lab')el('lab').open=true
+}
+window.addEventListener('hashchange',openLab)
+openLab()
+ownRates()

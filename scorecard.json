@@ -1,4 +1,119 @@
 {
+  "acs": {
+    "training_rate_pair_overlap": [],
+    "plain": {
+      "correct": 12,
+      "exact": 3,
+      "invalid": 117,
+      "false_approval": 13,
+      "supported_approved": 8,
+      "complete": 0,
+      "exact_proofs": 0,
+      "correct_by_task": {
+        "count": 0,
+        "points": 5,
+        "relative": 7
+      }
+    },
+    "three": {
+      "correct": 73,
+      "exact": 21,
+      "invalid": 18,
+      "false_approval": 21,
+      "supported_approved": 23,
+      "complete": 0,
+      "exact_proofs": 2,
+      "correct_by_task": {
+        "count": 3,
+        "points": 44,
+        "relative": 26
+      }
+    },
+    "specialist": {
+      "correct": 107,
+      "exact": 105,
+      "invalid": 44,
+      "false_approval": 0,
+      "supported_approved": 37,
+      "complete": 17,
+      "exact_proofs": 37,
+      "correct_by_task": {
+        "count": 37,
+        "points": 20,
+        "relative": 50
+      }
+    },
+    "gain_over_plain": {
+      "net": 95,
+      "percentile_interval_net": [
+        83,
+        107
+      ],
+      "jurisdictions_ahead": 48,
+      "tied": 2,
+      "behind": 1
+    },
+    "gain_over_three": {
+      "net": 34,
+      "percentile_interval_net": [
+        23,
+        46
+      ],
+      "jurisdictions_ahead": 27,
+      "tied": 22,
+      "behind": 2
+    }
+  },
+  "acs_review": {
+    "specialist": {
+      "exact": 143,
+      "correct": 147,
+      "false_approval": 0,
+      "recovered": 41,
+      "regressed": 1,
+      "intervention": 48,
+      "hold": 6,
+      "retried": 44
+    },
+    "plain": {
+      "exact": 64,
+      "correct": 73,
+      "false_approval": 49,
+      "recovered": 65,
+      "regressed": 4,
+      "intervention": 119,
+      "hold": 16,
+      "retried": 117
+    },
+    "three": {
+      "exact": 39,
+      "correct": 61,
+      "false_approval": 21,
+      "recovered": 2,
+      "regressed": 14,
+      "intervention": 35,
+      "hold": 33,
+      "retried": 18
+    }
+  },
+  "rounding_discrepancies": 15,
+  "forward_approvals": {
+    "plain": {
+      "total": 15,
+      "supported": 6,
+      "exact": 6
+    },
+    "three": {
+      "total": 13,
+      "supported": 5,
+      "exact": 2
+    },
+    "specialist": {
+      "total": 13,
+      "supported": 13,
+      "exact": 11
+    }
+  },
   "project": "Two Worlds",
   "model": "Qwen3.5-4B Adaption C",
   "precision": "MLX 4-bit, greedy",
@@ -220,9 +335,11 @@
     "tables": "newsroom/transfer84/Protocol.md",
     "ambiguity": "newsroom/bls51/Protocol.md",
     "balanced": "newsroom/forward51/Protocol.md",
+    "external": "newsroom/acs/Protocol.md",
     "matched_retry": "newsroom/second51/Protocol.md"
   },
   "sources": {
+    "ACS": "https://www2.census.gov/library/publications/2025/demo/acsbr-024.pdf#page=8",
     "US_2021_2022": "https://www.bls.gov/news.release/archives/union2_01192023.htm",
     "US_2023_2024": "https://www.bls.gov/news.release/archives/union2_01282025.htm"
   },
@@ -701,6 +818,7 @@
     "exact": 51
   },
   "scope": [
+    "Census tests 153 constructed claims in 51 groups on an unused publication. Rates are displayed estimates. No repairs.",
     "Each study is separate. Do not pool rows or rank entrants from these scores.",
     "Reused synthetic holdout includes 24 controls beyond the 60 triples. Invalid outputs are counted as errors.",
     "The 36 new questions reuse two numeric pairs. The sensitivity check excludes those six claims.",

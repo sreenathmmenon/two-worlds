@@ -16,6 +16,12 @@ The [1,069 training pairs](newsroom/Two-Worlds-Translator.csv) contain a prompt 
 
 The [first state study](newsroom/bls51/Protocol.md) asks for two possible outcomes when totals are missing. The [later study](newsroom/forward51/Protocol.md) tests 17 supported, 17 contradicted and 17 undecidable claims. Both use published rates as exact inputs for arithmetic exercises.
 
+## An unused publisher
+
+[Appendix Table 2](https://www2.census.gov/library/publications/2025/demo/acsbr-024.pdf#page=8) in the US Census Bureau brief supplies the displayed uninsured shares for 2023 and 2024. We kept all 51 state and D.C. rows in order, left out the national aggregate and checked the transcription against a second PDF extraction. The [source CSV](newsroom/acs/source.csv) also retains the separately published change. The [pre-run commit](https://github.com/sreenathmmenon/two-worlds/commit/d628847308a76370854b9e5d38e12de06dd66fb7) contains the program, source digest, shuffled prompts, references and lock. Each of 153 constructed draft claims has a label checked by a second implementation. None of these 51 pairs matched the training data in either order. The published sentences were not used as test headlines.
+
+The survey uses unrounded estimates to calculate changes. In 15 rows subtraction of the displayed estimates produces a different number. [A separate arithmetic check](newsroom/acs_rounding.py) finds possible underlying values for all 51 rows. They are illustrative, and they cannot be used to reconstruct confidential survey data.
+
 ## Earlier records
 
 | File | Rows | Role |

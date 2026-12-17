@@ -1,0 +1,32 @@
+{
+  "specialist": {
+    "exact": 143,
+    "correct": 147,
+    "false_approval": 0,
+    "recovered": 41,
+    "regressed": 1,
+    "intervention": 48,
+    "hold": 6,
+    "retried": 44
+  },
+  "plain": {
+    "exact": 64,
+    "correct": 73,
+    "false_approval": 49,
+    "recovered": 65,
+    "regressed": 4,
+    "intervention": 119,
+    "hold": 16,
+    "retried": 117
+  },
+  "three": {
+    "exact": 39,
+    "correct": 61,
+    "false_approval": 21,
+    "recovered": 2,
+    "regressed": 14,
+    "intervention": 35,
+    "hold": 33,
+    "retried": 18
+  }
+}

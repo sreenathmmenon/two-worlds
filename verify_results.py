@@ -59,7 +59,11 @@ def check():
             "forward_score",
             "second_score",
             "production_replay",
+            "acs_score",
+            "acs_review_score",
+            "acs_rounding",
             "decision_report",
+            "test_external",
         ]:
             script = "newsroom/" + name + ".py"
             p = subprocess.run(
@@ -83,6 +87,13 @@ def check():
                     for k, v in s[key].items()
                 ),
             )
+        print(
+            "Census first-pass verdicts out of 153",
+            {
+                name: s["acs"][name]["correct"]
+                for name in ("plain", "three", "specialist")
+            },
+        )
         print("BLS proof checks", s["bls51"]["specialist"]["verified"], "/ 51")
         print(
             "All stored comparison scores reproduced. No new model inference was run."

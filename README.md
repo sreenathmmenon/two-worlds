@@ -6,6 +6,31 @@
 
 Choose an answer, switch the second workforce from 10,000 to 11,000 and reveal the published estimates. The interactive report uses recorded model responses. All of its calculations run in the browser.
 
+## Which headlines would you approve?
+
+On a separate [51-claim labor study](https://sreenathmenon.com/two-worlds/#approvals), the three-example model and Two Worlds each approved 13 claims. **Five of the prompt’s approvals and all 13 of the specialist’s were supported.** Only one approval overlapped. Two specialist approvals had incorrect fields despite the correct verdict. Nine invalid first responses counted as misses.
+
+[Try your own numbers](https://sreenathmenon.com/two-worlds/#lab) with or without totals. Toggle rounding to see what a reported zero can hide. This calculator runs locally. The scored comparisons use saved model responses.
+
+## Does it transfer to another publisher?
+
+I [froze 153 exercises before inference](https://github.com/sreenathmmenon/two-worlds/commit/d628847308a76370854b9e5d38e12de06dd66fb7) using [US Census Bureau rates](https://www2.census.gov/library/publications/2025/demo/acsbr-024.pdf#page=8) from a new publisher and topic. For every state and D.C., I wrote three drafts about the same two rates. None of the 51 pairs appeared in the adapter training set.
+
+| First attempt on the Census exercises | Plain 4B | Three examples | Two Worlds |
+| --- | ---: | ---: | ---: |
+| All fields exact, primary measure | 3 | 21 | **105** |
+| Correct verdicts out of 153 | 12 | 73 | **107** |
+| All three verdicts correct out of 51 | 0 | 0 | 17 |
+| Supported drafts approved out of 51 | 8 | 23 | 37 |
+| False approvals out of 102 | 13 | 21 | **0** |
+| Invalid readings counted as misses | 117 | 18 | 44 |
+
+**What review costs.** The prompted base led on percentage-point drafts, 44 to 20. Two Worlds led on relative changes, 50 to 26. A separate replay gave each system one retry on invalid output and identical validation rules. Two Worlds produced 147 correct proposals versus 61 prompted and 73 plain. It changed or retried 48 cases and held six, including one originally correct decision. The system still requires editorial review.
+
+On the first attempt, Two Worlds approved 37 of the 51 supported drafts. It approved none of the 102 contradicted or undecidable ones. Of the 46 misses, 44 failed validation and two were wrong decisions. The claims use templates, the jurisdictions recur, and the rates are treated as exact for arithmetic. This test cannot establish safety on unscripted articles. [Inspect all three models](https://sreenathmenon.com/two-worlds/#census) · [Download the decisions](https://github.com/sreenathmmenon/two-worlds/blob/main/newsroom/acs/decisions.csv)
+
+See [the study and the separate review workload](newsroom/acs/Results.md). The first-pass table excludes retries.
+
 ## What changed after training?
 
 Adaption AutoScientist fine-tuned Qwen3.5-4B on [1,069 verified training examples](newsroom/Two-Worlds-Translator.csv). The LoRA adapter translates a source excerpt and a draft into numbers, units, totals and a comparison. The same arithmetic checker evaluates the plain base model, the base model prompted with three examples and the trained specialist. If the facts permit opposite outcomes, it constructs two populations and verifies both. Editors can see the assumptions, the missing evidence and a narrower rewrite.
@@ -26,7 +51,7 @@ One retry plus identical field checks yielded 51/51 correct decisions on the lat
 
 [Run the offline Kaggle notebook](https://www.kaggle.com/code/sreenathmenon/two-worlds-audit-153-answers-from-three-models) to check the SHA-256 of the mounted adapter, count the 256 tensors and replay all 153 later-year responses with its own checker. Version 1 ran successfully on Kaggle.
 
-[Open the audit in Colab](https://colab.research.google.com/github/sreenathmmenon/two-worlds/blob/main/Audit.ipynb) and choose **Runtime → Run all**. The notebook recomputes the 153 first-pass decisions from the later study and lets you inspect any jurisdiction on a CPU. [Read the notebook here](Audit.ipynb).
+[Open the audit in Colab](https://colab.research.google.com/github/sreenathmmenon/two-worlds/blob/main/Audit.ipynb) and choose **Runtime → Run all**. The notebook recomputes 612 first responses on a CPU across the 51 labor and 153 Census exercises. It also lists the approvals that both models share. [Read the notebook here](Audit.ipynb).
 
 Download the [source ZIP](https://github.com/sreenathmmenon/two-worlds/archive/refs/heads/main.zip), extract it and open `Start here.html` offline. With Python 3.12 or newer, run this from the extracted folder.
 

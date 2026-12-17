@@ -4,6 +4,10 @@
 
 [Try the investigation](https://sreenathmenon.com/two-worlds/) to inspect recorded responses without downloading a model. For a fresh claim, download the [specialist adapter and inference code](https://huggingface.co/sreenathmmenon/Two-Worlds-Qwen3.5-4B) and follow its model card. Run `python3 -S verify_results.py` from the [source repository](https://github.com/sreenathmmenon/two-worlds) with Python 3.12 or newer to reproduce the published scores offline.
 
+## External-source study
+
+Open [the Census results](acs/Results.md) to compare field accuracy, verdicts, complete groups and false approvals. Inspect the [pre-run lock](acs/lock.json) and [all 459 first-response decisions](acs/decisions.csv). The separate review comparison used the existing loader and identical retry triggers for all three systems.
+
 ## Earlier multi-model desk
 
 This local research setup also requires the original auditor checkpoint. The public specialist download alone runs the standalone instructions above.
@@ -35,6 +39,10 @@ python3 newsroom/paired_proof.py
 python3 newsroom/specialist_score.py
 python3 newsroom/switch_test.py
 python3 newsroom/specialist_page.py
+python3 newsroom/acs_score.py
+python3 newsroom/acs_review_score.py
+python3 newsroom/acs_rounding.py
+python3 newsroom/test_external.py
 ```
 
 The Field 500 notebook needs a fresh L4 or A100 and the original two adapter ZIPs. Upload the files before executing. The original run finished the plain and three-example controls before the larger ZIP upload completed. The first load attempt stopped. The companion and 9B then ran before the 4B Adaption cell, with a clean base reload for the adapter. The loader checks archive hashes and all model tensors. The notebook supplied here gives the intended order for a clean replication. The saved inference archive carries per-mode run hashes. The Drive autosave warning did not affect the session files. Do not treat notebook output persistence as verification of the results.

@@ -7,14 +7,18 @@
 | 0–12s | National membership rate | “The union membership rate fell from 10.3% to 10.1%. Would you print ‘Fewer workers belonged to a union’? Take a vote.” |
 | 12–24s | Switch 10,000 to 11,000 | “The same rates allow 1,030 members to turn into 1,010 or 1,111. Only the size of the workforce changed.” |
 | 24–32s | Reveal the published counts | “In the actual BLS release, the estimate rose by 273,000. That’s what a missing denominator can hide.” |
-| 32–48s | Connecticut, then Oklahoma | “We withheld the counts across 50 states and D.C. Connecticut’s rate fell while the count rose. Even after supplying Oklahoma’s totals, the rounding ranges overlap. The editor still needs the source counts.” |
-| 48–65s | Compare raw readings | “The 4B model I trained on Adaption converts the draft to a mathematical claim. One shared checker demands two examples with opposite outcomes. With the original responses, the specialist earned 38 proofs, versus 14 with three examples and zero for the base.” |
-| 65–78s | Results and later release | “The first table only tests missing information. The second test gives equal weight to true, false and undecidable claims. On 51 fresh claims C got 42 correct, with nine unusable answers. The prompted and plain models got 24 and 14. C made zero false approvals.” |
-| 78–90s | Open the specialist errors filter and select Indiana | “The model swapped these two rates. The label still happened to be correct. We scored the proof as wrong. Every original answer is available, and one local command reproduces the scores.” |
+| 32–46s | Thirteen approvals | “Each system approved 13 headlines on later BLS exercises. The prompt backed five correctly. Two Worlds backed all 13 correctly. There were nine invalid responses. They count as misses.” |
+| 46–61s | Select Michigan | “This draft turned an increase in share into an increase in people. The prompt approved it. The trained model read the missing totals correctly. Our shared checker can exhibit both outcomes.” |
+| 61–77s | Census · California | “I froze another publisher’s figures before running the models. On 153 new exercises, Two Worlds extracted every field 105 times, versus 21 with examples and 3 without. Forty-four responses failed validation. Open any one.” |
+| 77–90s | Reveal possible unrounded rates | “The table shows 6.4% and 5.9%. Why does the Census Bureau report a drop of 0.4 points? It used the original estimates. We can show a pair that makes all three numbers true.” |
+
+## The model and the arithmetic
+
+I used Visualize to identify 55 changed verdicts in 1,676 comparable rewrites. I checked the training examples with Adaptive Data and a second implementation, then trained the 4B adapter with AutoScientist. All three systems use the same checker. Show the [first-pass records](acs/decisions.csv) and [review workload](acs/Results.md). The local calculator and the rounding example are independent mathematical demonstrations.
 
 ## The follow-up demonstration
 
-Open the **later publication** section. Point out the nine unusable first readings. With one retry for any rejected answer and identical field checks for every model, the specialist system recovered 51 of 51 decisions with exact inputs. The prompted and plain baselines got 28 and 24 decisions. Open Colorado to show a retry plus a comparison correction. Eleven distinct cases involved assistance. The supplemental test was added after observing first-pass results. The original scores stay visible.
+Open the **later publication** section for the separate BLS follow-up. Point out the nine unusable first readings. With one retry for any rejected answer and identical field checks for every model, the specialist system recovered 51 of 51 decisions with exact inputs. The prompted and plain baselines got 28 and 24 decisions. Open Colorado to show a retry plus a comparison correction. Eleven distinct cases involved assistance. The supplemental test was added after observing first-pass results. The original scores stay visible.
 
 ## Technical questions
 

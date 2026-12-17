@@ -1,0 +1,18 @@
+{"id": "Wyoming-count", "output": "{\"kind\":\"points\",\"before\":10.7,\"after\":10.3,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.4}"}
+{"id": "Connecticut-count", "output": "{\"kind\":\"points\",\"before\":5.7,\"after\":5.8,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Utah-count", "output": "{\"kind\":\"points\",\"before\":8.0,\"after\":8.3,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Oklahoma-count", "output": "{\"kind\":\"points\",\"before\":11.4,\"after\":11.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.1}"}
+{"id": "South Dakota-count", "output": "{\"kind\":\"points\",\"before\":8.3,\"after\":8.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.2}"}
+{"id": "Maryland-relative", "output": "{\"kind\":\"points\",\"before\":6.3,\"after\":6.3,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":0.1}"}
+{"id": "Oklahoma-points", "output": "{\"kind\":\"points\",\"before\":11.4,\"after\":11.5,\"early_n\":null,\"late_n\":null,\"op\":\">=\",\"value\":0.15}"}
+{"id": "District of Columbia-count", "output": "{\"kind\":\"points\",\"before\":2.7,\"after\":4.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-1.8}"}
+{"id": "Idaho-count", "output": "{\"kind\":\"points\",\"before\":8.9,\"after\":9.2,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Tennessee-count", "output": "{\"kind\":\"points\",\"before\":9.3,\"after\":9.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "New Jersey-count", "output": "{\"kind\":\"points\",\"before\":7.2,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "New Hampshire-count", "output": "{\"kind\":\"points\",\"before\":4.7,\"after\":4.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.2}"}
+{"id": "North Carolina-count", "output": "{\"kind\":\"points\",\"before\":9.2,\"after\":8.6,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":0.6}"}
+{"id": "Alabama-count", "output": "{\"kind\":\"points\",\"before\":8.5,\"after\":8.2,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Louisiana-count", "output": "{\"kind\":\"points\",\"before\":6.9,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Mississippi-count", "output": "{\"kind\":\"points\",\"before\":10.3,\"after\":9.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Arizona-relative", "output": "{\"kind\":\"points\",\"before\":9.9,\"after\":10.3,\"early_n\":null,\"late_n\":null,\"op\":\">=\",\"value\":2.02}"}
+{"id": "West Virginia-count", "output": "{\"kind\":\"points\",\"before\":5.9,\"after\":5.8,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}

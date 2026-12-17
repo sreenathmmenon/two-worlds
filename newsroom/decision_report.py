@@ -10,6 +10,34 @@ root = here.parent
 sys.path.insert(0, str(root))
 from verify import read, key
 from score import grade, metrics
+from acs_score import score as census_score
+import csv
+from acs_rounding import examples
+
+
+def inspect_study(study, models):
+    cases = read(here / study / "gold.jsonl")
+    for name in models:
+        outputs = read(here / study / (name + ".jsonl"))
+        for case, out in zip(cases, outputs, strict=True):
+            assert case["id"] == out["id"]
+            mark = grade(case, out["output"], "translate")
+            case[name] = dict(
+                raw=out["output"], verdict=mark["pred"], exact=mark["exact"]
+            )
+    return sorted(cases, key=lambda r: r["id"])
+
+
+def approvals(records, models):
+    report = {}
+    for name in models:
+        accepted = [r for r in records if r[name]["verdict"] == "SUPPORTED"]
+        report[name] = dict(
+            total=len(accepted),
+            supported=sum(r["answer"]["verdict"] == "SUPPORTED" for r in accepted),
+            exact=sum(r[name]["exact"] for r in accepted),
+        )
+    return report
 
 
 def load(name):
@@ -101,7 +129,33 @@ def build():
                 a = metrics([r for r in marks[name] if r["group"] not in banned])
                 cleaned[name] = {k: v for k, v in a.items() if type(v) == int}
         paired_results[label] = paired(records, marks)
+    census = census_score()
+    assert census == load("acs/summary.json")
+    later = inspect_study("forward51", models)
+    fresh = inspect_study("acs", models)
+    review = load("acs_review/receipts.json")
+    lookup = {k: {r["id"]: r for r in review[k]} for k in models}
+    for case in fresh:
+        for k in models:
+            r = lookup[k][case["id"]]
+            reading = r["reading"]
+            assert reading.get("first_attempt", reading["raw"]) == case[k]["raw"]
+            case[k]["review"] = dict(
+                verdict=r["verdict"],
+                changes=reading["changes"],
+                retry=reading["raw"] if "first_attempt" in reading else None,
+                hold=reading.get("hold"),
+                exact=r["exact"],
+            )
+    with (here / "acs/source.csv").open() as f:
+        published = {
+            r["jurisdiction"]: r["published_difference"] for r in csv.DictReader(f)
+        }
     summary = dict(
+        acs=census,
+        acs_review=load("acs_review/summary.json"),
+        rounding_discrepancies=sum(x["different"] for x in examples().values()),
+        forward_approvals=approvals(later, models),
         project="Two Worlds",
         model="Qwen3.5-4B Adaption C",
         precision="MLX 4-bit, greedy",
@@ -132,9 +186,11 @@ def build():
             "tables": "newsroom/transfer84/Protocol.md",
             "ambiguity": "newsroom/bls51/Protocol.md",
             "balanced": "newsroom/forward51/Protocol.md",
+            "external": "newsroom/acs/Protocol.md",
             "matched_retry": "newsroom/second51/Protocol.md",
         },
         sources={
+            "ACS": "https://www2.census.gov/library/publications/2025/demo/acsbr-024.pdf#page=8",
             "US_2021_2022": "https://www.bls.gov/news.release/archives/union2_01192023.htm",
             "US_2023_2024": "https://www.bls.gov/news.release/archives/union2_01282025.htm",
         },
@@ -153,6 +209,7 @@ def build():
         optional_retry=load("second51/summary.json"),
         production_replay=load("second51/receipts.json")["totals"],
         scope=[
+            "Census tests 153 constructed claims in 51 groups on an unused publication. Rates are displayed estimates. No repairs.",
             "Each study is separate. Do not pool rows or rank entrants from these scores.",
             "Reused synthetic holdout includes 24 controls beyond the 60 triples. Invalid outputs are counted as errors.",
             "The 36 new questions reuse two numeric pairs. The sensitivity check excludes those six claims.",
@@ -166,7 +223,15 @@ def build():
         json.dumps(summary, indent=2, ensure_ascii=False) + "\n"
     )
     payload = json.dumps(
-        dict(score=summary, bls=bls, receipts=load("second51/receipts.json")["rows"]),
+        dict(
+            score=summary,
+            bls=bls,
+            later=later,
+            census=fresh,
+            published=published,
+            witness=examples(),
+            receipts=load("second51/receipts.json")["rows"],
+        ),
         ensure_ascii=False,
         separators=(",", ":"),
     ).replace("<", "\\u003c")
@@ -174,9 +239,11 @@ def build():
         (here / "decision.template")
         .read_text()
         .replace("EMBEDDED_EVIDENCE", payload)
+        .replace("COUNTEREXAMPLES", (here / "counterexamples.js").read_text())
         .replace("PAGE_LOGIC", (here / "decision.js").read_text())
     )
     (root / "Start here.html").write_text(page)
+    (root / "index.html").write_text(page)
     print("Recomputed", paired_results, "Unseen", cleaned["specialist"])
 
 

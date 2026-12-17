@@ -1,0 +1,117 @@
+{"id": "Nevada-count", "output": "{\"kind\": \"relative\", \"before\": 10.8, \"after\": 11.4, \"early_n\": null, \"late_n\": null, \"op\": \">\"}"}
+{"id": "Hawaii-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 3.2,\n  \"after\": 3.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.3\n}"}
+{"id": "Montana-relative", "output": "{\n  \"kind\": \"points\",\n  \"before\": 8.4,\n  \"after\": 8.8,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 2.38\n}"}
+{"id": "Washington-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.3,\n  \"after\": 6.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 4.76\n}"}
+{"id": "Arizona-count", "output": "{\"kind\": \"relative\", \"before\": 9.9, \"after\": 10.3, \"early_n\": null, \"late_n\": null, \"op\": \">\", \"value\": 0.4}"}
+{"id": "Kentucky-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 5.4,\n  \"after\": 6.8,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.7\n}"}
+{"id": "Virginia-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.4,\n  \"after\": 6.9,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 3.91\n}"}
+{"id": "Vermont-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 3.4,\n  \"after\": 4.2,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.8\n}"}
+{"id": "Indiana-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.9,\n  \"after\": 7.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 4.35\n}"}
+{"id": "Kansas-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 8.4,\n  \"after\": 8.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.1\n}"}
+{"id": "Rhode Island-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 4.5,\n  \"after\": 4.6,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.05\n}"}
+{"id": "North Dakota-count", "output": "{\"kind\": \"relative\", \"before\": 4.5, \"after\": 6.1, \"early_n\": null, \"late_n\": null, \"op\": \">\", \"value\": 1.6}"}
+{"id": "Connecticut-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 5.7,\n  \"after\": 5.8,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">=\",\n  \"value\": 0\n}"}
+{"id": "Maryland-points", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.3,\n  \"after\": 6.3,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \"=\",\n  \"value\": 0\n}"}
+{"id": "Virginia-count", "output": "{\"kind\": \"relative\", \"before\": 6.4, \"after\": 6.9, \"early_n\": null, \"late_n\": null, \"op\": \">\", \"value\": 0.5}"}
+{"id": "Maryland-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.3,\n  \"after\": 6.3,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \"=\",\n  \"value\": 0\n}"}
+{"id": "Washington-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.3,\n  \"after\": 6.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.2\n}"}
+{"id": "New Jersey-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 7.2,\n  \"after\": 7.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">=\",\n  \"value\": 0.75\n}"}
+{"id": "Minnesota-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 4.2,\n  \"after\": 5.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.9\n}"}
+{"id": "Idaho-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 8.9,\n  \"after\": 9.2,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 1.69\n}"}
+{"id": "Utah-count", "output": "{\"kind\": \"relative\", \"before\": 8.0, \"after\": 8.3, \"early_n\": null, \"late_n\": null, \"op\": \">\", \"value\": -0.3}"}
+{"id": "Montana-count", "output": "{\"kind\": \"relative\", \"before\": 8.4, \"after\": 8.8, \"early_n\": null, \"late_n\": null, \"op\": \">\", \"value\": -0.4}"}
+{"id": "Oklahoma-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 11.4,\n  \"after\": 11.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": -0.1\n}"}
+{"id": "Hawaii-relative", "output": "{\n  \"kind\": \"points\",\n  \"before\": 3.2,\n  \"after\": 3.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 14.06\n}"}
+{"id": "Pennsylvania-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 5.4,\n  \"after\": 5.8,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 3.7\n}"}
+{"id": "Kentucky-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 5.4,\n  \"after\": 6.8,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 1.4\n}"}
+{"id": "Georgia-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 11.4,\n  \"after\": 12.0,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 2.63\n}"}
+{"id": "New York-relative", "output": "{\n  \"kind\": \"points\",\n  \"before\": 4.8,\n  \"after\": 5.0,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 2.08\n}"}
+{"id": "Vermont-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 3.4,\n  \"after\": 4.2,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.4\n}"}
+{"id": "North Dakota-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 4.5,\n  \"after\": 6.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 17.78\n}"}
+{"id": "Maine-points", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 5.9,\n  \"after\": 5.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \"<\",\n  \"value\": 0.2\n}"}
+{"id": "Idaho-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 8.9,\n  \"after\": 9.2,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">=\",\n  \"value\": 0.45\n}"}
+{"id": "South Dakota-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 8.3,\n  \"after\": 8.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \"<\",\n  \"value\": 0.2\n}"}
+{"id": "Pennsylvania-count", "output": "{\"kind\": \"relative\", \"before\": 5.4, \"after\": 5.8, \"early_n\": null, \"late_n\": null, \"op\": \">\", \"value\": -0.4}"}
+{"id": "New Mexico-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 9.1,\n  \"after\": 10.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.5\n}"}
+{"id": "Wyoming-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 10.7,\n  \"after\": 10.3,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \"<\",\n  \"value\": 0.6\n}"}
+{"id": "Delaware-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 6.5,\n  \"after\": 6.9,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.2\n}"}
+{"id": "Kansas-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 8.4,\n  \"after\": 8.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.6\n}"}
+{"id": "Pennsylvania-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 5.4,\n  \"after\": 5.8,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.6\n}"}
+{"id": "Nebraska-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 6.1,\n  \"after\": 7.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.5\n}"}
+{"id": "Minnesota-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 4.2,\n  \"after\": 5.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.45\n}"}
+{"id": "Nevada-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 10.8,\n  \"after\": 11.4,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 2.78\n}"}
+{"id": "Maryland-relative", "output": "{\n  \"kind\": \"points\",\n  \"before\": 6.3,\n  \"after\": 6.3,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \"=\",\n  \"value\": 0.1\n}"}
+{"id": "Missouri-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 7.5,\n  \"after\": 7.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.1\n}"}
+{"id": "Arkansas-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 8.9,\n  \"after\": 9.4,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">=\",\n  \"value\": 0.5\n}"}
+{"id": "Indiana-count", "output": "{\"kind\": \"relative\", \"before\": 6.9, \"after\": 7.5, \"early_n\": null, \"late_n\": null, \"op\": \">\", \"value\": -0.6}"}
+{"id": "Washington-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 6.3,\n  \"after\": 6.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.1\n}"}
+{"id": "Hawaii-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 3.2,\n  \"after\": 3.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.15\n}"}
+{"id": "Delaware-relative", "output": "{\"kind\": \"relative\", \"before\": 6.5, \"after\": 6.9, \"early_n\": null, \"late_n\": null, \"op\": \">\", \"value\": 9.23}"}
+{"id": "Vermont-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 3.4,\n  \"after\": 4.2,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 35.29\n}"}
+{"id": "New Hampshire-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 4.7,\n  \"after\": 4.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \"<\",\n  \"value\": 0.1\n}"}
+{"id": "Nebraska-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.1,\n  \"after\": 7.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">=\",\n  \"value\": 24.59\n}"}
+{"id": "South Dakota-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 8.3,\n  \"after\": 8.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \"<\",\n  \"value\": 0.1\n}"}
+{"id": "Kentucky-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 5.4,\n  \"after\": 6.8,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 38.89\n}"}
+{"id": "Maine-count", "output": "{\"kind\": \"relative\", \"before\": 5.9, \"after\": 5.5, \"early_n\": null, \"late_n\": null, \"op\": \"<\", \"value\": 0.4}"}
+{"id": "Louisiana-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 6.9,\n  \"after\": 7.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 1.2\n}"}
+{"id": "Iowa-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 5.0,\n  \"after\": 5.4,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.4\n}"}
+{"id": "District of Columbia-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 2.7,\n  \"after\": 4.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 33.33\n}"}
+{"id": "Utah-relative", "output": "{\n  \"kind\": \"points\",\n  \"before\": 8.0,\n  \"after\": 8.3,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 1.88\n}"}
+{"id": "District of Columbia-count", "output": "{\"kind\": \"relative\", \"before\": 2.7, \"after\": 4.5, \"early_n\": null, \"late_n\": null, \"op\": \">\", \"value\": 0}"}
+{"id": "Michigan-count", "output": "{\"kind\": \"relative\", \"before\": 4.5, \"after\": 5.1, \"early_n\": null, \"late_n\": null, \"op\": \">\", \"value\": 0.6}"}
+{"id": "District of Columbia-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 2.7,\n  \"after\": 4.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 2.7\n}"}
+{"id": "New York-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 4.8,\n  \"after\": 5.0,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.3\n}"}
+{"id": "Arkansas-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 8.9,\n  \"after\": 9.4,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">=\",\n  \"value\": 0.25\n}"}
+{"id": "Alaska-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 10.4,\n  \"after\": 11.0,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.3\n}"}
+{"id": "Nebraska-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.1,\n  \"after\": 7.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 1.0\n}"}
+{"id": "Connecticut-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 5.7,\n  \"after\": 5.8,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.15\n}"}
+{"id": "New Mexico-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 9.1,\n  \"after\": 10.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 1.0\n}"}
+{"id": "Idaho-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 8.9,\n  \"after\": 9.2,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">=\",\n  \"value\": 0.3\n}"}
+{"id": "Colorado-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 6.7,\n  \"after\": 7.9,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.6\n}"}
+{"id": "Tennessee-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 9.3,\n  \"after\": 9.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.4\n}"}
+{"id": "Massachusetts-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 2.6,\n  \"after\": 2.8,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.2\n}"}
+{"id": "Missouri-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 7.5,\n  \"after\": 7.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 4\n}"}
+{"id": "Michigan-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 4.5,\n  \"after\": 5.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 6.67\n}"}
+{"id": "New Jersey-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 7.2,\n  \"after\": 7.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.5\n}"}
+{"id": "Georgia-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 11.4,\n  \"after\": 12.0,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.9\n}"}
+{"id": "Arkansas-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 8.9,\n  \"after\": 9.4,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 8.43\n}"}
+{"id": "Ohio-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 6.1,\n  \"after\": 6.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.3\n}"}
+{"id": "Massachusetts-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 2.6,\n  \"after\": 2.8,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.1\n}"}
+{"id": "Illinois-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 6.2,\n  \"after\": 6.9,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.35\n}"}
+{"id": "Utah-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 8.0,\n  \"after\": 8.3,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.45\n}"}
+{"id": "Florida-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 10.7,\n  \"after\": 10.9,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">=\",\n  \"value\": 0.1\n}"}
+{"id": "Ohio-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.1,\n  \"after\": 6.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.6\n}"}
+{"id": "Nevada-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 10.8,\n  \"after\": 11.4,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.9\n}"}
+{"id": "Montana-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 8.4,\n  \"after\": 8.8,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.6\n}"}
+{"id": "Texas-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 16.4,\n  \"after\": 16.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.15\n}"}
+{"id": "Louisiana-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.9,\n  \"after\": 7.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 5.8\n}"}
+{"id": "Michigan-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 4.5,\n  \"after\": 5.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.9\n}"}
+{"id": "Arizona-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 9.9,\n  \"after\": 10.3,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.6\n}"}
+{"id": "Missouri-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 7.5,\n  \"after\": 7.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.2\n}"}
+{"id": "New Hampshire-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 4.7,\n  \"after\": 4.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \"<\",\n  \"value\": 0.2\n}"}
+{"id": "Minnesota-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 4.2,\n  \"after\": 5.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 32.14\n}"}
+{"id": "Colorado-relative", "output": "{\n  \"kind\": \"points\",\n  \"before\": 6.7,\n  \"after\": 7.9,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 26.87\n}"}
+{"id": "Alaska-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 10.4,\n  \"after\": 11.0,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.6\n}"}
+{"id": "North Carolina-count", "output": "{\"kind\": \"relative\", \"before\": 9.2, \"after\": 8.6, \"early_n\": null, \"late_n\": null, \"op\": \"<\", \"value\": -0.6}"}
+{"id": "Indiana-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 6.9,\n  \"after\": 7.5,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.9\n}"}
+{"id": "Illinois-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.2,\n  \"after\": 6.9,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.7\n}"}
+{"id": "Wisconsin-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 4.9,\n  \"after\": 5.3,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.2\n}"}
+{"id": "California-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.4,\n  \"after\": 5.9,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \"<\",\n  \"value\": -0.5\n}"}
+{"id": "Texas-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 16.4,\n  \"after\": 16.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.3\n}"}
+{"id": "New Mexico-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 9.1,\n  \"after\": 10.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 16.48\n}"}
+{"id": "Florida-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 10.7,\n  \"after\": 10.9,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \"<\",\n  \"value\": 0.2\n}"}
+{"id": "Louisiana-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.9,\n  \"after\": 7.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.8\n}"}
+{"id": "Rhode Island-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 4.5,\n  \"after\": 4.6,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.1\n}"}
+{"id": "Georgia-count", "output": "{\"kind\": \"relative\", \"before\": 11.4, \"after\": 12.0, \"early_n\": null, \"late_n\": null, \"op\": \">\", \"value\": 0.6}"}
+{"id": "Virginia-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 6.4,\n  \"after\": 6.9,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.75\n}"}
+{"id": "Colorado-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.7,\n  \"after\": 7.9,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 1.2\n}"}
+{"id": "Tennessee-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 9.3,\n  \"after\": 9.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.6\n}"}
+{"id": "Wisconsin-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 4.9,\n  \"after\": 5.3,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.4\n}"}
+{"id": "Alaska-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 10.4,\n  \"after\": 11.0,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 8.65\n}"}
+{"id": "North Dakota-points", "output": "{\n  \"kind\": \"points\",\n  \"before\": 4.5,\n  \"after\": 6.1,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 2.4\n}"}
+{"id": "Delaware-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 6.5,\n  \"after\": 6.9,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 0.4\n}"}
+{"id": "New York-count", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 4.8,\n  \"after\": 5.0,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">=\",\n  \"value\": 0.2\n}"}
+{"id": "Ohio-relative", "output": "{\n  \"kind\": \"points\",\n  \"before\": 6.1,\n  \"after\": 6.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 14.75\n}"}
+{"id": "Arizona-relative", "output": "{\n  \"kind\": \"points\",\n  \"before\": 9.9,\n  \"after\": 10.3,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 2.02\n}"}
+{"id": "Wisconsin-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 4.9,\n  \"after\": 5.3,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 12.24\n}"}
+{"id": "Texas-relative", "output": "{\n  \"kind\": \"relative\",\n  \"before\": 16.4,\n  \"after\": 16.7,\n  \"early_n\": null,\n  \"late_n\": null,\n  \"op\": \">\",\n  \"value\": 2.74\n}"}
