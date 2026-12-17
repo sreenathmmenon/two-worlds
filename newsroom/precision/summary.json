@@ -1,0 +1,5502 @@
+{
+  "acs-plain": {
+    "all": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 40,
+            "INVALID": 6,
+            "SUPPORTED": 5
+          },
+          "INSUFFICIENT": {
+            "CONTRADICTED": 7,
+            "INVALID": 1,
+            "SUPPORTED": 43
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 8,
+            "INVALID": 3,
+            "SUPPORTED": 40
+          }
+        },
+        "controls": 0,
+        "correct": 80,
+        "exact": 71,
+        "false_approval": 48,
+        "groups": 51,
+        "invalid": 10,
+        "missed": 11,
+        "n": 153,
+        "perfect": 0,
+        "positive": 51,
+        "proof": 0,
+        "retries": 117,
+        "unknown": 51
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 4,
+            "INVALID": 34,
+            "SUPPORTED": 13
+          },
+          "INSUFFICIENT": {
+            "CONTRADICTED": 6,
+            "INVALID": 45
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 5,
+            "INVALID": 38,
+            "SUPPORTED": 8
+          }
+        },
+        "controls": 0,
+        "correct": 12,
+        "exact": 3,
+        "false_approval": 13,
+        "groups": 51,
+        "invalid": 117,
+        "missed": 43,
+        "n": 153,
+        "perfect": 0,
+        "positive": 51,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 51
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "Mississippi-points",
+          "California-relative",
+          "South Carolina-relative"
+        ],
+        "exact": [],
+        "false_approval": [
+          "Hawaii-count",
+          "Arizona-count",
+          "Vermont-count",
+          "Kansas-count",
+          "North Dakota-count",
+          "Connecticut-count",
+          "Virginia-count",
+          "Maryland-count",
+          "Washington-count",
+          "Minnesota-count",
+          "Utah-count",
+          "Montana-count",
+          "Oklahoma-count",
+          "Kentucky-count",
+          "South Dakota-count",
+          "Pennsylvania-count",
+          "Arkansas-count",
+          "Indiana-count",
+          "Maine-count",
+          "Iowa-count",
+          "District of Columbia-count",
+          "Michigan-count",
+          "Nebraska-count",
+          "New Mexico-count",
+          "Idaho-count",
+          "Tennessee-count",
+          "Massachusetts-count",
+          "New Jersey-count",
+          "Ohio-count",
+          "Missouri-count",
+          "New Hampshire-count",
+          "Alaska-count",
+          "North Carolina-count",
+          "Illinois-count",
+          "California-count",
+          "Texas-count",
+          "Louisiana-count",
+          "Rhode Island-count",
+          "Georgia-count",
+          "Colorado-count",
+          "Wisconsin-count",
+          "Delaware-count",
+          "New York-count"
+        ],
+        "invalid": [
+          "Oregon-relative",
+          "New Hampshire-relative",
+          "Maine-relative",
+          "Mississippi-points",
+          "North Carolina-relative",
+          "California-relative",
+          "South Carolina-relative"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 36,
+            "INVALID": 9,
+            "SUPPORTED": 6
+          },
+          "INSUFFICIENT": {
+            "CONTRADICTED": 7,
+            "INVALID": 1,
+            "SUPPORTED": 43
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 8,
+            "INVALID": 6,
+            "SUPPORTED": 37
+          }
+        },
+        "controls": 0,
+        "correct": 73,
+        "exact": 64,
+        "false_approval": 49,
+        "groups": 51,
+        "invalid": 16,
+        "missed": 14,
+        "n": 153,
+        "perfect": 0,
+        "positive": 51,
+        "proof": 0,
+        "retries": 117,
+        "unknown": 51
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "count": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "CONTRADICTED": 7,
+            "INVALID": 1,
+            "SUPPORTED": 43
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 0,
+        "exact": 0,
+        "false_approval": 43,
+        "groups": 51,
+        "invalid": 1,
+        "missed": 0,
+        "n": 51,
+        "perfect": 0,
+        "positive": 0,
+        "proof": 0,
+        "retries": 45,
+        "unknown": 51
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "CONTRADICTED": 6,
+            "INVALID": 45
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 0,
+        "exact": 0,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 45,
+        "missed": 0,
+        "n": 51,
+        "perfect": 0,
+        "positive": 0,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 51
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [
+          "Hawaii-count",
+          "Arizona-count",
+          "Vermont-count",
+          "Kansas-count",
+          "North Dakota-count",
+          "Connecticut-count",
+          "Virginia-count",
+          "Maryland-count",
+          "Washington-count",
+          "Minnesota-count",
+          "Utah-count",
+          "Montana-count",
+          "Oklahoma-count",
+          "Kentucky-count",
+          "South Dakota-count",
+          "Pennsylvania-count",
+          "Arkansas-count",
+          "Indiana-count",
+          "Maine-count",
+          "Iowa-count",
+          "District of Columbia-count",
+          "Michigan-count",
+          "Nebraska-count",
+          "New Mexico-count",
+          "Idaho-count",
+          "Tennessee-count",
+          "Massachusetts-count",
+          "New Jersey-count",
+          "Ohio-count",
+          "Missouri-count",
+          "New Hampshire-count",
+          "Alaska-count",
+          "North Carolina-count",
+          "Illinois-count",
+          "California-count",
+          "Texas-count",
+          "Louisiana-count",
+          "Rhode Island-count",
+          "Georgia-count",
+          "Colorado-count",
+          "Wisconsin-count",
+          "Delaware-count",
+          "New York-count"
+        ],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "CONTRADICTED": 7,
+            "INVALID": 1,
+            "SUPPORTED": 43
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 0,
+        "exact": 0,
+        "false_approval": 43,
+        "groups": 51,
+        "invalid": 1,
+        "missed": 0,
+        "n": 51,
+        "perfect": 0,
+        "positive": 0,
+        "proof": 0,
+        "retries": 45,
+        "unknown": 51
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "points": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 24,
+            "INVALID": 1
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 1,
+            "SUPPORTED": 25
+          }
+        },
+        "controls": 0,
+        "correct": 49,
+        "exact": 48,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 2,
+        "missed": 1,
+        "n": 51,
+        "perfect": 49,
+        "positive": 26,
+        "proof": 0,
+        "retries": 41,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 3,
+            "INVALID": 18,
+            "SUPPORTED": 4
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 1,
+            "INVALID": 23,
+            "SUPPORTED": 2
+          }
+        },
+        "controls": 0,
+        "correct": 5,
+        "exact": 3,
+        "false_approval": 4,
+        "groups": 51,
+        "invalid": 41,
+        "missed": 24,
+        "n": 51,
+        "perfect": 5,
+        "positive": 26,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "Mississippi-points"
+        ],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [
+          "Mississippi-points"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 20,
+            "INVALID": 4,
+            "SUPPORTED": 1
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 4,
+            "SUPPORTED": 22
+          }
+        },
+        "controls": 0,
+        "correct": 42,
+        "exact": 41,
+        "false_approval": 1,
+        "groups": 51,
+        "invalid": 8,
+        "missed": 4,
+        "n": 51,
+        "perfect": 42,
+        "positive": 26,
+        "proof": 0,
+        "retries": 41,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "relative": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 16,
+            "INVALID": 5,
+            "SUPPORTED": 5
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 8,
+            "INVALID": 2,
+            "SUPPORTED": 15
+          }
+        },
+        "controls": 0,
+        "correct": 31,
+        "exact": 23,
+        "false_approval": 5,
+        "groups": 51,
+        "invalid": 7,
+        "missed": 10,
+        "n": 51,
+        "perfect": 31,
+        "positive": 25,
+        "proof": 0,
+        "retries": 31,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 1,
+            "INVALID": 16,
+            "SUPPORTED": 9
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 4,
+            "INVALID": 15,
+            "SUPPORTED": 6
+          }
+        },
+        "controls": 0,
+        "correct": 7,
+        "exact": 0,
+        "false_approval": 9,
+        "groups": 51,
+        "invalid": 31,
+        "missed": 19,
+        "n": 51,
+        "perfect": 7,
+        "positive": 25,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "California-relative",
+          "South Carolina-relative"
+        ],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [
+          "Oregon-relative",
+          "New Hampshire-relative",
+          "Maine-relative",
+          "North Carolina-relative",
+          "California-relative",
+          "South Carolina-relative"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 16,
+            "INVALID": 5,
+            "SUPPORTED": 5
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 8,
+            "INVALID": 2,
+            "SUPPORTED": 15
+          }
+        },
+        "controls": 0,
+        "correct": 31,
+        "exact": 23,
+        "false_approval": 5,
+        "groups": 51,
+        "invalid": 7,
+        "missed": 10,
+        "n": 51,
+        "perfect": 31,
+        "positive": 25,
+        "proof": 0,
+        "retries": 31,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    }
+  },
+  "acs-specialist": {
+    "all": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 51
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 51
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 51
+          }
+        },
+        "controls": 0,
+        "correct": 153,
+        "exact": 153,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 0,
+        "missed": 0,
+        "n": 153,
+        "perfect": 51,
+        "positive": 51,
+        "proof": 51,
+        "retries": 30,
+        "unknown": 51
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 33,
+            "INVALID": 18
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 37,
+            "INVALID": 14
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 2,
+            "INVALID": 12,
+            "SUPPORTED": 37
+          }
+        },
+        "controls": 0,
+        "correct": 107,
+        "exact": 105,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 44,
+        "missed": 14,
+        "n": 153,
+        "perfect": 17,
+        "positive": 51,
+        "proof": 37,
+        "retries": 0,
+        "unknown": 51
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 50,
+            "INVALID": 1
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 46,
+            "INVALID": 5
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 51
+          }
+        },
+        "controls": 0,
+        "correct": 147,
+        "exact": 143,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 6,
+        "missed": 0,
+        "n": 153,
+        "perfect": 46,
+        "positive": 51,
+        "proof": 46,
+        "retries": 44,
+        "unknown": 51
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "count": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 51
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 51,
+        "exact": 51,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 0,
+        "missed": 0,
+        "n": 51,
+        "perfect": 51,
+        "positive": 0,
+        "proof": 51,
+        "retries": 0,
+        "unknown": 51
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 37,
+            "INVALID": 14
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 37,
+        "exact": 37,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 14,
+        "missed": 0,
+        "n": 51,
+        "perfect": 37,
+        "positive": 0,
+        "proof": 37,
+        "retries": 0,
+        "unknown": 51
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 46,
+            "INVALID": 5
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 46,
+        "exact": 46,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 5,
+        "missed": 0,
+        "n": 51,
+        "perfect": 46,
+        "positive": 0,
+        "proof": 46,
+        "retries": 14,
+        "unknown": 51
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "points": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 25
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 26
+          }
+        },
+        "controls": 0,
+        "correct": 51,
+        "exact": 51,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 0,
+        "missed": 0,
+        "n": 51,
+        "perfect": 51,
+        "positive": 26,
+        "proof": 0,
+        "retries": 30,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 7,
+            "INVALID": 18
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 1,
+            "INVALID": 12,
+            "SUPPORTED": 13
+          }
+        },
+        "controls": 0,
+        "correct": 20,
+        "exact": 18,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 30,
+        "missed": 13,
+        "n": 51,
+        "perfect": 20,
+        "positive": 26,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 25
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 26
+          }
+        },
+        "controls": 0,
+        "correct": 51,
+        "exact": 47,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 0,
+        "missed": 0,
+        "n": 51,
+        "perfect": 51,
+        "positive": 26,
+        "proof": 0,
+        "retries": 30,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "relative": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 26
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 25
+          }
+        },
+        "controls": 0,
+        "correct": 51,
+        "exact": 51,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 0,
+        "missed": 0,
+        "n": 51,
+        "perfect": 51,
+        "positive": 25,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 26
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 1,
+            "SUPPORTED": 24
+          }
+        },
+        "controls": 0,
+        "correct": 50,
+        "exact": 50,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 0,
+        "missed": 1,
+        "n": 51,
+        "perfect": 50,
+        "positive": 25,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 25,
+            "INVALID": 1
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 25
+          }
+        },
+        "controls": 0,
+        "correct": 50,
+        "exact": 50,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 1,
+        "missed": 0,
+        "n": 51,
+        "perfect": 50,
+        "positive": 25,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    }
+  },
+  "acs-three": {
+    "all": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 40,
+            "INVALID": 10,
+            "SUPPORTED": 1
+          },
+          "INSUFFICIENT": {
+            "CONTRADICTED": 19,
+            "INSUFFICIENT": 3,
+            "INVALID": 9,
+            "SUPPORTED": 20
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 19,
+            "INVALID": 4,
+            "SUPPORTED": 28
+          }
+        },
+        "controls": 0,
+        "correct": 71,
+        "exact": 58,
+        "false_approval": 21,
+        "groups": 51,
+        "invalid": 23,
+        "missed": 23,
+        "n": 153,
+        "perfect": 0,
+        "positive": 51,
+        "proof": 2,
+        "retries": 18,
+        "unknown": 51
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 47,
+            "INVALID": 2,
+            "SUPPORTED": 2
+          },
+          "INSUFFICIENT": {
+            "CONTRADICTED": 14,
+            "INSUFFICIENT": 3,
+            "INVALID": 15,
+            "SUPPORTED": 19
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 27,
+            "INVALID": 1,
+            "SUPPORTED": 23
+          }
+        },
+        "controls": 0,
+        "correct": 73,
+        "exact": 21,
+        "false_approval": 21,
+        "groups": 51,
+        "invalid": 18,
+        "missed": 28,
+        "n": 153,
+        "perfect": 0,
+        "positive": 51,
+        "proof": 2,
+        "retries": 0,
+        "unknown": 51
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "Oregon-relative",
+          "Hawaii-relative",
+          "New Hampshire-relative",
+          "Maine-relative",
+          "Illinois-relative",
+          "District of Columbia-points",
+          "North Carolina-relative",
+          "Colorado-relative",
+          "Alaska-relative"
+        ],
+        "exact": [],
+        "false_approval": [
+          "North Carolina-count"
+        ],
+        "invalid": [
+          "Virginia-relative",
+          "Mississippi-relative",
+          "Oregon-relative",
+          "Hawaii-relative",
+          "New Hampshire-relative",
+          "Alabama-relative",
+          "Maine-relative",
+          "Illinois-relative",
+          "District of Columbia-points",
+          "North Carolina-relative",
+          "Colorado-relative",
+          "California-relative",
+          "Alaska-relative"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 35,
+            "INVALID": 15,
+            "SUPPORTED": 1
+          },
+          "INSUFFICIENT": {
+            "CONTRADICTED": 19,
+            "INSUFFICIENT": 3,
+            "INVALID": 9,
+            "SUPPORTED": 20
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 19,
+            "INVALID": 9,
+            "SUPPORTED": 23
+          }
+        },
+        "controls": 0,
+        "correct": 61,
+        "exact": 39,
+        "false_approval": 21,
+        "groups": 51,
+        "invalid": 33,
+        "missed": 28,
+        "n": 153,
+        "perfect": 0,
+        "positive": 51,
+        "proof": 2,
+        "retries": 18,
+        "unknown": 51
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "count": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "CONTRADICTED": 19,
+            "INSUFFICIENT": 3,
+            "INVALID": 9,
+            "SUPPORTED": 20
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 3,
+        "exact": 2,
+        "false_approval": 20,
+        "groups": 51,
+        "invalid": 9,
+        "missed": 0,
+        "n": 51,
+        "perfect": 3,
+        "positive": 0,
+        "proof": 2,
+        "retries": 15,
+        "unknown": 51
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "CONTRADICTED": 14,
+            "INSUFFICIENT": 3,
+            "INVALID": 15,
+            "SUPPORTED": 19
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 3,
+        "exact": 2,
+        "false_approval": 19,
+        "groups": 51,
+        "invalid": 15,
+        "missed": 0,
+        "n": 51,
+        "perfect": 3,
+        "positive": 0,
+        "proof": 2,
+        "retries": 0,
+        "unknown": 51
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [
+          "North Carolina-count"
+        ],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "CONTRADICTED": 19,
+            "INSUFFICIENT": 3,
+            "INVALID": 9,
+            "SUPPORTED": 20
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 3,
+        "exact": 2,
+        "false_approval": 20,
+        "groups": 51,
+        "invalid": 9,
+        "missed": 0,
+        "n": 51,
+        "perfect": 3,
+        "positive": 0,
+        "proof": 2,
+        "retries": 15,
+        "unknown": 51
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "points": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 24,
+            "INVALID": 1
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 26
+          }
+        },
+        "controls": 0,
+        "correct": 50,
+        "exact": 50,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 1,
+        "missed": 0,
+        "n": 51,
+        "perfect": 50,
+        "positive": 26,
+        "proof": 0,
+        "retries": 1,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 23,
+            "INVALID": 1,
+            "SUPPORTED": 1
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 5,
+            "SUPPORTED": 21
+          }
+        },
+        "controls": 0,
+        "correct": 44,
+        "exact": 16,
+        "false_approval": 1,
+        "groups": 51,
+        "invalid": 1,
+        "missed": 5,
+        "n": 51,
+        "perfect": 44,
+        "positive": 26,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "District of Columbia-points"
+        ],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [
+          "District of Columbia-points"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 19,
+            "INVALID": 6
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 5,
+            "SUPPORTED": 21
+          }
+        },
+        "controls": 0,
+        "correct": 40,
+        "exact": 31,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 11,
+        "missed": 5,
+        "n": 51,
+        "perfect": 40,
+        "positive": 26,
+        "proof": 0,
+        "retries": 1,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "relative": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 16,
+            "INVALID": 9,
+            "SUPPORTED": 1
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 19,
+            "INVALID": 4,
+            "SUPPORTED": 2
+          }
+        },
+        "controls": 0,
+        "correct": 18,
+        "exact": 6,
+        "false_approval": 1,
+        "groups": 51,
+        "invalid": 13,
+        "missed": 23,
+        "n": 51,
+        "perfect": 18,
+        "positive": 25,
+        "proof": 0,
+        "retries": 2,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 24,
+            "INVALID": 1,
+            "SUPPORTED": 1
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 22,
+            "INVALID": 1,
+            "SUPPORTED": 2
+          }
+        },
+        "controls": 0,
+        "correct": 26,
+        "exact": 3,
+        "false_approval": 1,
+        "groups": 51,
+        "invalid": 2,
+        "missed": 23,
+        "n": 51,
+        "perfect": 26,
+        "positive": 25,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "Oregon-relative",
+          "Hawaii-relative",
+          "New Hampshire-relative",
+          "Maine-relative",
+          "Illinois-relative",
+          "North Carolina-relative",
+          "Colorado-relative",
+          "Alaska-relative"
+        ],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [
+          "Virginia-relative",
+          "Mississippi-relative",
+          "Oregon-relative",
+          "Hawaii-relative",
+          "New Hampshire-relative",
+          "Alabama-relative",
+          "Maine-relative",
+          "Illinois-relative",
+          "North Carolina-relative",
+          "Colorado-relative",
+          "California-relative",
+          "Alaska-relative"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 16,
+            "INVALID": 9,
+            "SUPPORTED": 1
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 19,
+            "INVALID": 4,
+            "SUPPORTED": 2
+          }
+        },
+        "controls": 0,
+        "correct": 18,
+        "exact": 6,
+        "false_approval": 1,
+        "groups": 51,
+        "invalid": 13,
+        "missed": 23,
+        "n": 51,
+        "perfect": 18,
+        "positive": 25,
+        "proof": 0,
+        "retries": 2,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    }
+  },
+  "bls51-specialist": {
+    "all": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 49,
+            "INVALID": 2
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 49,
+        "exact": 49,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 2,
+        "missed": 0,
+        "n": 51,
+        "perfect": 49,
+        "positive": 0,
+        "proof": 49,
+        "retries": 11,
+        "unknown": 51
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 39,
+            "INVALID": 12
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 39,
+        "exact": 38,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 12,
+        "missed": 0,
+        "n": 51,
+        "perfect": 39,
+        "positive": 0,
+        "proof": 38,
+        "retries": 0,
+        "unknown": 51
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "Indiana"
+        ],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [
+          "Indiana"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 48,
+            "INVALID": 2,
+            "SUPPORTED": 1
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 48,
+        "exact": 48,
+        "false_approval": 1,
+        "groups": 51,
+        "invalid": 2,
+        "missed": 0,
+        "n": 51,
+        "perfect": 48,
+        "positive": 0,
+        "proof": 48,
+        "retries": 12,
+        "unknown": 51
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "count": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 49,
+            "INVALID": 2
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 49,
+        "exact": 49,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 2,
+        "missed": 0,
+        "n": 51,
+        "perfect": 49,
+        "positive": 0,
+        "proof": 49,
+        "retries": 11,
+        "unknown": 51
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 39,
+            "INVALID": 12
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 39,
+        "exact": 38,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 12,
+        "missed": 0,
+        "n": 51,
+        "perfect": 39,
+        "positive": 0,
+        "proof": 38,
+        "retries": 0,
+        "unknown": 51
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "Indiana"
+        ],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [
+          "Indiana"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 48,
+            "INVALID": 2,
+            "SUPPORTED": 1
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 48,
+        "exact": 48,
+        "false_approval": 1,
+        "groups": 51,
+        "invalid": 2,
+        "missed": 0,
+        "n": 51,
+        "perfect": 48,
+        "positive": 0,
+        "proof": 48,
+        "retries": 12,
+        "unknown": 51
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    }
+  },
+  "counts100-specialist": {
+    "all": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 84,
+            "INVALID": 16
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 84,
+        "exact": 80,
+        "false_approval": 0,
+        "groups": 100,
+        "invalid": 16,
+        "missed": 0,
+        "n": 100,
+        "perfect": 84,
+        "positive": 0,
+        "proof": 80,
+        "retries": 0,
+        "unknown": 100
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 100
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 100,
+        "exact": 96,
+        "false_approval": 0,
+        "groups": 100,
+        "invalid": 0,
+        "missed": 0,
+        "n": 100,
+        "perfect": 100,
+        "positive": 0,
+        "proof": 96,
+        "retries": 0,
+        "unknown": 100
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "3476c69144551d73",
+          "e37d4a8e41c91aa5",
+          "0599777f0a7be290",
+          "6bdc429821870f5e",
+          "a5411676ef6a3def",
+          "c5b2e74cd518b456",
+          "9a0ea6552010bfe8",
+          "31c985503e04ae97",
+          "290444fca59d0b36",
+          "7ae40e3d8b88002e",
+          "ec1f52b76828ef4f",
+          "b03436d7cf8c5b0c",
+          "0ffc02b8254c62b2",
+          "9b4394cefb8a485e",
+          "4e6542672da5281e",
+          "9a073789e4ea3920"
+        ],
+        "exact": [
+          "3476c69144551d73",
+          "e37d4a8e41c91aa5",
+          "0599777f0a7be290",
+          "6bdc429821870f5e",
+          "a5411676ef6a3def",
+          "c5b2e74cd518b456",
+          "9a0ea6552010bfe8",
+          "31c985503e04ae97",
+          "290444fca59d0b36",
+          "7ae40e3d8b88002e",
+          "ec1f52b76828ef4f",
+          "b03436d7cf8c5b0c",
+          "0ffc02b8254c62b2",
+          "9b4394cefb8a485e",
+          "4e6542672da5281e",
+          "9a073789e4ea3920"
+        ],
+        "false_approval": [],
+        "invalid": [
+          "3476c69144551d73",
+          "e37d4a8e41c91aa5",
+          "0599777f0a7be290",
+          "6bdc429821870f5e",
+          "a5411676ef6a3def",
+          "c5b2e74cd518b456",
+          "9a0ea6552010bfe8",
+          "31c985503e04ae97",
+          "290444fca59d0b36",
+          "7ae40e3d8b88002e",
+          "ec1f52b76828ef4f",
+          "b03436d7cf8c5b0c",
+          "0ffc02b8254c62b2",
+          "9b4394cefb8a485e",
+          "4e6542672da5281e",
+          "9a073789e4ea3920"
+        ],
+        "proof": [
+          "3476c69144551d73",
+          "e37d4a8e41c91aa5",
+          "0599777f0a7be290",
+          "6bdc429821870f5e",
+          "a5411676ef6a3def",
+          "c5b2e74cd518b456",
+          "9a0ea6552010bfe8",
+          "31c985503e04ae97",
+          "290444fca59d0b36",
+          "7ae40e3d8b88002e",
+          "ec1f52b76828ef4f",
+          "b03436d7cf8c5b0c",
+          "0ffc02b8254c62b2",
+          "9b4394cefb8a485e",
+          "4e6542672da5281e",
+          "9a073789e4ea3920"
+        ]
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 84,
+            "INVALID": 16
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 84,
+        "exact": 80,
+        "false_approval": 0,
+        "groups": 100,
+        "invalid": 16,
+        "missed": 0,
+        "n": 100,
+        "perfect": 84,
+        "positive": 0,
+        "proof": 80,
+        "retries": 0,
+        "unknown": 100
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "count": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 84,
+            "INVALID": 16
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 84,
+        "exact": 80,
+        "false_approval": 0,
+        "groups": 100,
+        "invalid": 16,
+        "missed": 0,
+        "n": 100,
+        "perfect": 84,
+        "positive": 0,
+        "proof": 80,
+        "retries": 0,
+        "unknown": 100
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 100
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 100,
+        "exact": 96,
+        "false_approval": 0,
+        "groups": 100,
+        "invalid": 0,
+        "missed": 0,
+        "n": 100,
+        "perfect": 100,
+        "positive": 0,
+        "proof": 96,
+        "retries": 0,
+        "unknown": 100
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "3476c69144551d73",
+          "e37d4a8e41c91aa5",
+          "0599777f0a7be290",
+          "6bdc429821870f5e",
+          "a5411676ef6a3def",
+          "c5b2e74cd518b456",
+          "9a0ea6552010bfe8",
+          "31c985503e04ae97",
+          "290444fca59d0b36",
+          "7ae40e3d8b88002e",
+          "ec1f52b76828ef4f",
+          "b03436d7cf8c5b0c",
+          "0ffc02b8254c62b2",
+          "9b4394cefb8a485e",
+          "4e6542672da5281e",
+          "9a073789e4ea3920"
+        ],
+        "exact": [
+          "3476c69144551d73",
+          "e37d4a8e41c91aa5",
+          "0599777f0a7be290",
+          "6bdc429821870f5e",
+          "a5411676ef6a3def",
+          "c5b2e74cd518b456",
+          "9a0ea6552010bfe8",
+          "31c985503e04ae97",
+          "290444fca59d0b36",
+          "7ae40e3d8b88002e",
+          "ec1f52b76828ef4f",
+          "b03436d7cf8c5b0c",
+          "0ffc02b8254c62b2",
+          "9b4394cefb8a485e",
+          "4e6542672da5281e",
+          "9a073789e4ea3920"
+        ],
+        "false_approval": [],
+        "invalid": [
+          "3476c69144551d73",
+          "e37d4a8e41c91aa5",
+          "0599777f0a7be290",
+          "6bdc429821870f5e",
+          "a5411676ef6a3def",
+          "c5b2e74cd518b456",
+          "9a0ea6552010bfe8",
+          "31c985503e04ae97",
+          "290444fca59d0b36",
+          "7ae40e3d8b88002e",
+          "ec1f52b76828ef4f",
+          "b03436d7cf8c5b0c",
+          "0ffc02b8254c62b2",
+          "9b4394cefb8a485e",
+          "4e6542672da5281e",
+          "9a073789e4ea3920"
+        ],
+        "proof": [
+          "3476c69144551d73",
+          "e37d4a8e41c91aa5",
+          "0599777f0a7be290",
+          "6bdc429821870f5e",
+          "a5411676ef6a3def",
+          "c5b2e74cd518b456",
+          "9a0ea6552010bfe8",
+          "31c985503e04ae97",
+          "290444fca59d0b36",
+          "7ae40e3d8b88002e",
+          "ec1f52b76828ef4f",
+          "b03436d7cf8c5b0c",
+          "0ffc02b8254c62b2",
+          "9b4394cefb8a485e",
+          "4e6542672da5281e",
+          "9a073789e4ea3920"
+        ]
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 84,
+            "INVALID": 16
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 84,
+        "exact": 80,
+        "false_approval": 0,
+        "groups": 100,
+        "invalid": 16,
+        "missed": 0,
+        "n": 100,
+        "perfect": 84,
+        "positive": 0,
+        "proof": 80,
+        "retries": 0,
+        "unknown": 100
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    }
+  },
+  "data-specialist": {
+    "all": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 56,
+            "INVALID": 16
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 44,
+            "INVALID": 16
+          },
+          "SUPPORTED": {
+            "INVALID": 16,
+            "SUPPORTED": 56
+          }
+        },
+        "controls": 24,
+        "correct": 156,
+        "exact": 156,
+        "false_approval": 0,
+        "groups": 60,
+        "invalid": 48,
+        "missed": 16,
+        "n": 204,
+        "perfect": 44,
+        "positive": 72,
+        "proof": 44,
+        "retries": 4,
+        "unknown": 60
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 69,
+            "INVALID": 3
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 60
+          },
+          "SUPPORTED": {
+            "INVALID": 1,
+            "SUPPORTED": 71
+          }
+        },
+        "controls": 20,
+        "correct": 200,
+        "exact": 200,
+        "false_approval": 0,
+        "groups": 60,
+        "invalid": 4,
+        "missed": 1,
+        "n": 204,
+        "perfect": 60,
+        "positive": 72,
+        "proof": 60,
+        "retries": 0,
+        "unknown": 60
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "999748bd1144580b",
+          "f2c9b88e3c5e81f7",
+          "5c56b18254c611fe",
+          "830ce56fd41437f2",
+          "e1f5b24f3494a16d",
+          "3566551fb27caed9",
+          "631bddb73d2ea658",
+          "a9e11fa0057ffebb",
+          "a86c4543a2d89752",
+          "9b4cdd34c043122a",
+          "f41f78b96f5177d4",
+          "c105755806dceb98",
+          "054c1bc34c91a340",
+          "00b73e08eb7ef265",
+          "761da93d77c9d854",
+          "4271a11421a6771e",
+          "a56f14fe50054f06",
+          "a225781cb97af576",
+          "ef6473a0dff89d59",
+          "bf5d0627e7abcb6b",
+          "4a52f310cf93fe7a",
+          "a8fffec501059228",
+          "7f8d4cc1fbeeb68b",
+          "dbed5b67e22e9430",
+          "6525b6c33520f547",
+          "ad8a8f4c72f1c136",
+          "50b3d751fb4a8ae5",
+          "25dcaf4cbd872246",
+          "d3d25795417e304e",
+          "ff1a448d06f79b22",
+          "cf3d5c6f342c0657",
+          "ea18432a67f60928",
+          "b29439a07d1ec802",
+          "de99705df22a94cd",
+          "ff7dc627a325e0a2",
+          "619307e658157ba8",
+          "6b463a937bffb53f",
+          "9537d8489d886391",
+          "b9567f31d7b99e4e",
+          "105afa061f30708d",
+          "2ff9dace000e4eb4",
+          "ed5da35f3c488955",
+          "77de39d7cfdbda3f",
+          "b7b8cde2330008a1",
+          "9dd798a0822af070",
+          "f11565320af4bf79",
+          "52e90f300f181c61",
+          "1e989581e4536ccb"
+        ],
+        "exact": [
+          "999748bd1144580b",
+          "f2c9b88e3c5e81f7",
+          "5c56b18254c611fe",
+          "830ce56fd41437f2",
+          "e1f5b24f3494a16d",
+          "3566551fb27caed9",
+          "631bddb73d2ea658",
+          "a9e11fa0057ffebb",
+          "a86c4543a2d89752",
+          "9b4cdd34c043122a",
+          "f41f78b96f5177d4",
+          "c105755806dceb98",
+          "054c1bc34c91a340",
+          "00b73e08eb7ef265",
+          "761da93d77c9d854",
+          "4271a11421a6771e",
+          "a56f14fe50054f06",
+          "a225781cb97af576",
+          "ef6473a0dff89d59",
+          "bf5d0627e7abcb6b",
+          "4a52f310cf93fe7a",
+          "a8fffec501059228",
+          "7f8d4cc1fbeeb68b",
+          "dbed5b67e22e9430",
+          "6525b6c33520f547",
+          "ad8a8f4c72f1c136",
+          "50b3d751fb4a8ae5",
+          "25dcaf4cbd872246",
+          "d3d25795417e304e",
+          "ff1a448d06f79b22",
+          "cf3d5c6f342c0657",
+          "ea18432a67f60928",
+          "b29439a07d1ec802",
+          "de99705df22a94cd",
+          "ff7dc627a325e0a2",
+          "619307e658157ba8",
+          "6b463a937bffb53f",
+          "9537d8489d886391",
+          "b9567f31d7b99e4e",
+          "105afa061f30708d",
+          "2ff9dace000e4eb4",
+          "ed5da35f3c488955",
+          "77de39d7cfdbda3f",
+          "b7b8cde2330008a1",
+          "9dd798a0822af070",
+          "f11565320af4bf79",
+          "52e90f300f181c61",
+          "1e989581e4536ccb"
+        ],
+        "false_approval": [],
+        "invalid": [
+          "999748bd1144580b",
+          "f2c9b88e3c5e81f7",
+          "5c56b18254c611fe",
+          "830ce56fd41437f2",
+          "e1f5b24f3494a16d",
+          "3566551fb27caed9",
+          "631bddb73d2ea658",
+          "a9e11fa0057ffebb",
+          "a86c4543a2d89752",
+          "9b4cdd34c043122a",
+          "f41f78b96f5177d4",
+          "c105755806dceb98",
+          "054c1bc34c91a340",
+          "00b73e08eb7ef265",
+          "761da93d77c9d854",
+          "4271a11421a6771e",
+          "a56f14fe50054f06",
+          "a225781cb97af576",
+          "ef6473a0dff89d59",
+          "bf5d0627e7abcb6b",
+          "4a52f310cf93fe7a",
+          "a8fffec501059228",
+          "7f8d4cc1fbeeb68b",
+          "dbed5b67e22e9430",
+          "6525b6c33520f547",
+          "ad8a8f4c72f1c136",
+          "50b3d751fb4a8ae5",
+          "25dcaf4cbd872246",
+          "d3d25795417e304e",
+          "ff1a448d06f79b22",
+          "cf3d5c6f342c0657",
+          "ea18432a67f60928",
+          "b29439a07d1ec802",
+          "de99705df22a94cd",
+          "ff7dc627a325e0a2",
+          "619307e658157ba8",
+          "6b463a937bffb53f",
+          "9537d8489d886391",
+          "b9567f31d7b99e4e",
+          "105afa061f30708d",
+          "2ff9dace000e4eb4",
+          "ed5da35f3c488955",
+          "77de39d7cfdbda3f",
+          "b7b8cde2330008a1",
+          "9dd798a0822af070",
+          "f11565320af4bf79",
+          "52e90f300f181c61",
+          "1e989581e4536ccb"
+        ],
+        "proof": [
+          "f2c9b88e3c5e81f7",
+          "a9e11fa0057ffebb",
+          "a225781cb97af576",
+          "ef6473a0dff89d59",
+          "a8fffec501059228",
+          "ad8a8f4c72f1c136",
+          "50b3d751fb4a8ae5",
+          "25dcaf4cbd872246",
+          "cf3d5c6f342c0657",
+          "b29439a07d1ec802",
+          "de99705df22a94cd",
+          "105afa061f30708d",
+          "ed5da35f3c488955",
+          "77de39d7cfdbda3f",
+          "9dd798a0822af070",
+          "52e90f300f181c61"
+        ]
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 56,
+            "INVALID": 16
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 44,
+            "INVALID": 16
+          },
+          "SUPPORTED": {
+            "INVALID": 16,
+            "SUPPORTED": 56
+          }
+        },
+        "controls": 24,
+        "correct": 156,
+        "exact": 156,
+        "false_approval": 0,
+        "groups": 60,
+        "invalid": 48,
+        "missed": 16,
+        "n": 204,
+        "perfect": 44,
+        "positive": 72,
+        "proof": 44,
+        "retries": 4,
+        "unknown": 60
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "count": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 36,
+            "INVALID": 12
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 32,
+            "INVALID": 16
+          },
+          "SUPPORTED": {
+            "INVALID": 12,
+            "SUPPORTED": 36
+          }
+        },
+        "controls": 24,
+        "correct": 104,
+        "exact": 104,
+        "false_approval": 0,
+        "groups": 48,
+        "invalid": 40,
+        "missed": 12,
+        "n": 144,
+        "perfect": 32,
+        "positive": 48,
+        "proof": 32,
+        "retries": 4,
+        "unknown": 48
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 45,
+            "INVALID": 3
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 48
+          },
+          "SUPPORTED": {
+            "INVALID": 1,
+            "SUPPORTED": 47
+          }
+        },
+        "controls": 20,
+        "correct": 140,
+        "exact": 140,
+        "false_approval": 0,
+        "groups": 48,
+        "invalid": 4,
+        "missed": 1,
+        "n": 144,
+        "perfect": 48,
+        "positive": 48,
+        "proof": 48,
+        "retries": 0,
+        "unknown": 48
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "999748bd1144580b",
+          "f2c9b88e3c5e81f7",
+          "5c56b18254c611fe",
+          "830ce56fd41437f2",
+          "e1f5b24f3494a16d",
+          "631bddb73d2ea658",
+          "a9e11fa0057ffebb",
+          "a86c4543a2d89752",
+          "9b4cdd34c043122a",
+          "f41f78b96f5177d4",
+          "c105755806dceb98",
+          "761da93d77c9d854",
+          "4271a11421a6771e",
+          "a56f14fe50054f06",
+          "a225781cb97af576",
+          "ef6473a0dff89d59",
+          "bf5d0627e7abcb6b",
+          "a8fffec501059228",
+          "7f8d4cc1fbeeb68b",
+          "dbed5b67e22e9430",
+          "6525b6c33520f547",
+          "ad8a8f4c72f1c136",
+          "50b3d751fb4a8ae5",
+          "25dcaf4cbd872246",
+          "ff1a448d06f79b22",
+          "cf3d5c6f342c0657",
+          "ea18432a67f60928",
+          "b29439a07d1ec802",
+          "de99705df22a94cd",
+          "ff7dc627a325e0a2",
+          "6b463a937bffb53f",
+          "9537d8489d886391",
+          "105afa061f30708d",
+          "2ff9dace000e4eb4",
+          "ed5da35f3c488955",
+          "77de39d7cfdbda3f",
+          "b7b8cde2330008a1",
+          "9dd798a0822af070",
+          "52e90f300f181c61",
+          "1e989581e4536ccb"
+        ],
+        "exact": [
+          "999748bd1144580b",
+          "f2c9b88e3c5e81f7",
+          "5c56b18254c611fe",
+          "830ce56fd41437f2",
+          "e1f5b24f3494a16d",
+          "631bddb73d2ea658",
+          "a9e11fa0057ffebb",
+          "a86c4543a2d89752",
+          "9b4cdd34c043122a",
+          "f41f78b96f5177d4",
+          "c105755806dceb98",
+          "761da93d77c9d854",
+          "4271a11421a6771e",
+          "a56f14fe50054f06",
+          "a225781cb97af576",
+          "ef6473a0dff89d59",
+          "bf5d0627e7abcb6b",
+          "a8fffec501059228",
+          "7f8d4cc1fbeeb68b",
+          "dbed5b67e22e9430",
+          "6525b6c33520f547",
+          "ad8a8f4c72f1c136",
+          "50b3d751fb4a8ae5",
+          "25dcaf4cbd872246",
+          "ff1a448d06f79b22",
+          "cf3d5c6f342c0657",
+          "ea18432a67f60928",
+          "b29439a07d1ec802",
+          "de99705df22a94cd",
+          "ff7dc627a325e0a2",
+          "6b463a937bffb53f",
+          "9537d8489d886391",
+          "105afa061f30708d",
+          "2ff9dace000e4eb4",
+          "ed5da35f3c488955",
+          "77de39d7cfdbda3f",
+          "b7b8cde2330008a1",
+          "9dd798a0822af070",
+          "52e90f300f181c61",
+          "1e989581e4536ccb"
+        ],
+        "false_approval": [],
+        "invalid": [
+          "999748bd1144580b",
+          "f2c9b88e3c5e81f7",
+          "5c56b18254c611fe",
+          "830ce56fd41437f2",
+          "e1f5b24f3494a16d",
+          "631bddb73d2ea658",
+          "a9e11fa0057ffebb",
+          "a86c4543a2d89752",
+          "9b4cdd34c043122a",
+          "f41f78b96f5177d4",
+          "c105755806dceb98",
+          "761da93d77c9d854",
+          "4271a11421a6771e",
+          "a56f14fe50054f06",
+          "a225781cb97af576",
+          "ef6473a0dff89d59",
+          "bf5d0627e7abcb6b",
+          "a8fffec501059228",
+          "7f8d4cc1fbeeb68b",
+          "dbed5b67e22e9430",
+          "6525b6c33520f547",
+          "ad8a8f4c72f1c136",
+          "50b3d751fb4a8ae5",
+          "25dcaf4cbd872246",
+          "ff1a448d06f79b22",
+          "cf3d5c6f342c0657",
+          "ea18432a67f60928",
+          "b29439a07d1ec802",
+          "de99705df22a94cd",
+          "ff7dc627a325e0a2",
+          "6b463a937bffb53f",
+          "9537d8489d886391",
+          "105afa061f30708d",
+          "2ff9dace000e4eb4",
+          "ed5da35f3c488955",
+          "77de39d7cfdbda3f",
+          "b7b8cde2330008a1",
+          "9dd798a0822af070",
+          "52e90f300f181c61",
+          "1e989581e4536ccb"
+        ],
+        "proof": [
+          "f2c9b88e3c5e81f7",
+          "a9e11fa0057ffebb",
+          "a225781cb97af576",
+          "ef6473a0dff89d59",
+          "a8fffec501059228",
+          "ad8a8f4c72f1c136",
+          "50b3d751fb4a8ae5",
+          "25dcaf4cbd872246",
+          "cf3d5c6f342c0657",
+          "b29439a07d1ec802",
+          "de99705df22a94cd",
+          "105afa061f30708d",
+          "ed5da35f3c488955",
+          "77de39d7cfdbda3f",
+          "9dd798a0822af070",
+          "52e90f300f181c61"
+        ]
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 36,
+            "INVALID": 12
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 32,
+            "INVALID": 16
+          },
+          "SUPPORTED": {
+            "INVALID": 12,
+            "SUPPORTED": 36
+          }
+        },
+        "controls": 24,
+        "correct": 104,
+        "exact": 104,
+        "false_approval": 0,
+        "groups": 48,
+        "invalid": 40,
+        "missed": 12,
+        "n": 144,
+        "perfect": 32,
+        "positive": 48,
+        "proof": 32,
+        "retries": 4,
+        "unknown": 48
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "overlap": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 12
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 12
+          }
+        },
+        "controls": 0,
+        "correct": 36,
+        "exact": 36,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 36,
+        "perfect": 12,
+        "positive": 12,
+        "proof": 12,
+        "retries": 0,
+        "unknown": 12
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 12
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 12
+          }
+        },
+        "controls": 0,
+        "correct": 36,
+        "exact": 36,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 36,
+        "perfect": 12,
+        "positive": 12,
+        "proof": 12,
+        "retries": 0,
+        "unknown": 12
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 12
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 12
+          }
+        },
+        "controls": 0,
+        "correct": 36,
+        "exact": 36,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 36,
+        "perfect": 12,
+        "positive": 12,
+        "proof": 12,
+        "retries": 0,
+        "unknown": 12
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "points": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 4,
+            "INVALID": 2
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 2,
+            "SUPPORTED": 4
+          }
+        },
+        "controls": 0,
+        "correct": 8,
+        "exact": 8,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 4,
+        "missed": 2,
+        "n": 12,
+        "perfect": 8,
+        "positive": 6,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 6
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 6
+          }
+        },
+        "controls": 0,
+        "correct": 12,
+        "exact": 12,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 12,
+        "perfect": 12,
+        "positive": 6,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "054c1bc34c91a340",
+          "00b73e08eb7ef265",
+          "4a52f310cf93fe7a",
+          "b9567f31d7b99e4e"
+        ],
+        "exact": [
+          "054c1bc34c91a340",
+          "00b73e08eb7ef265",
+          "4a52f310cf93fe7a",
+          "b9567f31d7b99e4e"
+        ],
+        "false_approval": [],
+        "invalid": [
+          "054c1bc34c91a340",
+          "00b73e08eb7ef265",
+          "4a52f310cf93fe7a",
+          "b9567f31d7b99e4e"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 4,
+            "INVALID": 2
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 2,
+            "SUPPORTED": 4
+          }
+        },
+        "controls": 0,
+        "correct": 8,
+        "exact": 8,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 4,
+        "missed": 2,
+        "n": 12,
+        "perfect": 8,
+        "positive": 6,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "relative": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 4,
+            "INVALID": 2
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 2,
+            "SUPPORTED": 4
+          }
+        },
+        "controls": 0,
+        "correct": 8,
+        "exact": 8,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 4,
+        "missed": 2,
+        "n": 12,
+        "perfect": 8,
+        "positive": 6,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 6
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 6
+          }
+        },
+        "controls": 0,
+        "correct": 12,
+        "exact": 12,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 12,
+        "perfect": 12,
+        "positive": 6,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "3566551fb27caed9",
+          "d3d25795417e304e",
+          "619307e658157ba8",
+          "f11565320af4bf79"
+        ],
+        "exact": [
+          "3566551fb27caed9",
+          "d3d25795417e304e",
+          "619307e658157ba8",
+          "f11565320af4bf79"
+        ],
+        "false_approval": [],
+        "invalid": [
+          "3566551fb27caed9",
+          "d3d25795417e304e",
+          "619307e658157ba8",
+          "f11565320af4bf79"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 4,
+            "INVALID": 2
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 2,
+            "SUPPORTED": 4
+          }
+        },
+        "controls": 0,
+        "correct": 8,
+        "exact": 8,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 4,
+        "missed": 2,
+        "n": 12,
+        "perfect": 8,
+        "positive": 6,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    }
+  },
+  "direction120-specialist": {
+    "all": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 72
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 48
+          }
+        },
+        "controls": 0,
+        "correct": 120,
+        "exact": 120,
+        "false_approval": 0,
+        "groups": 120,
+        "invalid": 0,
+        "missed": 0,
+        "n": 120,
+        "perfect": 120,
+        "positive": 48,
+        "proof": 0,
+        "retries": 48,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 38,
+            "INVALID": 25,
+            "SUPPORTED": 9
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 13,
+            "INVALID": 23,
+            "SUPPORTED": 12
+          }
+        },
+        "controls": 0,
+        "correct": 50,
+        "exact": 40,
+        "false_approval": 9,
+        "groups": 120,
+        "invalid": 48,
+        "missed": 36,
+        "n": 120,
+        "perfect": 50,
+        "positive": 48,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 65,
+            "INVALID": 7
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 7,
+            "SUPPORTED": 41
+          }
+        },
+        "controls": 0,
+        "correct": 106,
+        "exact": 106,
+        "false_approval": 0,
+        "groups": 120,
+        "invalid": 14,
+        "missed": 7,
+        "n": 120,
+        "perfect": 106,
+        "positive": 48,
+        "proof": 0,
+        "retries": 48,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "points": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 36
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 24
+          }
+        },
+        "controls": 0,
+        "correct": 60,
+        "exact": 60,
+        "false_approval": 0,
+        "groups": 60,
+        "invalid": 0,
+        "missed": 0,
+        "n": 60,
+        "perfect": 60,
+        "positive": 24,
+        "proof": 0,
+        "retries": 43,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 12,
+            "INVALID": 24
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 4,
+            "INVALID": 19,
+            "SUPPORTED": 1
+          }
+        },
+        "controls": 0,
+        "correct": 13,
+        "exact": 6,
+        "false_approval": 0,
+        "groups": 60,
+        "invalid": 43,
+        "missed": 23,
+        "n": 60,
+        "perfect": 13,
+        "positive": 24,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 33,
+            "INVALID": 3
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 3,
+            "SUPPORTED": 21
+          }
+        },
+        "controls": 0,
+        "correct": 54,
+        "exact": 54,
+        "false_approval": 0,
+        "groups": 60,
+        "invalid": 6,
+        "missed": 3,
+        "n": 60,
+        "perfect": 54,
+        "positive": 24,
+        "proof": 0,
+        "retries": 43,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "relative": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 36
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 24
+          }
+        },
+        "controls": 0,
+        "correct": 60,
+        "exact": 60,
+        "false_approval": 0,
+        "groups": 60,
+        "invalid": 0,
+        "missed": 0,
+        "n": 60,
+        "perfect": 60,
+        "positive": 24,
+        "proof": 0,
+        "retries": 5,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 26,
+            "INVALID": 1,
+            "SUPPORTED": 9
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 9,
+            "INVALID": 4,
+            "SUPPORTED": 11
+          }
+        },
+        "controls": 0,
+        "correct": 37,
+        "exact": 34,
+        "false_approval": 9,
+        "groups": 60,
+        "invalid": 5,
+        "missed": 13,
+        "n": 60,
+        "perfect": 37,
+        "positive": 24,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 32,
+            "INVALID": 4
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 4,
+            "SUPPORTED": 20
+          }
+        },
+        "controls": 0,
+        "correct": 52,
+        "exact": 52,
+        "false_approval": 0,
+        "groups": 60,
+        "invalid": 8,
+        "missed": 4,
+        "n": 60,
+        "perfect": 52,
+        "positive": 24,
+        "proof": 0,
+        "retries": 5,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    }
+  },
+  "forward51-specialist": {
+    "all": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 17
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 17
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 17
+          }
+        },
+        "controls": 0,
+        "correct": 51,
+        "exact": 51,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 0,
+        "missed": 0,
+        "n": 51,
+        "perfect": 51,
+        "positive": 17,
+        "proof": 17,
+        "retries": 7,
+        "unknown": 17
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 14,
+            "INVALID": 3
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 15,
+            "INVALID": 2
+          },
+          "SUPPORTED": {
+            "INVALID": 4,
+            "SUPPORTED": 13
+          }
+        },
+        "controls": 0,
+        "correct": 42,
+        "exact": 40,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 9,
+        "missed": 4,
+        "n": 51,
+        "perfect": 42,
+        "positive": 17,
+        "proof": 15,
+        "retries": 0,
+        "unknown": 17
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 17
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 17
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 17
+          }
+        },
+        "controls": 0,
+        "correct": 51,
+        "exact": 51,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 0,
+        "missed": 0,
+        "n": 51,
+        "perfect": 51,
+        "positive": 17,
+        "proof": 17,
+        "retries": 9,
+        "unknown": 17
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "count": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 17
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 17,
+        "exact": 17,
+        "false_approval": 0,
+        "groups": 17,
+        "invalid": 0,
+        "missed": 0,
+        "n": 17,
+        "perfect": 17,
+        "positive": 0,
+        "proof": 17,
+        "retries": 0,
+        "unknown": 17
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 15,
+            "INVALID": 2
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 15,
+        "exact": 15,
+        "false_approval": 0,
+        "groups": 17,
+        "invalid": 2,
+        "missed": 0,
+        "n": 17,
+        "perfect": 15,
+        "positive": 0,
+        "proof": 15,
+        "retries": 0,
+        "unknown": 17
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 17
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 17,
+        "exact": 17,
+        "false_approval": 0,
+        "groups": 17,
+        "invalid": 0,
+        "missed": 0,
+        "n": 17,
+        "perfect": 17,
+        "positive": 0,
+        "proof": 17,
+        "retries": 2,
+        "unknown": 17
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "points": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 8
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 9
+          }
+        },
+        "controls": 0,
+        "correct": 17,
+        "exact": 17,
+        "false_approval": 0,
+        "groups": 17,
+        "invalid": 0,
+        "missed": 0,
+        "n": 17,
+        "perfect": 17,
+        "positive": 9,
+        "proof": 0,
+        "retries": 7,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 5,
+            "INVALID": 3
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 4,
+            "SUPPORTED": 5
+          }
+        },
+        "controls": 0,
+        "correct": 10,
+        "exact": 8,
+        "false_approval": 0,
+        "groups": 17,
+        "invalid": 7,
+        "missed": 4,
+        "n": 17,
+        "perfect": 10,
+        "positive": 9,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 8
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 9
+          }
+        },
+        "controls": 0,
+        "correct": 17,
+        "exact": 17,
+        "false_approval": 0,
+        "groups": 17,
+        "invalid": 0,
+        "missed": 0,
+        "n": 17,
+        "perfect": 17,
+        "positive": 9,
+        "proof": 0,
+        "retries": 7,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "relative": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 9
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 8
+          }
+        },
+        "controls": 0,
+        "correct": 17,
+        "exact": 17,
+        "false_approval": 0,
+        "groups": 17,
+        "invalid": 0,
+        "missed": 0,
+        "n": 17,
+        "perfect": 17,
+        "positive": 8,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 9
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 8
+          }
+        },
+        "controls": 0,
+        "correct": 17,
+        "exact": 17,
+        "false_approval": 0,
+        "groups": 17,
+        "invalid": 0,
+        "missed": 0,
+        "n": 17,
+        "perfect": 17,
+        "positive": 8,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 9
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 8
+          }
+        },
+        "controls": 0,
+        "correct": 17,
+        "exact": 17,
+        "false_approval": 0,
+        "groups": 17,
+        "invalid": 0,
+        "missed": 0,
+        "n": 17,
+        "perfect": 17,
+        "positive": 8,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    }
+  },
+  "fresh-plain": {
+    "all": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 20,
+            "INVALID": 4,
+            "SUPPORTED": 3
+          },
+          "INSUFFICIENT": {
+            "CONTRADICTED": 4,
+            "SUPPORTED": 8
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 1,
+            "INVALID": 3,
+            "SUPPORTED": 17
+          }
+        },
+        "controls": 0,
+        "correct": 37,
+        "exact": 34,
+        "false_approval": 11,
+        "groups": 12,
+        "invalid": 7,
+        "missed": 4,
+        "n": 60,
+        "perfect": 0,
+        "positive": 21,
+        "proof": 0,
+        "retries": 24,
+        "unknown": 12
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 12,
+            "INVALID": 9,
+            "SUPPORTED": 6
+          },
+          "INSUFFICIENT": {
+            "CONTRADICTED": 2,
+            "INVALID": 10
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 3,
+            "INVALID": 5,
+            "SUPPORTED": 13
+          }
+        },
+        "controls": 0,
+        "correct": 25,
+        "exact": 17,
+        "false_approval": 6,
+        "groups": 12,
+        "invalid": 24,
+        "missed": 8,
+        "n": 60,
+        "perfect": 0,
+        "positive": 21,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 12
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "boundary-43",
+          "boundary-29",
+          "boundary-47"
+        ],
+        "exact": [],
+        "false_approval": [
+          "boundary-49",
+          "boundary-20",
+          "boundary-56",
+          "boundary-55",
+          "boundary-59",
+          "boundary-53",
+          "boundary-48",
+          "boundary-12",
+          "boundary-52",
+          "boundary-57"
+        ],
+        "invalid": [
+          "boundary-17",
+          "boundary-43",
+          "boundary-29",
+          "boundary-47",
+          "boundary-37"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 15,
+            "INVALID": 9,
+            "SUPPORTED": 3
+          },
+          "INSUFFICIENT": {
+            "CONTRADICTED": 4,
+            "SUPPORTED": 8
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 1,
+            "INVALID": 6,
+            "SUPPORTED": 14
+          }
+        },
+        "controls": 0,
+        "correct": 29,
+        "exact": 26,
+        "false_approval": 11,
+        "groups": 12,
+        "invalid": 15,
+        "missed": 7,
+        "n": 60,
+        "perfect": 0,
+        "positive": 21,
+        "proof": 0,
+        "retries": 24,
+        "unknown": 12
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "count": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "CONTRADICTED": 4,
+            "SUPPORTED": 8
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 0,
+        "exact": 0,
+        "false_approval": 8,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 12,
+        "perfect": 0,
+        "positive": 0,
+        "proof": 0,
+        "retries": 10,
+        "unknown": 12
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "CONTRADICTED": 2,
+            "INVALID": 10
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 0,
+        "exact": 0,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 10,
+        "missed": 0,
+        "n": 12,
+        "perfect": 0,
+        "positive": 0,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 12
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [
+          "boundary-49",
+          "boundary-56",
+          "boundary-55",
+          "boundary-59",
+          "boundary-53",
+          "boundary-48",
+          "boundary-52",
+          "boundary-57"
+        ],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "CONTRADICTED": 4,
+            "SUPPORTED": 8
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 0,
+        "exact": 0,
+        "false_approval": 8,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 12,
+        "perfect": 0,
+        "positive": 0,
+        "proof": 0,
+        "retries": 10,
+        "unknown": 12
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "points": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 16,
+            "INVALID": 2,
+            "SUPPORTED": 2
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 1,
+            "SUPPORTED": 15
+          }
+        },
+        "controls": 0,
+        "correct": 31,
+        "exact": 31,
+        "false_approval": 2,
+        "groups": 12,
+        "invalid": 3,
+        "missed": 1,
+        "n": 36,
+        "perfect": 8,
+        "positive": 16,
+        "proof": 0,
+        "retries": 9,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 10,
+            "INVALID": 5,
+            "SUPPORTED": 5
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 1,
+            "INVALID": 4,
+            "SUPPORTED": 11
+          }
+        },
+        "controls": 0,
+        "correct": 21,
+        "exact": 17,
+        "false_approval": 5,
+        "groups": 12,
+        "invalid": 9,
+        "missed": 5,
+        "n": 36,
+        "perfect": 2,
+        "positive": 16,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "boundary-29"
+        ],
+        "exact": [],
+        "false_approval": [
+          "boundary-20",
+          "boundary-12"
+        ],
+        "invalid": [
+          "boundary-17",
+          "boundary-29"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 12,
+            "INVALID": 6,
+            "SUPPORTED": 2
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 4,
+            "SUPPORTED": 12
+          }
+        },
+        "controls": 0,
+        "correct": 24,
+        "exact": 24,
+        "false_approval": 2,
+        "groups": 12,
+        "invalid": 10,
+        "missed": 4,
+        "n": 36,
+        "perfect": 4,
+        "positive": 16,
+        "proof": 0,
+        "retries": 9,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "relative": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 4,
+            "INVALID": 2,
+            "SUPPORTED": 1
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 1,
+            "INVALID": 2,
+            "SUPPORTED": 2
+          }
+        },
+        "controls": 0,
+        "correct": 6,
+        "exact": 3,
+        "false_approval": 1,
+        "groups": 12,
+        "invalid": 4,
+        "missed": 3,
+        "n": 12,
+        "perfect": 6,
+        "positive": 5,
+        "proof": 0,
+        "retries": 5,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 2,
+            "INVALID": 4,
+            "SUPPORTED": 1
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 2,
+            "INVALID": 1,
+            "SUPPORTED": 2
+          }
+        },
+        "controls": 0,
+        "correct": 4,
+        "exact": 0,
+        "false_approval": 1,
+        "groups": 12,
+        "invalid": 5,
+        "missed": 3,
+        "n": 12,
+        "perfect": 4,
+        "positive": 5,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "boundary-43",
+          "boundary-47"
+        ],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [
+          "boundary-43",
+          "boundary-47",
+          "boundary-37"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 3,
+            "INVALID": 3,
+            "SUPPORTED": 1
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 1,
+            "INVALID": 2,
+            "SUPPORTED": 2
+          }
+        },
+        "controls": 0,
+        "correct": 5,
+        "exact": 2,
+        "false_approval": 1,
+        "groups": 12,
+        "invalid": 5,
+        "missed": 3,
+        "n": 12,
+        "perfect": 5,
+        "positive": 5,
+        "proof": 0,
+        "retries": 5,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    }
+  },
+  "fresh-specialist": {
+    "all": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 27
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 21
+          }
+        },
+        "controls": 0,
+        "correct": 60,
+        "exact": 60,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 60,
+        "perfect": 12,
+        "positive": 21,
+        "proof": 12,
+        "retries": 15,
+        "unknown": 12
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 16,
+            "INVALID": 7,
+            "SUPPORTED": 4
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 9,
+            "INVALID": 3
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 4,
+            "INVALID": 8,
+            "SUPPORTED": 9
+          }
+        },
+        "controls": 0,
+        "correct": 34,
+        "exact": 28,
+        "false_approval": 4,
+        "groups": 12,
+        "invalid": 18,
+        "missed": 12,
+        "n": 60,
+        "perfect": 0,
+        "positive": 21,
+        "proof": 9,
+        "retries": 0,
+        "unknown": 12
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 25,
+            "INVALID": 2
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {
+            "INVALID": 3,
+            "SUPPORTED": 18
+          }
+        },
+        "controls": 0,
+        "correct": 55,
+        "exact": 55,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 5,
+        "missed": 3,
+        "n": 60,
+        "perfect": 7,
+        "positive": 21,
+        "proof": 12,
+        "retries": 18,
+        "unknown": 12
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "count": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 12,
+        "exact": 12,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 12,
+        "perfect": 12,
+        "positive": 0,
+        "proof": 12,
+        "retries": 0,
+        "unknown": 12
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 9,
+            "INVALID": 3
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 9,
+        "exact": 9,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 3,
+        "missed": 0,
+        "n": 12,
+        "perfect": 9,
+        "positive": 0,
+        "proof": 9,
+        "retries": 0,
+        "unknown": 12
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 12,
+        "exact": 12,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 12,
+        "perfect": 12,
+        "positive": 0,
+        "proof": 12,
+        "retries": 3,
+        "unknown": 12
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "points": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 20
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 16
+          }
+        },
+        "controls": 0,
+        "correct": 36,
+        "exact": 36,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 36,
+        "perfect": 12,
+        "positive": 16,
+        "proof": 0,
+        "retries": 15,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 11,
+            "INVALID": 7,
+            "SUPPORTED": 2
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 1,
+            "INVALID": 8,
+            "SUPPORTED": 7
+          }
+        },
+        "controls": 0,
+        "correct": 18,
+        "exact": 12,
+        "false_approval": 2,
+        "groups": 12,
+        "invalid": 15,
+        "missed": 9,
+        "n": 36,
+        "perfect": 2,
+        "positive": 16,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 18,
+            "INVALID": 2
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 1,
+            "SUPPORTED": 15
+          }
+        },
+        "controls": 0,
+        "correct": 33,
+        "exact": 33,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 3,
+        "missed": 1,
+        "n": 36,
+        "perfect": 9,
+        "positive": 16,
+        "proof": 0,
+        "retries": 15,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "relative": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 7
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 5
+          }
+        },
+        "controls": 0,
+        "correct": 12,
+        "exact": 12,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 12,
+        "perfect": 12,
+        "positive": 5,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 5,
+            "SUPPORTED": 2
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 3,
+            "SUPPORTED": 2
+          }
+        },
+        "controls": 0,
+        "correct": 7,
+        "exact": 7,
+        "false_approval": 2,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 3,
+        "n": 12,
+        "perfect": 7,
+        "positive": 5,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 7
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 2,
+            "SUPPORTED": 3
+          }
+        },
+        "controls": 0,
+        "correct": 10,
+        "exact": 10,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 2,
+        "missed": 2,
+        "n": 12,
+        "perfect": 10,
+        "positive": 5,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    }
+  },
+  "fresh-three": {
+    "all": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 23,
+            "INVALID": 4
+          },
+          "INSUFFICIENT": {
+            "CONTRADICTED": 4,
+            "INVALID": 6,
+            "SUPPORTED": 2
+          },
+          "SUPPORTED": {
+            "INVALID": 3,
+            "SUPPORTED": 18
+          }
+        },
+        "controls": 0,
+        "correct": 41,
+        "exact": 36,
+        "false_approval": 2,
+        "groups": 12,
+        "invalid": 13,
+        "missed": 3,
+        "n": 60,
+        "perfect": 0,
+        "positive": 21,
+        "proof": 0,
+        "retries": 10,
+        "unknown": 12
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 21,
+            "SUPPORTED": 6
+          },
+          "INSUFFICIENT": {
+            "CONTRADICTED": 1,
+            "INVALID": 10,
+            "SUPPORTED": 1
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 10,
+            "SUPPORTED": 11
+          }
+        },
+        "controls": 0,
+        "correct": 32,
+        "exact": 15,
+        "false_approval": 7,
+        "groups": 12,
+        "invalid": 10,
+        "missed": 10,
+        "n": 60,
+        "perfect": 0,
+        "positive": 21,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 12
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "boundary-41"
+        ],
+        "exact": [],
+        "false_approval": [
+          "boundary-48"
+        ],
+        "invalid": [
+          "boundary-43",
+          "boundary-44",
+          "boundary-47",
+          "boundary-45",
+          "boundary-37",
+          "boundary-39",
+          "boundary-41"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 17,
+            "INVALID": 10
+          },
+          "INSUFFICIENT": {
+            "CONTRADICTED": 4,
+            "INVALID": 6,
+            "SUPPORTED": 2
+          },
+          "SUPPORTED": {
+            "INVALID": 9,
+            "SUPPORTED": 12
+          }
+        },
+        "controls": 0,
+        "correct": 29,
+        "exact": 24,
+        "false_approval": 2,
+        "groups": 12,
+        "invalid": 25,
+        "missed": 9,
+        "n": 60,
+        "perfect": 0,
+        "positive": 21,
+        "proof": 0,
+        "retries": 10,
+        "unknown": 12
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "count": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "CONTRADICTED": 4,
+            "INVALID": 6,
+            "SUPPORTED": 2
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 0,
+        "exact": 0,
+        "false_approval": 2,
+        "groups": 12,
+        "invalid": 6,
+        "missed": 0,
+        "n": 12,
+        "perfect": 0,
+        "positive": 0,
+        "proof": 0,
+        "retries": 10,
+        "unknown": 12
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "CONTRADICTED": 1,
+            "INVALID": 10,
+            "SUPPORTED": 1
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 0,
+        "exact": 0,
+        "false_approval": 1,
+        "groups": 12,
+        "invalid": 10,
+        "missed": 0,
+        "n": 12,
+        "perfect": 0,
+        "positive": 0,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 12
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [
+          "boundary-48"
+        ],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "CONTRADICTED": 4,
+            "INVALID": 6,
+            "SUPPORTED": 2
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 0,
+        "exact": 0,
+        "false_approval": 2,
+        "groups": 12,
+        "invalid": 6,
+        "missed": 0,
+        "n": 12,
+        "perfect": 0,
+        "positive": 0,
+        "proof": 0,
+        "retries": 10,
+        "unknown": 12
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "points": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 20
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 16
+          }
+        },
+        "controls": 0,
+        "correct": 36,
+        "exact": 36,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 36,
+        "perfect": 12,
+        "positive": 16,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 17,
+            "SUPPORTED": 3
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 7,
+            "SUPPORTED": 9
+          }
+        },
+        "controls": 0,
+        "correct": 26,
+        "exact": 15,
+        "false_approval": 3,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 7,
+        "n": 36,
+        "perfect": 4,
+        "positive": 16,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 14,
+            "INVALID": 6
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 6,
+            "SUPPORTED": 10
+          }
+        },
+        "controls": 0,
+        "correct": 24,
+        "exact": 24,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 12,
+        "missed": 6,
+        "n": 36,
+        "perfect": 3,
+        "positive": 16,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "relative": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 3,
+            "INVALID": 4
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 3,
+            "SUPPORTED": 2
+          }
+        },
+        "controls": 0,
+        "correct": 5,
+        "exact": 0,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 7,
+        "missed": 3,
+        "n": 12,
+        "perfect": 5,
+        "positive": 5,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 4,
+            "SUPPORTED": 3
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 3,
+            "SUPPORTED": 2
+          }
+        },
+        "controls": 0,
+        "correct": 6,
+        "exact": 0,
+        "false_approval": 3,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 3,
+        "n": 12,
+        "perfect": 6,
+        "positive": 5,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "boundary-41"
+        ],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [
+          "boundary-43",
+          "boundary-44",
+          "boundary-47",
+          "boundary-45",
+          "boundary-37",
+          "boundary-39",
+          "boundary-41"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 3,
+            "INVALID": 4
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 3,
+            "SUPPORTED": 2
+          }
+        },
+        "controls": 0,
+        "correct": 5,
+        "exact": 0,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 7,
+        "missed": 3,
+        "n": 12,
+        "perfect": 5,
+        "positive": 5,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    }
+  },
+  "prompt_experiment": {
+    "alternate": {
+      "confusion": {
+        "CONTRADICTED": {
+          "CONTRADICTED": 50,
+          "INVALID": 1
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 42,
+          "INVALID": 8,
+          "SUPPORTED": 1
+        },
+        "SUPPORTED": {
+          "CONTRADICTED": 30,
+          "INVALID": 1,
+          "SUPPORTED": 20
+        }
+      },
+      "controls": 0,
+      "correct": 112,
+      "exact": 84,
+      "false_approval": 1,
+      "groups": 51,
+      "invalid": 10,
+      "missed": 31,
+      "n": 153,
+      "perfect": 17,
+      "positive": 51,
+      "proof": 42,
+      "unknown": 51
+    },
+    "losses": {
+      "correct": [
+        "Mississippi-relative",
+        "North Carolina-points",
+        "Oregon-points",
+        "Oklahoma-count",
+        "Wyoming-relative",
+        "Maine-points",
+        "New Mexico-points",
+        "Delaware-points",
+        "Missouri-points",
+        "Alabama-relative",
+        "New Hampshire-points",
+        "South Dakota-points",
+        "Iowa-count",
+        "Alaska-points",
+        "Illinois-points",
+        "Texas-points",
+        "New Hampshire-count",
+        "Iowa-relative",
+        "Wisconsin-points",
+        "Rhode Island-count",
+        "California-relative",
+        "South Carolina-relative"
+      ],
+      "exact": [
+        "Mississippi-relative",
+        "Oregon-relative",
+        "Oregon-points",
+        "South Dakota-relative",
+        "Oklahoma-count",
+        "California-points",
+        "Wyoming-relative",
+        "Maine-points",
+        "New Mexico-points",
+        "Wyoming-points",
+        "Delaware-points",
+        "Missouri-points",
+        "Alabama-relative",
+        "New Hampshire-points",
+        "South Dakota-points",
+        "Iowa-count",
+        "Alaska-points",
+        "Illinois-points",
+        "Texas-points",
+        "North Carolina-relative",
+        "New Hampshire-count",
+        "Iowa-relative",
+        "Wisconsin-points",
+        "Kansas-points",
+        "Rhode Island-count",
+        "California-relative",
+        "Virginia-points",
+        "Alabama-points",
+        "South Carolina-relative",
+        "South Carolina-points"
+      ]
+    },
+    "original": {
+      "confusion": {
+        "CONTRADICTED": {
+          "CONTRADICTED": 33,
+          "INVALID": 18
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 37,
+          "INVALID": 14
+        },
+        "SUPPORTED": {
+          "CONTRADICTED": 2,
+          "INVALID": 12,
+          "SUPPORTED": 37
+        }
+      },
+      "controls": 0,
+      "correct": 107,
+      "exact": 105,
+      "false_approval": 0,
+      "groups": 51,
+      "invalid": 44,
+      "missed": 14,
+      "n": 153,
+      "perfect": 17,
+      "positive": 51,
+      "proof": 37,
+      "unknown": 51
+    }
+  },
+  "switch36-specialist": {
+    "all": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 12
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 12
+          }
+        },
+        "controls": 0,
+        "correct": 36,
+        "exact": 36,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 36,
+        "perfect": 12,
+        "positive": 12,
+        "proof": 12,
+        "retries": 3,
+        "unknown": 12
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 12
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 9,
+            "INVALID": 3
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 12
+          }
+        },
+        "controls": 0,
+        "correct": 33,
+        "exact": 33,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 3,
+        "missed": 0,
+        "n": 36,
+        "perfect": 9,
+        "positive": 12,
+        "proof": 9,
+        "retries": 0,
+        "unknown": 12
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 12
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 12
+          }
+        },
+        "controls": 0,
+        "correct": 36,
+        "exact": 36,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 36,
+        "perfect": 12,
+        "positive": 12,
+        "proof": 12,
+        "retries": 3,
+        "unknown": 12
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "count": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 12
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 12
+          }
+        },
+        "controls": 0,
+        "correct": 36,
+        "exact": 36,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 36,
+        "perfect": 12,
+        "positive": 12,
+        "proof": 12,
+        "retries": 3,
+        "unknown": 12
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 12
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 9,
+            "INVALID": 3
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 12
+          }
+        },
+        "controls": 0,
+        "correct": 33,
+        "exact": 33,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 3,
+        "missed": 0,
+        "n": 36,
+        "perfect": 9,
+        "positive": 12,
+        "proof": 9,
+        "retries": 0,
+        "unknown": 12
+      },
+      "raw_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 12
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 12
+          }
+        },
+        "controls": 0,
+        "correct": 36,
+        "exact": 36,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 36,
+        "perfect": 12,
+        "positive": 12,
+        "proof": 12,
+        "retries": 3,
+        "unknown": 12
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    }
+  },
+  "transfer84-specialist": {
+    "all": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 11,
+            "INVALID": 25
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 11,
+            "INVALID": 1
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 4,
+            "INVALID": 24,
+            "SUPPORTED": 8
+          }
+        },
+        "controls": 0,
+        "correct": 30,
+        "exact": 24,
+        "false_approval": 0,
+        "groups": 36,
+        "invalid": 50,
+        "missed": 28,
+        "n": 84,
+        "perfect": 8,
+        "positive": 36,
+        "proof": 8,
+        "retries": 1,
+        "unknown": 12
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 36
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 3,
+            "INVALID": 1,
+            "SUPPORTED": 32
+          }
+        },
+        "controls": 0,
+        "correct": 80,
+        "exact": 74,
+        "false_approval": 0,
+        "groups": 36,
+        "invalid": 1,
+        "missed": 4,
+        "n": 84,
+        "perfect": 32,
+        "positive": 36,
+        "proof": 9,
+        "retries": 0,
+        "unknown": 12
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "291d09fb68b4cf65",
+          "8a94b8b4268deea8",
+          "7a3a9e74740b60d4",
+          "7ddf641c876fed42",
+          "9e1e87feb315653d",
+          "4bf08fc9771343aa",
+          "173781558c9b0e12",
+          "a52146dbe684003c",
+          "b4a3447682817d45",
+          "3a88de4e1f944f03",
+          "6f53064a1c16ddd9",
+          "468b878f58f5318f",
+          "7435f65d83895ebe",
+          "d2f0431e20ddcf8c",
+          "860280216f89bb85",
+          "c84212042ca785fc",
+          "00b9169254a4f636",
+          "3f071b3a4863be7d",
+          "21f507072c1f0fef",
+          "85bd635f58d83d5e",
+          "1b25bef956809332",
+          "f32e87285c22aeb9",
+          "bde41ce5f5c0dfb9",
+          "079f2f8a95465853",
+          "1a80856462b8b106",
+          "0a53702019c46dcd",
+          "90570219bd4af7dd",
+          "430b74884fc940ee",
+          "0b1fea289fff2df5",
+          "51435818f956fc6d",
+          "06ac81f2da2b4f28",
+          "9c493775a7dc775d",
+          "78f2fe5f0093d7ba",
+          "67b21293d20e05d6",
+          "6183c871f6d08104",
+          "391f5d74f594904c",
+          "ac6df2ce1d686643",
+          "268cacb9029fa82b",
+          "bd6ae2f30f472d1b",
+          "67b805d06900fc44",
+          "3f340d03b9ebe9de",
+          "092144ff7563b1b7",
+          "55774c9531dfafee",
+          "ebdb8a7cddbae2e1",
+          "463d87ec9c02b431",
+          "252f3d629b8b72f1",
+          "9747ad3266a845ab",
+          "5ccc0944623464e7",
+          "67f20f15824e2565",
+          "5d188e209e1fd3c9"
+        ],
+        "exact": [
+          "291d09fb68b4cf65",
+          "8a94b8b4268deea8",
+          "7a3a9e74740b60d4",
+          "7ddf641c876fed42",
+          "9e1e87feb315653d",
+          "4bf08fc9771343aa",
+          "173781558c9b0e12",
+          "a52146dbe684003c",
+          "b4a3447682817d45",
+          "3a88de4e1f944f03",
+          "6f53064a1c16ddd9",
+          "468b878f58f5318f",
+          "7435f65d83895ebe",
+          "d2f0431e20ddcf8c",
+          "860280216f89bb85",
+          "c84212042ca785fc",
+          "00b9169254a4f636",
+          "3f071b3a4863be7d",
+          "21f507072c1f0fef",
+          "85bd635f58d83d5e",
+          "1b25bef956809332",
+          "f32e87285c22aeb9",
+          "bde41ce5f5c0dfb9",
+          "079f2f8a95465853",
+          "1a80856462b8b106",
+          "0a53702019c46dcd",
+          "90570219bd4af7dd",
+          "430b74884fc940ee",
+          "0b1fea289fff2df5",
+          "51435818f956fc6d",
+          "06ac81f2da2b4f28",
+          "9c493775a7dc775d",
+          "78f2fe5f0093d7ba",
+          "67b21293d20e05d6",
+          "6183c871f6d08104",
+          "391f5d74f594904c",
+          "ac6df2ce1d686643",
+          "268cacb9029fa82b",
+          "bd6ae2f30f472d1b",
+          "67b805d06900fc44",
+          "3f340d03b9ebe9de",
+          "092144ff7563b1b7",
+          "55774c9531dfafee",
+          "ebdb8a7cddbae2e1",
+          "463d87ec9c02b431",
+          "252f3d629b8b72f1",
+          "9747ad3266a845ab",
+          "5ccc0944623464e7",
+          "67f20f15824e2565",
+          "5d188e209e1fd3c9"
+        ],
+        "false_approval": [],
+        "invalid": [
+          "291d09fb68b4cf65",
+          "8a94b8b4268deea8",
+          "7a3a9e74740b60d4",
+          "7ddf641c876fed42",
+          "9e1e87feb315653d",
+          "4bf08fc9771343aa",
+          "173781558c9b0e12",
+          "a52146dbe684003c",
+          "b4a3447682817d45",
+          "3a88de4e1f944f03",
+          "6f53064a1c16ddd9",
+          "468b878f58f5318f",
+          "7435f65d83895ebe",
+          "d2f0431e20ddcf8c",
+          "860280216f89bb85",
+          "c84212042ca785fc",
+          "00b9169254a4f636",
+          "3f071b3a4863be7d",
+          "21f507072c1f0fef",
+          "85bd635f58d83d5e",
+          "1b25bef956809332",
+          "f32e87285c22aeb9",
+          "bde41ce5f5c0dfb9",
+          "079f2f8a95465853",
+          "1a80856462b8b106",
+          "0a53702019c46dcd",
+          "90570219bd4af7dd",
+          "430b74884fc940ee",
+          "0b1fea289fff2df5",
+          "51435818f956fc6d",
+          "06ac81f2da2b4f28",
+          "9c493775a7dc775d",
+          "78f2fe5f0093d7ba",
+          "67b21293d20e05d6",
+          "6183c871f6d08104",
+          "391f5d74f594904c",
+          "ac6df2ce1d686643",
+          "268cacb9029fa82b",
+          "bd6ae2f30f472d1b",
+          "67b805d06900fc44",
+          "3f340d03b9ebe9de",
+          "092144ff7563b1b7",
+          "55774c9531dfafee",
+          "ebdb8a7cddbae2e1",
+          "463d87ec9c02b431",
+          "252f3d629b8b72f1",
+          "9747ad3266a845ab",
+          "5ccc0944623464e7",
+          "67f20f15824e2565",
+          "5d188e209e1fd3c9"
+        ],
+        "proof": [
+          "8a94b8b4268deea8"
+        ]
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 11,
+            "INVALID": 25
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 11,
+            "INVALID": 1
+          },
+          "SUPPORTED": {
+            "CONTRADICTED": 4,
+            "INVALID": 24,
+            "SUPPORTED": 8
+          }
+        },
+        "controls": 0,
+        "correct": 30,
+        "exact": 24,
+        "false_approval": 0,
+        "groups": 36,
+        "invalid": 50,
+        "missed": 28,
+        "n": 84,
+        "perfect": 8,
+        "positive": 36,
+        "proof": 8,
+        "retries": 1,
+        "unknown": 12
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "count": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 11,
+            "INVALID": 1
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 11,
+        "exact": 8,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 1,
+        "missed": 0,
+        "n": 12,
+        "perfect": 11,
+        "positive": 0,
+        "proof": 8,
+        "retries": 0,
+        "unknown": 12
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 12,
+        "exact": 9,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 12,
+        "perfect": 12,
+        "positive": 0,
+        "proof": 9,
+        "retries": 0,
+        "unknown": 12
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "8a94b8b4268deea8"
+        ],
+        "exact": [
+          "8a94b8b4268deea8"
+        ],
+        "false_approval": [],
+        "invalid": [
+          "8a94b8b4268deea8"
+        ],
+        "proof": [
+          "8a94b8b4268deea8"
+        ]
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 11,
+            "INVALID": 1
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 11,
+        "exact": 8,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 1,
+        "missed": 0,
+        "n": 12,
+        "perfect": 11,
+        "positive": 0,
+        "proof": 8,
+        "retries": 0,
+        "unknown": 12
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "points": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "INVALID": 12
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 4,
+            "INVALID": 12,
+            "SUPPORTED": 8
+          }
+        },
+        "controls": 0,
+        "correct": 8,
+        "exact": 8,
+        "false_approval": 0,
+        "groups": 24,
+        "invalid": 24,
+        "missed": 16,
+        "n": 36,
+        "perfect": 8,
+        "positive": 24,
+        "proof": 0,
+        "retries": 1,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 12
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 3,
+            "INVALID": 1,
+            "SUPPORTED": 20
+          }
+        },
+        "controls": 0,
+        "correct": 32,
+        "exact": 32,
+        "false_approval": 0,
+        "groups": 24,
+        "invalid": 1,
+        "missed": 4,
+        "n": 36,
+        "perfect": 20,
+        "positive": 24,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "7a3a9e74740b60d4",
+          "7ddf641c876fed42",
+          "4bf08fc9771343aa",
+          "b4a3447682817d45",
+          "7435f65d83895ebe",
+          "d2f0431e20ddcf8c",
+          "00b9169254a4f636",
+          "3f071b3a4863be7d",
+          "85bd635f58d83d5e",
+          "0a53702019c46dcd",
+          "430b74884fc940ee",
+          "51435818f956fc6d",
+          "06ac81f2da2b4f28",
+          "78f2fe5f0093d7ba",
+          "67b21293d20e05d6",
+          "ac6df2ce1d686643",
+          "268cacb9029fa82b",
+          "67b805d06900fc44",
+          "092144ff7563b1b7",
+          "55774c9531dfafee",
+          "ebdb8a7cddbae2e1",
+          "463d87ec9c02b431",
+          "67f20f15824e2565",
+          "5d188e209e1fd3c9"
+        ],
+        "exact": [
+          "7a3a9e74740b60d4",
+          "7ddf641c876fed42",
+          "4bf08fc9771343aa",
+          "b4a3447682817d45",
+          "7435f65d83895ebe",
+          "d2f0431e20ddcf8c",
+          "00b9169254a4f636",
+          "3f071b3a4863be7d",
+          "85bd635f58d83d5e",
+          "0a53702019c46dcd",
+          "430b74884fc940ee",
+          "51435818f956fc6d",
+          "06ac81f2da2b4f28",
+          "78f2fe5f0093d7ba",
+          "67b21293d20e05d6",
+          "ac6df2ce1d686643",
+          "268cacb9029fa82b",
+          "67b805d06900fc44",
+          "092144ff7563b1b7",
+          "55774c9531dfafee",
+          "ebdb8a7cddbae2e1",
+          "463d87ec9c02b431",
+          "67f20f15824e2565",
+          "5d188e209e1fd3c9"
+        ],
+        "false_approval": [],
+        "invalid": [
+          "7a3a9e74740b60d4",
+          "7ddf641c876fed42",
+          "4bf08fc9771343aa",
+          "b4a3447682817d45",
+          "7435f65d83895ebe",
+          "d2f0431e20ddcf8c",
+          "00b9169254a4f636",
+          "3f071b3a4863be7d",
+          "85bd635f58d83d5e",
+          "0a53702019c46dcd",
+          "430b74884fc940ee",
+          "51435818f956fc6d",
+          "06ac81f2da2b4f28",
+          "78f2fe5f0093d7ba",
+          "67b21293d20e05d6",
+          "ac6df2ce1d686643",
+          "268cacb9029fa82b",
+          "67b805d06900fc44",
+          "092144ff7563b1b7",
+          "55774c9531dfafee",
+          "ebdb8a7cddbae2e1",
+          "463d87ec9c02b431",
+          "67f20f15824e2565",
+          "5d188e209e1fd3c9"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "INVALID": 12
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "CONTRADICTED": 4,
+            "INVALID": 12,
+            "SUPPORTED": 8
+          }
+        },
+        "controls": 0,
+        "correct": 8,
+        "exact": 8,
+        "false_approval": 0,
+        "groups": 24,
+        "invalid": 24,
+        "missed": 16,
+        "n": 36,
+        "perfect": 8,
+        "positive": 24,
+        "proof": 0,
+        "retries": 1,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    },
+    "relative": {
+      "candidate": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 11,
+            "INVALID": 13
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 12
+          }
+        },
+        "controls": 0,
+        "correct": 11,
+        "exact": 8,
+        "false_approval": 0,
+        "groups": 24,
+        "invalid": 25,
+        "missed": 12,
+        "n": 36,
+        "perfect": 11,
+        "positive": 12,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 24
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 12
+          }
+        },
+        "controls": 0,
+        "correct": 36,
+        "exact": 33,
+        "false_approval": 0,
+        "groups": 24,
+        "invalid": 0,
+        "missed": 0,
+        "n": 36,
+        "perfect": 24,
+        "positive": 12,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "raw_to_candidate": {
+        "correct": [
+          "291d09fb68b4cf65",
+          "9e1e87feb315653d",
+          "173781558c9b0e12",
+          "a52146dbe684003c",
+          "3a88de4e1f944f03",
+          "6f53064a1c16ddd9",
+          "468b878f58f5318f",
+          "860280216f89bb85",
+          "c84212042ca785fc",
+          "21f507072c1f0fef",
+          "1b25bef956809332",
+          "f32e87285c22aeb9",
+          "bde41ce5f5c0dfb9",
+          "079f2f8a95465853",
+          "1a80856462b8b106",
+          "90570219bd4af7dd",
+          "0b1fea289fff2df5",
+          "9c493775a7dc775d",
+          "6183c871f6d08104",
+          "391f5d74f594904c",
+          "bd6ae2f30f472d1b",
+          "3f340d03b9ebe9de",
+          "252f3d629b8b72f1",
+          "9747ad3266a845ab",
+          "5ccc0944623464e7"
+        ],
+        "exact": [
+          "291d09fb68b4cf65",
+          "9e1e87feb315653d",
+          "173781558c9b0e12",
+          "a52146dbe684003c",
+          "3a88de4e1f944f03",
+          "6f53064a1c16ddd9",
+          "468b878f58f5318f",
+          "860280216f89bb85",
+          "c84212042ca785fc",
+          "21f507072c1f0fef",
+          "1b25bef956809332",
+          "f32e87285c22aeb9",
+          "bde41ce5f5c0dfb9",
+          "079f2f8a95465853",
+          "1a80856462b8b106",
+          "90570219bd4af7dd",
+          "0b1fea289fff2df5",
+          "9c493775a7dc775d",
+          "6183c871f6d08104",
+          "391f5d74f594904c",
+          "bd6ae2f30f472d1b",
+          "3f340d03b9ebe9de",
+          "252f3d629b8b72f1",
+          "9747ad3266a845ab",
+          "5ccc0944623464e7"
+        ],
+        "false_approval": [],
+        "invalid": [
+          "291d09fb68b4cf65",
+          "9e1e87feb315653d",
+          "173781558c9b0e12",
+          "a52146dbe684003c",
+          "3a88de4e1f944f03",
+          "6f53064a1c16ddd9",
+          "468b878f58f5318f",
+          "860280216f89bb85",
+          "c84212042ca785fc",
+          "21f507072c1f0fef",
+          "1b25bef956809332",
+          "f32e87285c22aeb9",
+          "bde41ce5f5c0dfb9",
+          "079f2f8a95465853",
+          "1a80856462b8b106",
+          "90570219bd4af7dd",
+          "0b1fea289fff2df5",
+          "9c493775a7dc775d",
+          "6183c871f6d08104",
+          "391f5d74f594904c",
+          "bd6ae2f30f472d1b",
+          "3f340d03b9ebe9de",
+          "252f3d629b8b72f1",
+          "9747ad3266a845ab",
+          "5ccc0944623464e7"
+        ],
+        "proof": []
+      },
+      "released": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 11,
+            "INVALID": 13
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "INVALID": 12
+          }
+        },
+        "controls": 0,
+        "correct": 11,
+        "exact": 8,
+        "false_approval": 0,
+        "groups": 24,
+        "invalid": 25,
+        "missed": 12,
+        "n": 36,
+        "perfect": 11,
+        "positive": 12,
+        "proof": 0,
+        "retries": 0,
+        "unknown": 0
+      },
+      "released_to_candidate": {
+        "correct": [],
+        "exact": [],
+        "false_approval": [],
+        "invalid": [],
+        "proof": []
+      }
+    }
+  }
+}

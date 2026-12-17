@@ -1,5 +1,7 @@
 # Two Worlds on a new publisher
 
+[Explore the latest ten-study review](https://sreenathmenon.com/two-worlds/review.html) · [Methods, source data and reproduction](https://github.com/sreenathmmenon/two-worlds/blob/main/Review.md)
+
 [Explore every answer](https://sreenathmenon.com/two-worlds/#census) · [Pre-run commit](https://github.com/sreenathmmenon/two-worlds/commit/d628847308a76370854b9e5d38e12de06dd66fb7) · [Protocol](Protocol.md) · [459 decisions](decisions.csv) · [Structured scores](summary.json)
 
 **What changed with training?** With a shared arithmetic checker, the adapter recovered all fields in 105 of 153 cases. The same base with examples recovered 21 and the plain base recovered 3. The difference from the prompted model on the primary measure is +54.9 percentage points. The same 4-bit Qwen3.5-4B model read the same evidence and drafts in all three conditions. The weights, primary scoring definition, sampling rule and labels were fixed before inference.

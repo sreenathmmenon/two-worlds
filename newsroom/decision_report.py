@@ -194,6 +194,7 @@ def build():
             "US_2021_2022": "https://www.bls.gov/news.release/archives/union2_01192023.htm",
             "US_2023_2024": "https://www.bls.gov/news.release/archives/union2_01282025.htm",
         },
+        latest_review=dict(report="Review.md", interactive="review.html", records="newsroom/precision/final-receipts.json", studies={k:v["all"]["candidate"] for k,v in load("precision/final-summary.json").items() if k.endswith("-specialist")}),
         bls51=bls["counts"],
         forward51={k: v["totals"] for k, v in load("forward51/report.json").items()},
         review_replay={

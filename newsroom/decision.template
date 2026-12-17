@@ -23,7 +23,7 @@ section{margin:36px 0;padding-bottom:32px;border-bottom:1px solid var(--line)}se
 #customResult p{margin:4px 0}#lab{scroll-margin-top:22px}#lab summary{font-size:17px}#lab:target{background:#eef4e6;padding:16px;border-radius:12px}
 </style></head>
 <body>
-<nav><div class="brand"><span class="mark" aria-hidden="true"></span> Two Worlds</div><div><a href="#lab">Your rates</a><a href="#approvals">13 approvals</a><a href="#census">Census test</a><a href="#states">Try a state</a><a href="#results">Results</a><a href="newsroom/specialist77/Judge%20walkthrough.html">Inspect answers ↗</a></div></nav>
+<nav><div class="brand"><span class="mark" aria-hidden="true"></span> Two Worlds</div><div><a href="review.html">Review lab ↗</a><a href="#lab">Your rates</a><a href="#approvals">13 approvals</a><a href="#census">Census test</a><a href="#states">Try a state</a><a href="#results">Results</a><a href="newsroom/specialist77/Judge%20walkthrough.html">Inspect answers ↗</a></div></nav>
 <main>
 <section class="split lead">
 <div><small>Adaption AutoScientist &nbsp; / &nbsp; Qwen3.5-4B</small>
@@ -41,6 +41,14 @@ section{margin:36px 0;padding-bottom:32px;border-bottom:1px solid var(--line)}se
 <input type="range" id="population" min="5000" max="20000" step="1000" value="10000">
 <div class="row"><button id="less">10,000 workers</button><button id="more">11,000 workers</button></div><hr>
 <div aria-live="polite"><small>Union members</small><div class="rate">1,030 → <span id="later"></span></div><strong id="flash"></strong></div><p class="sub">The count breaks even when the workforce grows by about 1.98%, assuming exact rates. The slider uses whole-person examples.</p></div>
+</section>
+<section id="prooflab">
+<small>From first answer to verified claim &nbsp; / &nbsp; Adaption C</small>
+<h2>Could your editor prove it?</h2>
+<p class="intro">An adapter trained on 1,069 verified examples reads the rates, dates and comparison. A checker then does the arithmetic. If two populations would reverse the headline, you get both examples and the question to ask next.</p>
+<div class="split"><article><small>Census · first attempt</small><h3>105 exact readings vs 21</h3><p>With three examples, the base model approved 21 unsupported claims. Two Worlds approved 37 supported claims and zero unsupported ones. We kept all 44 invalid responses. The new reviewer recovered every one without another model call.</p><a href="review.html">Inspect the 44 corrections ↗</a></article>
+<article><small>Electricity · exact fields after review</small><h3>48 geographies. 48 exact readings.</h3><p>We locked new claims using renewable electricity figures before running the models. With identical review, the three-example model got 39 exact and the plain base got 36. In 38 cases, rounding could affect the conclusion.</p><a href="review.html#energy">Compare all three readers ↗</a></article></div>
+<p class="sub">These controlled exercises use published figures and constructed claims. Read the original responses and every proposed edit. Human review remains essential.</p>
 </section>
 <section id="approvals">
 <small>First responses &nbsp; / &nbsp; 51 exercises using 2023–24 BLS figures</small>
@@ -73,11 +81,11 @@ section{margin:36px 0;padding-bottom:32px;border-bottom:1px solid var(--line)}se
 <small id="acsLabel"></small><h3 id="acsFacts"></h3><div class="row choices" id="acsKinds"><button>Count</button><button>Percentage points</button><button>Relative change</button></div>
 <div aria-live="polite"><p id="acsDraft"></p><b id="acsGold"></b><p id="acsProof"></p><div id="acsVerdicts"></div></div>
 <details><summary>Compare raw answers with the exact fields</summary><div id="acsRaw"></div></details>
-<details><summary>What did the separate review workflow change?</summary><div id="acsAssisted"></div></details>
+<details><summary>What did the earlier review workflow change?</summary><div id="acsAssisted"></div></details>
 <div class="sourcebox"><small>Check the source’s own figures · arithmetic only</small><p id="acsRounding"></p><div id="roundExtra"><button id="showRounding">Show a possible unrounded pair</button><p id="roundProof" hidden></p></div></div>
 </article>
 <div class="scroll"><table><thead><tr><th>First attempt</th><th>Exact fields / 153</th><th>Verdicts / 153</th><th>All three / 51</th><th>False approvals / 102</th><th>Invalid</th></tr></thead><tbody id="acsScores"></tbody></table></div>
-<details><summary>Secondary study · how many answers required intervention?</summary><p>The released workflow produced 147 correct proposals and six holds for Two Worlds. It changed or retried 48 cases, including one previously correct verdict that it held. I tested this workflow after seeing first-pass errors. Every system could retry an invalid program once. The same field checks then ran on every output. Every change needs a person to review it. Holds count as misses.</p>
+<details><summary>Earlier reviewer · inspect the six holds</summary><p>The earlier workflow produced 147 correct proposals and six holds for Two Worlds. It changed or retried 48 cases, including one previously correct verdict that it held. I tested this workflow after seeing first-pass errors. Every system could retry an invalid program once. The same field checks then ran on every output. Every change needs a person to review it. Holds count as misses.</p>
 <div class="scroll"><table><thead><tr><th>With review</th><th>Proposals correct / 153</th><th>Exact / 153</th><th>Retried</th><th>Changed or retried</th><th>Held</th><th>False approvals</th></tr></thead><tbody id="acsReviewScores"></tbody></table></div><a href="newsroom/acs_review/receipts.json">Inspect the complete review log</a></details>
 <p class="sub">The test uses rates from an unused publisher. The 153 drafts are original exercises across 51 jurisdictions, with three repeated wording patterns. All 51 rate pairs are absent from the training set. The same jurisdictions appeared in the labor studies. No retries or field corrections. Invalid responses count as misses. Exact fields are the primary measure.</p>
 <p class="sub">The displayed rates are treated as exact for these questions. In 15 of 51 rows the displayed subtraction differs from the published change. Try the rounding filter above. The Census Bureau calculates differences before rounding. These examples do not establish real counts or statistical significance.</p>

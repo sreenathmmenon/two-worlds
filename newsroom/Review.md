@@ -1,5 +1,7 @@
 # Two Worlds for the numbers desk
 
+[Explore the latest ten-study review](https://sreenathmenon.com/two-worlds/review.html) · [Methods, source data and reproduction](https://github.com/sreenathmmenon/two-worlds/blob/main/Review.md)
+
 ## Start with the released model
 
 [Try the investigation](https://sreenathmenon.com/two-worlds/) to inspect recorded responses without downloading a model. For a fresh claim, download the [specialist adapter and inference code](https://huggingface.co/sreenathmmenon/Two-Worlds-Qwen3.5-4B) and follow its model card. Run `python3 -S verify_results.py` from the [source repository](https://github.com/sreenathmmenon/two-worlds) with Python 3.12 or newer to reproduce the published scores offline.

@@ -22,6 +22,26 @@ A return rate rises from 20% to 30%. Did more readers come back? With 100 reader
 
 When a draft claims that more people returned, the crucial question is whether the evidence supplies two counts or just two rates. This adapter translates a short English excerpt and a draft claim into a typed arithmetic problem. The supplied checker can construct two hypothetical populations when either outcome is possible.
 
+## A newsroom test you can challenge
+
+[**Change one denominator**](https://sreenathmenon.com/two-worlds/) · [**Inspect every correction**](https://sreenathmenon.com/two-worlds/review.html) · [**Reproduce all ten studies**](https://github.com/sreenathmmenon/two-worlds/blob/main/Review.md)
+
+A reporter sees a falling percentage. An editor wants to know whether the number of people fell. Two Worlds can show two populations that fit the same rates and give opposite answers. That gives the editor a precise follow-up question before publication.
+
+**What the fine-tune learned.** On 153 Census exercises published before inference, the Adaption specialist extracted every field correctly **105 times on the first attempt**, compared with 21 for the same base given three examples and 3 for the plain base. It approved 37 supported drafts and **zero of 102** contradicted or undecidable ones. The three-example model approved 23 supported drafts and 21 others.
+
+**What the reviewer adds.** Every reader gets the same arithmetic checker and review rules. Compare the full extraction, including the unit, direction and threshold, so a lucky verdict earns no credit in this table.
+
+| Exact readings after review | Plain 4B | Three examples | Two Worlds |
+| --- | ---: | ---: | ---: |
+| Renewable electricity, 48 geographies | 36 | 39 | **48 / 48** |
+| New synthetic rate pairs | 34 | 36 | **60 / 60** |
+| Census development replay | 71 | 58 | **153 / 153** |
+
+I kept all 44 invalid Census generations. The reviewer recovered 30 percentage-point readings and 14 count readings **without another model call**. Then I froze the electricity test locally before generation. Across those 48 constructed claims, the new reviewer raised correct percentage-point verdicts from 19/36 to 36/36 for the specialist. It used two retries overall. The synthetic replay used one. None of the 108 new rate pairs appeared in training.
+
+The studies test arithmetic on displayed values. In the electricity test, 38 verdicts could change if the one-decimal inputs were rounded. The [review lab](https://sreenathmenon.com/two-worlds/review.html#energy) flags them. The live reader also holds conflicting units uncovered after the comparison. That safeguard left all 907 specialist records unchanged. The studies share some formats and cannot establish accuracy on arbitrary news articles.
+
 ## First responses on a new source
 
 I [froze 153 exercises before inference](https://github.com/sreenathmmenon/two-worlds/commit/d628847308a76370854b9e5d38e12de06dd66fb7) using [US Census Bureau rates](https://www2.census.gov/library/publications/2025/demo/acsbr-024.pdf#page=8) from a new publisher and topic. For every state and D.C., I wrote three drafts about the same two rates. None of the 51 pairs appeared in the adapter training set.
@@ -35,7 +55,7 @@ I [froze 153 exercises before inference](https://github.com/sreenathmmenon/two-w
 | False approvals out of 102 | 13 | 21 | **0** |
 | Invalid readings counted as misses | 117 | 18 | 44 |
 
-**What review costs.** The prompted base led on percentage-point drafts, 44 to 20. Two Worlds led on relative changes, 50 to 26. A separate replay gave each system one retry on invalid output and identical validation rules. Two Worlds produced 147 correct proposals versus 61 prompted and 73 plain. It changed or retried 48 cases and held six, including one originally correct decision. The system still requires editorial review.
+**Earlier review experiment.** The prompted base led on percentage-point drafts, 44 to 20. Two Worlds led on relative changes, 50 to 26. A separate replay gave each system one retry on invalid output and identical validation rules. Two Worlds produced 147 correct proposals versus 61 prompted and 73 plain. It changed or retried 48 cases and held six, including one originally correct decision. The system still requires editorial review.
 
 On the first attempt, Two Worlds approved 37 of the 51 supported drafts. It approved none of the 102 contradicted or undecidable ones. Of the 46 misses, 44 failed validation and two were wrong decisions. The claims use templates, the jurisdictions recur, and the rates are treated as exact for arithmetic. This test cannot establish safety on unscripted articles. [Inspect all three models](https://sreenathmenon.com/two-worlds/#census) · [Download the decisions](https://github.com/sreenathmmenon/two-worlds/blob/main/newsroom/acs/decisions.csv)
 
@@ -73,7 +93,7 @@ I then froze an additional [2023–24 test](https://www.bls.gov/news.release/arc
 
 With one retry for each invalid output and the same field review available to all three systems, the specialist and checker produced 51 correct decisions and 51 exact interpretations on these 51 later-release cases. The three-example system got 28 decisions and 14 exact interpretations. The plain system got 24 and 17. C used nine retries. Nine comparison checks changed a reading, seven of them on retried cases. Eleven distinct items involved intervention. This supplementary comparison was added after seeing first-pass results. It describes an assisted system on this particular release. It cannot establish perfect performance on new inputs.
 
-## What the retry changes
+## Earlier retry experiment
 
 A single retry on all seven invalid readings across the 204-claim and 36-claim studies recovered seven correct programs. Every first-attempt score above still counts those failures. On 120 signed comparisons the raw model gave 50 correct decisions. Retrying all 48 invalid responses yielded 75 correct, including 23 newly issued wrong decisions. With a separate magnitude-direction rule this became 113 correct with zero false approvals on replay. Those are retrospective system results. Always check the actual interpretation.
 

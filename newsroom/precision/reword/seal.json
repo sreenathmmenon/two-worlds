@@ -1,0 +1,20 @@
+{
+  "newsroom/precision_run.py": "f5562aa8ccb33e1f1e051ee672b1dc3029a267e24ae998287a805dd9af36a1f1",
+  "newsroom/engine.py": "18f60834a0a16794b604ecb24530afc0234d35b97ad8143d8c463217dc8882d1",
+  "newsroom/reading.py": "86326bec43566af68bc45f0067f963e697b10cbe139352764303b39f64ed1781",
+  "newsroom/direction.py": "fd5870df1c21e5634b25bbcccd70a39a5824e5e133e25de1ec44e62c3b014d28",
+  "newsroom/count_review.py": "6820acef3d99980a12621d4d8784c27fe6d3dcf8d370421e178062ff31686ca8",
+  "newsroom/review_rules.py": "2f699197d24e68a3818ca925362ce24a89275a88f5640b26542017d48460db26",
+  "newsroom/retry/training-prompt.txt": "8f2c6e7011005777590b32ccaa0ab45d4635f4a8d92c5f5ef1f5fffdd19b4b11",
+  "newsroom/specialist77/checkpoint.json": "aa0bd48ddb694cbed26c176cb06ae726ab43a4d63c4d8130e950a741647555e7",
+  "newsroom/specialist77/adapter_config.json": "9f54dc30819501798cdb5160251b30a67f9eb45a825824759c1a4cbd4e7d6467",
+  "newsroom/base-lock.json": "36f2153236c2540806819cbbe01413c7cbde1928c57d8d65ecd5a5476dec2e6f",
+  "proof.py": "3779b9489275d852ceee7484610fc04b06ecebc5a53eda472658fef54db9d189",
+  "score.py": "bba162b887fac1b7446ea16dfecb39e8b1b571fb57168a9d926f00a5d48dcbad",
+  "verify.py": "b9ef6343853c91f8055d32694d86077dfb30fd24a60f8870e2902b9bbceb2f00",
+  "data/examples.json": "56497da07ab9652339c243c4edc73722f5934aec720547c20aea07b402c3a96e",
+  "newsroom/precision/reword/Protocol.md": "4defcaaae56e61191b6436173770a4f982bcbf78122b20a140aa90f90ff995be",
+  "newsroom/precision/reword/prompts.jsonl": "7b16474d19aecefb87e294d15517ed5823220c0e3f756e6e4b4bca431f6abd00",
+  "newsroom/acs/gold.jsonl": "846d79dafcf3181b85a637babe341cb73275111d3691e3d4809ff0ae6ab85500",
+  "newsroom/acs/specialist.jsonl": "1f51e557aea662b234f7741a2e09ac01fae161b9e7a8dbf32560e2a27926dad7"
+}

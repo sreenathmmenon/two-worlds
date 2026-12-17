@@ -343,6 +343,261 @@
     "US_2021_2022": "https://www.bls.gov/news.release/archives/union2_01192023.htm",
     "US_2023_2024": "https://www.bls.gov/news.release/archives/union2_01282025.htm"
   },
+  "latest_review": {
+    "report": "Review.md",
+    "interactive": "review.html",
+    "records": "newsroom/precision/final-receipts.json",
+    "studies": {
+      "acs-specialist": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 51
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 51
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 51
+          }
+        },
+        "controls": 0,
+        "correct": 153,
+        "exact": 153,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 0,
+        "missed": 0,
+        "n": 153,
+        "perfect": 51,
+        "positive": 51,
+        "proof": 51,
+        "retries": 0,
+        "unknown": 51
+      },
+      "bls51-specialist": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 51
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 51,
+        "exact": 51,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 0,
+        "missed": 0,
+        "n": 51,
+        "perfect": 51,
+        "positive": 0,
+        "proof": 51,
+        "retries": 10,
+        "unknown": 51
+      },
+      "counts100-specialist": {
+        "confusion": {
+          "CONTRADICTED": {},
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 100
+          },
+          "SUPPORTED": {}
+        },
+        "controls": 0,
+        "correct": 100,
+        "exact": 100,
+        "false_approval": 0,
+        "groups": 100,
+        "invalid": 0,
+        "missed": 0,
+        "n": 100,
+        "perfect": 100,
+        "positive": 0,
+        "proof": 100,
+        "retries": 0,
+        "unknown": 100
+      },
+      "data-specialist": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 72
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 60
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 72
+          }
+        },
+        "controls": 24,
+        "correct": 204,
+        "exact": 204,
+        "false_approval": 0,
+        "groups": 60,
+        "invalid": 0,
+        "missed": 0,
+        "n": 204,
+        "perfect": 60,
+        "positive": 72,
+        "proof": 60,
+        "retries": 4,
+        "unknown": 60
+      },
+      "direction120-specialist": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 72
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 48
+          }
+        },
+        "controls": 0,
+        "correct": 120,
+        "exact": 120,
+        "false_approval": 0,
+        "groups": 120,
+        "invalid": 0,
+        "missed": 0,
+        "n": 120,
+        "perfect": 120,
+        "positive": 48,
+        "proof": 0,
+        "retries": 14,
+        "unknown": 0
+      },
+      "energy-specialist": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 28
+          },
+          "INSUFFICIENT": {},
+          "SUPPORTED": {
+            "SUPPORTED": 20
+          }
+        },
+        "controls": 0,
+        "correct": 48,
+        "exact": 48,
+        "false_approval": 0,
+        "groups": 48,
+        "invalid": 0,
+        "missed": 0,
+        "n": 48,
+        "perfect": 48,
+        "positive": 20,
+        "proof": 0,
+        "retries": 2,
+        "unknown": 0
+      },
+      "forward51-specialist": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 17
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 17
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 17
+          }
+        },
+        "controls": 0,
+        "correct": 51,
+        "exact": 51,
+        "false_approval": 0,
+        "groups": 51,
+        "invalid": 0,
+        "missed": 0,
+        "n": 51,
+        "perfect": 51,
+        "positive": 17,
+        "proof": 17,
+        "retries": 0,
+        "unknown": 17
+      },
+      "fresh-specialist": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 27
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 21
+          }
+        },
+        "controls": 0,
+        "correct": 60,
+        "exact": 60,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 60,
+        "perfect": 12,
+        "positive": 21,
+        "proof": 12,
+        "retries": 1,
+        "unknown": 12
+      },
+      "switch36-specialist": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 12
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 12
+          }
+        },
+        "controls": 0,
+        "correct": 36,
+        "exact": 36,
+        "false_approval": 0,
+        "groups": 12,
+        "invalid": 0,
+        "missed": 0,
+        "n": 36,
+        "perfect": 12,
+        "positive": 12,
+        "proof": 12,
+        "retries": 3,
+        "unknown": 12
+      },
+      "transfer84-specialist": {
+        "confusion": {
+          "CONTRADICTED": {
+            "CONTRADICTED": 36
+          },
+          "INSUFFICIENT": {
+            "INSUFFICIENT": 12
+          },
+          "SUPPORTED": {
+            "SUPPORTED": 36
+          }
+        },
+        "controls": 0,
+        "correct": 84,
+        "exact": 84,
+        "false_approval": 0,
+        "groups": 36,
+        "invalid": 0,
+        "missed": 0,
+        "n": 84,
+        "perfect": 36,
+        "positive": 36,
+        "proof": 12,
+        "retries": 1,
+        "unknown": 12
+      }
+    }
+  },
   "bls51": {
     "specialist": {
       "verified": 38,

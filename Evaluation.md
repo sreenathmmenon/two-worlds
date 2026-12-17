@@ -1,5 +1,7 @@
 # Two Worlds · What an editor can verify
 
+[Explore the latest ten-study review](https://sreenathmenon.com/two-worlds/review.html) · [Methods, source data and reproduction](https://github.com/sreenathmmenon/two-worlds/blob/main/Review.md)
+
 For the current release, see the [new Census study](newsroom/acs/Results.md), [specialist results](README.md) and [scorecard](scorecard.json). The comparisons below describe the earlier auditor and independent adapter.
 
 **The Adaption model solved 30 of 100 blind groups. The strongest prompt baseline solved six.** Each group needs three correct answers, including a draft that should be accepted, one that should be rejected and one that needs more information. A second, separately trained Colab system then tackled the harder problem of proving why the information was insufficient.

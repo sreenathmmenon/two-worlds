@@ -6,6 +6,26 @@
 
 Choose an answer, switch the second workforce from 10,000 to 11,000 and reveal the published estimates. The interactive report uses recorded model responses. All of its calculations run in the browser.
 
+## A newsroom test you can challenge
+
+[**Change one denominator**](https://sreenathmenon.com/two-worlds/) · [**Inspect every correction**](https://sreenathmenon.com/two-worlds/review.html) · [**Reproduce all ten studies**](https://github.com/sreenathmmenon/two-worlds/blob/main/Review.md)
+
+A reporter sees a falling percentage. An editor wants to know whether the number of people fell. Two Worlds can show two populations that fit the same rates and give opposite answers. That gives the editor a precise follow-up question before publication.
+
+**What the fine-tune learned.** On 153 Census exercises published before inference, the Adaption specialist extracted every field correctly **105 times on the first attempt**, compared with 21 for the same base given three examples and 3 for the plain base. It approved 37 supported drafts and **zero of 102** contradicted or undecidable ones. The three-example model approved 23 supported drafts and 21 others.
+
+**What the reviewer adds.** Every reader gets the same arithmetic checker and review rules. Compare the full extraction, including the unit, direction and threshold, so a lucky verdict earns no credit in this table.
+
+| Exact readings after review | Plain 4B | Three examples | Two Worlds |
+| --- | ---: | ---: | ---: |
+| Renewable electricity, 48 geographies | 36 | 39 | **48 / 48** |
+| New synthetic rate pairs | 34 | 36 | **60 / 60** |
+| Census development replay | 71 | 58 | **153 / 153** |
+
+I kept all 44 invalid Census generations. The reviewer recovered 30 percentage-point readings and 14 count readings **without another model call**. Then I froze the electricity test locally before generation. Across those 48 constructed claims, the new reviewer raised correct percentage-point verdicts from 19/36 to 36/36 for the specialist. It used two retries overall. The synthetic replay used one. None of the 108 new rate pairs appeared in training.
+
+The studies test arithmetic on displayed values. In the electricity test, 38 verdicts could change if the one-decimal inputs were rounded. The [review lab](https://sreenathmenon.com/two-worlds/review.html#energy) flags them. The live reader also holds conflicting units uncovered after the comparison. That safeguard left all 907 specialist records unchanged. The studies share some formats and cannot establish accuracy on arbitrary news articles.
+
 ## Which headlines would you approve?
 
 On a separate [51-claim labor study](https://sreenathmenon.com/two-worlds/#approvals), the three-example model and Two Worlds each approved 13 claims. **Five of the prompt’s approvals and all 13 of the specialist’s were supported.** Only one approval overlapped. Two specialist approvals had incorrect fields despite the correct verdict. Nine invalid first responses counted as misses.
@@ -25,7 +45,7 @@ I [froze 153 exercises before inference](https://github.com/sreenathmmenon/two-w
 | False approvals out of 102 | 13 | 21 | **0** |
 | Invalid readings counted as misses | 117 | 18 | 44 |
 
-**What review costs.** The prompted base led on percentage-point drafts, 44 to 20. Two Worlds led on relative changes, 50 to 26. A separate replay gave each system one retry on invalid output and identical validation rules. Two Worlds produced 147 correct proposals versus 61 prompted and 73 plain. It changed or retried 48 cases and held six, including one originally correct decision. The system still requires editorial review.
+**Earlier review experiment.** The prompted base led on percentage-point drafts, 44 to 20. Two Worlds led on relative changes, 50 to 26. A separate replay gave each system one retry on invalid output and identical validation rules. Two Worlds produced 147 correct proposals versus 61 prompted and 73 plain. It changed or retried 48 cases and held six, including one originally correct decision. The system still requires editorial review.
 
 On the first attempt, Two Worlds approved 37 of the 51 supported drafts. It approved none of the 102 contradicted or undecidable ones. Of the 46 misses, 44 failed validation and two were wrong decisions. The claims use templates, the jurisdictions recur, and the rates are treated as exact for arithmetic. This test cannot establish safety on unscripted articles. [Inspect all three models](https://sreenathmenon.com/two-worlds/#census) · [Download the decisions](https://github.com/sreenathmmenon/two-worlds/blob/main/newsroom/acs/decisions.csv)
 
@@ -56,10 +76,10 @@ One retry plus identical field checks yielded 51/51 correct decisions on the lat
 Download the [source ZIP](https://github.com/sreenathmmenon/two-worlds/archive/refs/heads/main.zip), extract it and open `Start here.html` offline. With Python 3.12 or newer, run this from the extracted folder.
 
 ```sh
-python3 -S verify_results.py
+python3 -BS verify_precision.py
 ```
 
-This checks SHA-256 hashes and recomputes scores from stored responses in a temporary folder. It needs neither weights nor network access. See [the evaluation protocol](newsroom/specialist77/Protocol.md) and [later test design](newsroom/forward51/Protocol.md).
+This verifies all ten studies, the review versions and the additional unit check. It checks SHA-256 hashes and recomputes scores from stored responses in a temporary folder. It needs neither weights nor network access. See [the evaluation protocol](newsroom/specialist77/Protocol.md) and [later test design](newsroom/forward51/Protocol.md).
 
 ## Run a new claim
 

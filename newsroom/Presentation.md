@@ -8,9 +8,9 @@
 | 12–24s | Switch 10,000 to 11,000 | “The same rates allow 1,030 members to turn into 1,010 or 1,111. Only the size of the workforce changed.” |
 | 24–32s | Reveal the published counts | “In the actual BLS release, the estimate rose by 273,000. That’s what a missing denominator can hide.” |
 | 32–46s | Thirteen approvals | “Each system approved 13 headlines on later BLS exercises. The prompt backed five correctly. Two Worlds backed all 13 correctly. There were nine invalid responses. They count as misses.” |
-| 46–61s | Select Michigan | “This draft turned an increase in share into an increase in people. The prompt approved it. The trained model read the missing totals correctly. Our shared checker can exhibit both outcomes.” |
-| 61–77s | Census · California | “I froze another publisher’s figures before running the models. On 153 new exercises, Two Worlds extracted every field 105 times, versus 21 with examples and 3 without. Forty-four responses failed validation. Open any one.” |
-| 77–90s | Reveal possible unrounded rates | “The table shows 6.4% and 5.9%. Why does the Census Bureau report a drop of 0.4 points? It used the original estimates. We can show a pair that makes all three numbers true.” |
+| 46–61s | [Census](../review.html) | “I fine-tuned a 4B model on 1,069 verified examples. It extracted every field on 105 Census drafts. The three-example prompt managed 21. You can inspect every one of our 44 invalid answers here.” |
+| 61–74s | Open a repeated-field response | “We recovered all 44 without calling the model again. You can read the rejected response, the correction, and the arithmetic side by side. I wanted a tougher test.” |
+| 74–90s | [Electricity](../review.html#energy) | “I locked fresh claims across 48 geographies. With the same review, our system matched every field on 48, versus 39 and 36. See this rounding warning? Even a perfect calculation can need more precise inputs.” |
 
 ## The model and the arithmetic
 
@@ -24,7 +24,7 @@ Open the **later publication** section for the separate BLS follow-up. Point out
 
 **What did training change?** On 204 reused synthetic claims it recovered every field on 200, versus 94 with three examples. In 34 cases both outputs parsed but only the specialist reached the correct decision. Show the paired filter in the walkthrough.
 
-**What did the rules add?** In a retrospective replay the count-field checks increased the first BLS study from 38 to 50 exact proofs. They also made 12 proposals requiring human inspection. They leave Indiana unresolved. Separately, one retry with the training instruction recovered the four rejected controls and three denominator examples. The raw metrics stay in the first column.
+**What did the rules add?** In a retrospective replay the count-field checks increased the first BLS study from 38 to 50 exact proofs. They also made 12 proposals requiring human inspection. The latest year check resolves Indiana and Hawaii. See the [paired comparison](../Review.md). Separately, one retry with the training instruction recovered the four rejected controls and three denominator examples. The raw metrics stay in the first column.
 
 **What would you measure next?** With an editor, measure false approvals, missed valid claims, minutes to check each claim and time spent resolving review flags. There has been no newsroom pilot. The measured benefit is error detection on controlled exercises.
 
@@ -32,4 +32,14 @@ Open the **later publication** section for the separate BLS follow-up. Point out
 
 ## Short project description
 
-A drop in the union membership rate from 10.3% to 10.1% hid an increase of 273,000 members. Two Worlds helps editors spot when a headline goes beyond the evidence. I trained Qwen3.5-4B with Adaption AutoScientist on 1,069 verified examples. The model extracts the figures and the comparison. An arithmetic checker constructs two populations that satisfy the same figures and reverse the headline. Across 50 US states and D.C., the specialist and checker produced 38 independently verified proofs, versus 14 with three demonstrations and zero for the base. In a balanced follow-up using the next two years of rates, it answered 42 of 51 correctly versus 24 and 14. The offline report lets you inspect every response, the source figures and the failures, then reproduce the results with one command.
+The US union membership rate fell. Membership rose by 273,000. Would your AI have caught the headline before it went to print?
+
+Two Worlds gives editors a proof they can challenge. At 10.3%, 10,000 workers means 1,030 members. At 10.1%, 10,000 workers means 1,010 members, but 11,000 means 1,111. Same rates. Opposite headlines. The editor learns exactly which evidence to request.
+
+Adaption Visualize exposed 55 rewrites that changed the verdict. I checked 1,069 training examples with Adaptive Data and an independent verifier, then fine-tuned Qwen3.5-4B with AutoScientist. The adapter extracts numbers, units and comparisons. A shared arithmetic checker tests the claim and constructs counterexamples.
+
+On 153 Census exercises frozen before inference, Two Worlds extracted every field on 105 first attempts vs 21 with three examples and 3 for the plain base. It made zero false approvals vs 21 with examples. I kept all 44 invalid responses visible. The new reviewer recovered all 44 without a retry.
+
+Then I locked a test using renewable electricity figures from 48 geographies. With identical review, Two Worlds got every field right on 48/48 vs 39 and 36. It got 60/60 on a separate synthetic challenge. None of the 108 rate pairs appeared in training.
+
+Try the live investigation. Change one denominator, reveal the published counts, then inspect the model output, every intervention and the proof. One offline command checks all ten studies.

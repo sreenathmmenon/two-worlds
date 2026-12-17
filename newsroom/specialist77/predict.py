@@ -8,7 +8,7 @@ if not (folder / "engine.py").exists():
     sys.path.insert(0, str(folder.parent))
 from engine import Reader
 from proof import SCHEMA
-from reading import review_reading
+from precision_safe import review as review_reading
 
 
 def main():

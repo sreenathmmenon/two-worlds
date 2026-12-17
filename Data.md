@@ -1,5 +1,7 @@
 # From a headline to a testable claim
 
+[Explore the latest ten-study review](https://sreenathmenon.com/two-worlds/review.html) · [Methods, source data and reproduction](https://github.com/sreenathmmenon/two-worlds/blob/main/Review.md)
+
 A library reports that returning readers rose from 20% to 30% of readership. Hold the sentence “More readers returned” fixed. Change only the available totals.
 
 | Earlier and later totals | Earlier and later counts | Decision |
