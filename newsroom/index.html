@@ -17,9 +17,29 @@ aside{background:#fffef9;border:1px solid var(--line);padding:clamp(19px,2.4vw,3
 #why,#empty p{margin-top:12px}.cases{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:17px}.card{background:#e8f1e3;border-radius:6px;padding:14px;display:grid;gap:8px}.card+div{background:#f9e9de}.card strong{font:28px Georgia}.card span{font-size:13px}.copy{border-top:1px solid var(--line);margin:18px 0;padding-top:16px}.copy h3{margin-top:7px}.copy p{margin:10px 0}#provenance{font-size:13px;margin-top:6px}#reveal{margin-top:16px;padding:13px 15px;background:#e3f0ea;border-radius:6px}.source{padding-top:14px}.source h3{margin:6px 0 8px}summary{cursor:pointer;font-weight:600;font-size:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f3ec;font:13px/1.5 monospace;padding:13px}footer{border-top:1px solid var(--line);padding:15px 0}footer p,form p{font-size:13px}
 [hidden]{display:none!important}:focus-visible{outline:3px solid #d07a36;outline-offset:3px}
 @media(max-width:800px){section,.grid{display:block}section p,aside{margin-top:18px}nav small{font-size:9px;max-width:100px;text-align:right}.logo{font-size:25px}.cases{grid-template-columns:1fr}h2{font-size:32px}section{padding:25px 0}.grid{margin:20px 0}}
+#guide article{display:grid;gap:14px;align-content:start;background:#fffef9;padding:clamp(20px,3vw,38px);border-radius:9px;border:1px solid var(--line)}
+#guide article+article{background:#e8f1e3}
+#guide a{font-weight:600}
+@media(max-width:800px){#guide article+article{margin-top:18px}}
 </style>
-</head><body><header><nav><div class="logo"><i class="mark"></i>Two Worlds</div><small>Numbers desk &nbsp; / &nbsp; Local inference</small></nav></header>
-<main><section><h1>Can we print this?</h1><p>Give the desk two rates and a headline. See what the numbers establish and which facts an editor still needs.</p></section>
+</head><body><header><nav><div class="logo"><i class="mark"></i>Two Worlds</div><small id="edition">Numbers desk</small></nav></header>
+<main id="guide">
+<section><h1>Can we print this?</h1><p>Two Worlds checks whether a headline follows from the figures in a story.</p></section>
+<div class="grid">
+<article><small>Interactive investigation</small>
+<h2>One rate fell. Did the count fall too?</h2>
+<p>Change the size of the workforce, reveal the published figures and compare the three models’ recorded answers.</p>
+<p><a href="../index.html">Try the investigation →</a></p>
+</article>
+<article><small>Check a new headline</small>
+<h2>Run the model locally</h2>
+<p>Download the Two Worlds adapter and inference code. The model card includes steps for Apple Silicon and CUDA.</p>
+<p><a href="https://huggingface.co/sreenathmmenon/Two-Worlds-Qwen3.5-4B">Open the model card →</a></p>
+</article>
+</div>
+<footer><a href="specialist77/Judge%20walkthrough.html">Inspect individual responses</a> · <a href="field500/Read%20the%20evidence.html">Explore 500 field claims</a></footer>
+</main>
+<main id="localDesk" hidden><section><h1>Can we print this?</h1><p>Give the desk two rates and a headline. See what the numbers establish and which facts an editor still needs.</p></section>
 <div class="grid"><form id="form">
 <small>Start with a story</small><div class="presets" id="presets"></div>
 <label for="ev">Evidence · earlier rate first</label><textarea id="ev" rows="5" maxlength="1400" required></textarea>
@@ -40,7 +60,11 @@ aside{background:#fffef9;border:1px solid var(--line);padding:clamp(19px,2.4vw,3
 <div class="row copy"><button type="button" id="download">Download report ↓</button><small id="time"></small></div></div></aside></div>
 <footer><p><a href="https://www.ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/housingenglandandwales/census2021" rel="noreferrer" target="_blank">Census source ↗</a> &nbsp; England and Wales, 2011–2021. Census questions withhold totals. All example worlds are hypothetical. The library is illustrative. <a href="https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS?format=json&amp;date=2014:2023&amp;per_page=10000" rel="noreferrer" target="_blank">Philippines energy figures (PHL, World Bank API) ↗</a> are rounded for the exercise. Live inference uses a 4-bit base and may differ from the recorded GPU runs.</p></footer></main>
 <script>
+if(location.origin==='http://127.0.0.1:8746'){
 const $=id=>document.getElementById(id)
+$('guide').hidden=true
+$('localDesk').hidden=false
+$('edition').textContent='Numbers desk / Local inference'
 const ons='The share of households in England and Wales owning their home fell from 64.3% in 2011 to 62.5% in 2021. Neither household total is supplied.'
 const scenes=[['Census',ons,'Fewer households owned their home in 2021.'],['Unit trap',ons,'The share fell by 1.8% relative to 2011.'],['Library','Last year 20% of the 500 library members returned. This year 30% of the 200 members returned.','More members returned this year.'],['A decline','The renewable share of final energy consumption in the Philippines went from 32.4% in 2014 to 28.0% in 2021. No totals were supplied.','The share fell by more than 15.6% relative to its initial value.'],['Your own','','']]
 let report
@@ -83,4 +107,5 @@ $('form').onsubmit=async e=>{
  finally{for(let el of $('form').elements)el.disabled=false}
 }
 $('download').onclick=()=>{if(!report)return;let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}));link.download='Two-Worlds-review.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)}
+}
 </script></body></html>
