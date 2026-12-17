@@ -1,0 +1,460 @@
+model,case,draft,reference,prediction,exact_fields
+plain,Nevada-count,The number of uninsured residents fell.,INSUFFICIENT,INVALID,False
+plain,Hawaii-count,The uninsured population grew.,INSUFFICIENT,INVALID,False
+plain,Montana-relative,The uninsured share rose by more than 2.38%.,SUPPORTED,INVALID,False
+plain,Washington-relative,The uninsured share rose by more than 4.76%.,CONTRADICTED,INVALID,False
+plain,Wyoming-count,The uninsured population shrank.,INSUFFICIENT,CONTRADICTED,False
+plain,Arizona-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+plain,Kentucky-points,The uninsured share rose by more than 0.7 percentage points.,SUPPORTED,INVALID,False
+plain,Virginia-relative,The share without coverage rose by more than 3.91%.,SUPPORTED,INVALID,False
+plain,Vermont-count,More people were uninsured.,INSUFFICIENT,INVALID,False
+plain,Indiana-relative,The uninsured share rose by more than 4.35%.,SUPPORTED,INVALID,False
+plain,Kansas-count,The number of uninsured residents fell.,INSUFFICIENT,INVALID,False
+plain,Rhode Island-points,The uninsured rate rose by over 0.05 percentage points.,SUPPORTED,INVALID,False
+plain,Mississippi-relative,The uninsured rate fell by over 2.91%.,SUPPORTED,CONTRADICTED,False
+plain,Massachusetts-relative,The uninsured rate rose by over 11.54%.,CONTRADICTED,SUPPORTED,False
+plain,North Dakota-count,The number of uninsured residents fell.,INSUFFICIENT,INVALID,False
+plain,Connecticut-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+plain,Oregon-relative,The share without coverage fell by more than 8.18%.,CONTRADICTED,SUPPORTED,False
+plain,Maryland-points,The change was exactly 0 percentage points.,SUPPORTED,INVALID,False
+plain,Virginia-count,The number of uninsured residents fell.,INSUFFICIENT,INVALID,False
+plain,Maryland-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+plain,North Carolina-points,The uninsured rate fell by over 0.3 percentage points.,SUPPORTED,SUPPORTED,True
+plain,Washington-count,The uninsured population grew.,INSUFFICIENT,INVALID,False
+plain,New Jersey-points,The uninsured rate rose by over 0.75 percentage points.,CONTRADICTED,INVALID,False
+plain,Minnesota-count,The uninsured population grew.,INSUFFICIENT,INVALID,False
+plain,Oregon-points,The share without coverage fell by more than 0.15 percentage points.,SUPPORTED,SUPPORTED,False
+plain,South Dakota-relative,The uninsured share fell by more than 3.61%.,CONTRADICTED,CONTRADICTED,False
+plain,Idaho-relative,The uninsured rate rose by over 1.69%.,SUPPORTED,INVALID,False
+plain,Utah-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+plain,Connecticut-relative,The uninsured rate rose by over 0.88%.,SUPPORTED,SUPPORTED,False
+plain,Montana-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+plain,Oklahoma-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+plain,Hawaii-relative,The uninsured share rose by more than 14.06%.,CONTRADICTED,INVALID,False
+plain,California-points,The share without coverage fell by more than 0.75 percentage points.,CONTRADICTED,SUPPORTED,False
+plain,Pennsylvania-relative,The uninsured share rose by more than 3.7%.,SUPPORTED,INVALID,False
+plain,Kentucky-count,The uninsured population grew.,INSUFFICIENT,INVALID,False
+plain,New Hampshire-relative,The uninsured share fell by more than 6.38%.,CONTRADICTED,SUPPORTED,False
+plain,Georgia-relative,The share without coverage rose by more than 2.63%.,SUPPORTED,INVALID,False
+plain,New York-relative,The uninsured share rose by more than 2.08%.,SUPPORTED,INVALID,False
+plain,Vermont-points,The uninsured rate rose by over 0.4 percentage points.,SUPPORTED,INVALID,False
+plain,North Dakota-relative,The share without coverage rose by more than 17.78%.,SUPPORTED,INVALID,False
+plain,Wyoming-relative,The uninsured share fell by more than 1.87%.,SUPPORTED,CONTRADICTED,False
+plain,Maine-points,The share without coverage fell by more than 0.2 percentage points.,SUPPORTED,INVALID,False
+plain,Idaho-points,The uninsured rate rose by over 0.45 percentage points.,CONTRADICTED,INVALID,False
+plain,South Dakota-count,The uninsured population grew.,INSUFFICIENT,INVALID,False
+plain,Pennsylvania-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+plain,New Mexico-points,The share without coverage rose by more than 0.5 percentage points.,SUPPORTED,INVALID,False
+plain,Wyoming-points,The uninsured share fell by more than 0.6 percentage points.,CONTRADICTED,INVALID,False
+plain,Delaware-points,The share without coverage rose by more than 0.2 percentage points.,SUPPORTED,INVALID,False
+plain,Kansas-relative,The share without coverage rose by more than 0.6%.,SUPPORTED,INVALID,False
+plain,Pennsylvania-points,The uninsured share rose by more than 0.6 percentage points.,CONTRADICTED,INVALID,False
+plain,Nebraska-points,The uninsured rate rose by over 0.5 percentage points.,SUPPORTED,INVALID,False
+plain,Minnesota-points,The uninsured share rose by more than 0.45 percentage points.,SUPPORTED,INVALID,False
+plain,Nevada-relative,The share without coverage rose by more than 2.78%.,SUPPORTED,INVALID,False
+plain,Maryland-relative,The uninsured rate rose by more than 0.1%.,CONTRADICTED,INVALID,False
+plain,Missouri-points,The share without coverage rose by more than 0.1 percentage points.,SUPPORTED,INVALID,False
+plain,Arkansas-count,More people were uninsured.,INSUFFICIENT,INVALID,False
+plain,Indiana-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+plain,Alabama-relative,The uninsured rate fell by over 1.76%.,SUPPORTED,CONTRADICTED,False
+plain,Washington-points,The uninsured share rose by more than 0.1 percentage points.,SUPPORTED,INVALID,False
+plain,Maine-relative,The share without coverage fell by more than 10.17%.,CONTRADICTED,SUPPORTED,False
+plain,Hawaii-points,The uninsured share rose by more than 0.15 percentage points.,SUPPORTED,INVALID,False
+plain,Delaware-relative,The share without coverage rose by more than 9.23%.,CONTRADICTED,INVALID,False
+plain,Vermont-relative,The uninsured rate rose by over 35.29%.,CONTRADICTED,INVALID,False
+plain,New Hampshire-points,The uninsured share fell by more than 0.1 percentage points.,SUPPORTED,INVALID,False
+plain,Illinois-relative,The share without coverage rose by more than 16.94%.,CONTRADICTED,SUPPORTED,False
+plain,Nebraska-relative,The uninsured rate rose by over 24.59%.,CONTRADICTED,INVALID,False
+plain,South Dakota-points,The uninsured share fell by more than 0.1 percentage points.,SUPPORTED,INVALID,False
+plain,Kentucky-relative,The uninsured share rose by more than 38.89%.,CONTRADICTED,INVALID,False
+plain,Maine-count,The number of uninsured residents rose.,INSUFFICIENT,INVALID,False
+plain,Louisiana-points,The uninsured rate rose by over 1.2 percentage points.,CONTRADICTED,INVALID,False
+plain,Iowa-count,More people were uninsured.,INSUFFICIENT,INVALID,False
+plain,District of Columbia-relative,The uninsured share rose by more than 33.33%.,SUPPORTED,INVALID,False
+plain,Utah-relative,The uninsured share rose by more than 1.88%.,SUPPORTED,INVALID,False
+plain,Oklahoma-points,The uninsured rate rose by over 0.15 percentage points.,CONTRADICTED,SUPPORTED,False
+plain,District of Columbia-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+plain,Michigan-count,The number of uninsured residents fell.,INSUFFICIENT,INVALID,False
+plain,District of Columbia-points,The uninsured share rose by more than 2.7 percentage points.,CONTRADICTED,INVALID,False
+plain,New York-points,The uninsured share rose by more than 0.3 percentage points.,CONTRADICTED,INVALID,False
+plain,Arkansas-points,The uninsured rate rose by over 0.25 percentage points.,SUPPORTED,INVALID,False
+plain,Florida-relative,The uninsured rate rose by over 2.8%.,CONTRADICTED,SUPPORTED,False
+plain,Alaska-points,The share without coverage rose by more than 0.3 percentage points.,SUPPORTED,INVALID,False
+plain,Nebraska-count,More people were uninsured.,INSUFFICIENT,INVALID,False
+plain,Connecticut-points,The uninsured rate rose by over 0.15 percentage points.,CONTRADICTED,INVALID,False
+plain,New Mexico-count,The number of uninsured residents rose.,INSUFFICIENT,INVALID,False
+plain,Idaho-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+plain,Colorado-points,The uninsured share rose by more than 0.6 percentage points.,SUPPORTED,INVALID,False
+plain,Tennessee-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+plain,Massachusetts-count,More people were uninsured.,INSUFFICIENT,INVALID,False
+plain,Missouri-relative,The share without coverage rose by more than 4%.,CONTRADICTED,INVALID,False
+plain,Michigan-relative,The share without coverage rose by more than 6.67%.,SUPPORTED,INVALID,False
+plain,New Jersey-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+plain,Georgia-points,The share without coverage rose by more than 0.9 percentage points.,CONTRADICTED,INVALID,False
+plain,Arkansas-relative,The uninsured rate rose by over 8.43%.,CONTRADICTED,INVALID,False
+plain,Rhode Island-relative,The uninsured rate rose by over 3.33%.,CONTRADICTED,SUPPORTED,False
+plain,Ohio-points,The uninsured share rose by more than 0.3 percentage points.,SUPPORTED,INVALID,False
+plain,Massachusetts-points,The uninsured rate rose by over 0.1 percentage points.,SUPPORTED,INVALID,False
+plain,New Jersey-relative,The uninsured rate rose by over 3.47%.,SUPPORTED,SUPPORTED,False
+plain,Illinois-points,The share without coverage rose by more than 0.35 percentage points.,SUPPORTED,INVALID,False
+plain,Utah-points,The uninsured share rose by more than 0.45 percentage points.,CONTRADICTED,INVALID,False
+plain,Florida-points,The uninsured rate rose by over 0.1 percentage points.,SUPPORTED,INVALID,False
+plain,Ohio-count,The uninsured population grew.,INSUFFICIENT,INVALID,False
+plain,Nevada-points,The share without coverage rose by more than 0.9 percentage points.,CONTRADICTED,INVALID,False
+plain,Mississippi-points,The uninsured rate fell by over 0.9 percentage points.,CONTRADICTED,CONTRADICTED,False
+plain,Montana-points,The uninsured share rose by more than 0.6 percentage points.,CONTRADICTED,INVALID,False
+plain,Texas-points,The share without coverage rose by more than 0.15 percentage points.,SUPPORTED,INVALID,False
+plain,North Carolina-relative,The uninsured rate fell by over 9.78%.,CONTRADICTED,SUPPORTED,False
+plain,Louisiana-relative,The uninsured rate rose by over 5.8%.,SUPPORTED,INVALID,False
+plain,Iowa-points,The uninsured rate rose by over 0.2 percentage points.,SUPPORTED,CONTRADICTED,False
+plain,Oregon-count,The number of uninsured residents rose.,INSUFFICIENT,CONTRADICTED,False
+plain,Michigan-points,The share without coverage rose by more than 0.9 percentage points.,CONTRADICTED,INVALID,False
+plain,Arizona-points,The uninsured share rose by more than 0.6 percentage points.,CONTRADICTED,INVALID,False
+plain,Missouri-count,The number of uninsured residents rose.,INSUFFICIENT,INVALID,False
+plain,Tennessee-relative,The uninsured rate rose by over 2.15%.,SUPPORTED,SUPPORTED,False
+plain,New Hampshire-count,The uninsured population grew.,INSUFFICIENT,INVALID,False
+plain,Minnesota-relative,The uninsured share rose by more than 32.14%.,CONTRADICTED,INVALID,False
+plain,Iowa-relative,The uninsured rate rose by over 12%.,CONTRADICTED,SUPPORTED,False
+plain,Colorado-relative,The uninsured share rose by more than 26.87%.,CONTRADICTED,INVALID,False
+plain,Alaska-count,The number of uninsured residents rose.,INSUFFICIENT,INVALID,False
+plain,North Carolina-count,More people were uninsured.,INSUFFICIENT,INVALID,False
+plain,Indiana-points,The uninsured share rose by more than 0.9 percentage points.,CONTRADICTED,INVALID,False
+plain,Alabama-count,Fewer people were uninsured.,INSUFFICIENT,CONTRADICTED,False
+plain,Illinois-count,The number of uninsured residents rose.,INSUFFICIENT,INVALID,False
+plain,Wisconsin-points,The share without coverage rose by more than 0.2 percentage points.,SUPPORTED,INVALID,False
+plain,California-count,The number of uninsured residents fell.,INSUFFICIENT,INVALID,False
+plain,Texas-count,The number of uninsured residents rose.,INSUFFICIENT,INVALID,False
+plain,South Carolina-count,The number of uninsured residents fell.,INSUFFICIENT,CONTRADICTED,False
+plain,New Mexico-relative,The share without coverage rose by more than 16.48%.,CONTRADICTED,INVALID,False
+plain,Florida-count,More people were uninsured.,INSUFFICIENT,INVALID,False
+plain,Louisiana-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+plain,Kansas-points,The share without coverage rose by more than 0.15 percentage points.,CONTRADICTED,SUPPORTED,False
+plain,Rhode Island-count,More people were uninsured.,INSUFFICIENT,INVALID,False
+plain,Georgia-count,The number of uninsured residents fell.,INSUFFICIENT,INVALID,False
+plain,California-relative,The share without coverage fell by more than 3.91%.,SUPPORTED,SUPPORTED,False
+plain,West Virginia-points,The uninsured rate fell by over 0.15 percentage points.,CONTRADICTED,CONTRADICTED,True
+plain,Virginia-points,The share without coverage rose by more than 0.75 percentage points.,CONTRADICTED,INVALID,False
+plain,Alabama-points,The uninsured rate fell by over 0.45 percentage points.,CONTRADICTED,CONTRADICTED,True
+plain,South Carolina-relative,The share without coverage fell by more than 0.55%.,SUPPORTED,SUPPORTED,False
+plain,Oklahoma-relative,The uninsured rate rose by over 0.44%.,SUPPORTED,SUPPORTED,False
+plain,Colorado-count,The uninsured population grew.,INSUFFICIENT,INVALID,False
+plain,Tennessee-points,The uninsured rate rose by over 0.6 percentage points.,CONTRADICTED,INVALID,False
+plain,Wisconsin-count,The number of uninsured residents rose.,INSUFFICIENT,INVALID,False
+plain,Alaska-relative,The share without coverage rose by more than 8.65%.,CONTRADICTED,INVALID,False
+plain,North Dakota-points,The share without coverage rose by more than 2.4 percentage points.,CONTRADICTED,INVALID,False
+plain,Delaware-count,The number of uninsured residents rose.,INSUFFICIENT,INVALID,False
+plain,New York-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+plain,Ohio-relative,The uninsured share rose by more than 14.75%.,CONTRADICTED,INVALID,False
+plain,West Virginia-relative,The uninsured rate fell by over 0.85%.,SUPPORTED,CONTRADICTED,False
+plain,South Carolina-points,The share without coverage fell by more than 0.15 percentage points.,CONTRADICTED,SUPPORTED,False
+plain,Mississippi-count,Fewer people were uninsured.,INSUFFICIENT,CONTRADICTED,False
+plain,Arizona-relative,The uninsured share rose by more than 2.02%.,SUPPORTED,INVALID,False
+plain,Wisconsin-relative,The share without coverage rose by more than 12.24%.,CONTRADICTED,INVALID,False
+plain,Texas-relative,The share without coverage rose by more than 2.74%.,CONTRADICTED,INVALID,False
+plain,West Virginia-count,Fewer people were uninsured.,INSUFFICIENT,CONTRADICTED,False
+three,Nevada-count,The number of uninsured residents fell.,INSUFFICIENT,SUPPORTED,False
+three,Hawaii-count,The uninsured population grew.,INSUFFICIENT,SUPPORTED,False
+three,Montana-relative,The uninsured share rose by more than 2.38%.,SUPPORTED,CONTRADICTED,False
+three,Washington-relative,The uninsured share rose by more than 4.76%.,CONTRADICTED,CONTRADICTED,False
+three,Wyoming-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+three,Arizona-count,The uninsured population shrank.,INSUFFICIENT,CONTRADICTED,False
+three,Kentucky-points,The uninsured share rose by more than 0.7 percentage points.,SUPPORTED,SUPPORTED,True
+three,Virginia-relative,The share without coverage rose by more than 3.91%.,SUPPORTED,CONTRADICTED,False
+three,Vermont-count,More people were uninsured.,INSUFFICIENT,CONTRADICTED,False
+three,Indiana-relative,The uninsured share rose by more than 4.35%.,SUPPORTED,CONTRADICTED,False
+three,Kansas-count,The number of uninsured residents fell.,INSUFFICIENT,SUPPORTED,False
+three,Rhode Island-points,The uninsured rate rose by over 0.05 percentage points.,SUPPORTED,SUPPORTED,False
+three,Mississippi-relative,The uninsured rate fell by over 2.91%.,SUPPORTED,CONTRADICTED,False
+three,Massachusetts-relative,The uninsured rate rose by over 11.54%.,CONTRADICTED,CONTRADICTED,False
+three,North Dakota-count,The number of uninsured residents fell.,INSUFFICIENT,SUPPORTED,False
+three,Connecticut-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+three,Oregon-relative,The share without coverage fell by more than 8.18%.,CONTRADICTED,CONTRADICTED,False
+three,Maryland-points,The change was exactly 0 percentage points.,SUPPORTED,SUPPORTED,True
+three,Virginia-count,The number of uninsured residents fell.,INSUFFICIENT,INSUFFICIENT,False
+three,Maryland-count,The uninsured population shrank.,INSUFFICIENT,SUPPORTED,False
+three,North Carolina-points,The uninsured rate fell by over 0.3 percentage points.,SUPPORTED,CONTRADICTED,False
+three,Washington-count,The uninsured population grew.,INSUFFICIENT,SUPPORTED,False
+three,New Jersey-points,The uninsured rate rose by over 0.75 percentage points.,CONTRADICTED,CONTRADICTED,False
+three,Minnesota-count,The uninsured population grew.,INSUFFICIENT,SUPPORTED,False
+three,Oregon-points,The share without coverage fell by more than 0.15 percentage points.,SUPPORTED,CONTRADICTED,False
+three,South Dakota-relative,The uninsured share fell by more than 3.61%.,CONTRADICTED,SUPPORTED,False
+three,Idaho-relative,The uninsured rate rose by over 1.69%.,SUPPORTED,CONTRADICTED,False
+three,Utah-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+three,Connecticut-relative,The uninsured rate rose by over 0.88%.,SUPPORTED,CONTRADICTED,False
+three,Montana-count,The uninsured population shrank.,INSUFFICIENT,CONTRADICTED,False
+three,Oklahoma-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+three,Hawaii-relative,The uninsured share rose by more than 14.06%.,CONTRADICTED,CONTRADICTED,False
+three,California-points,The share without coverage fell by more than 0.75 percentage points.,CONTRADICTED,CONTRADICTED,False
+three,Pennsylvania-relative,The uninsured share rose by more than 3.7%.,SUPPORTED,CONTRADICTED,False
+three,Kentucky-count,The uninsured population grew.,INSUFFICIENT,SUPPORTED,False
+three,New Hampshire-relative,The uninsured share fell by more than 6.38%.,CONTRADICTED,CONTRADICTED,False
+three,Georgia-relative,The share without coverage rose by more than 2.63%.,SUPPORTED,CONTRADICTED,False
+three,New York-relative,The uninsured share rose by more than 2.08%.,SUPPORTED,CONTRADICTED,False
+three,Vermont-points,The uninsured rate rose by over 0.4 percentage points.,SUPPORTED,SUPPORTED,False
+three,North Dakota-relative,The share without coverage rose by more than 17.78%.,SUPPORTED,CONTRADICTED,False
+three,Wyoming-relative,The uninsured share fell by more than 1.87%.,SUPPORTED,SUPPORTED,False
+three,Maine-points,The share without coverage fell by more than 0.2 percentage points.,SUPPORTED,CONTRADICTED,False
+three,Idaho-points,The uninsured rate rose by over 0.45 percentage points.,CONTRADICTED,CONTRADICTED,False
+three,South Dakota-count,The uninsured population grew.,INSUFFICIENT,INVALID,False
+three,Pennsylvania-count,The uninsured population shrank.,INSUFFICIENT,CONTRADICTED,False
+three,New Mexico-points,The share without coverage rose by more than 0.5 percentage points.,SUPPORTED,SUPPORTED,False
+three,Wyoming-points,The uninsured share fell by more than 0.6 percentage points.,CONTRADICTED,SUPPORTED,False
+three,Delaware-points,The share without coverage rose by more than 0.2 percentage points.,SUPPORTED,SUPPORTED,False
+three,Kansas-relative,The share without coverage rose by more than 0.6%.,SUPPORTED,CONTRADICTED,False
+three,Pennsylvania-points,The uninsured share rose by more than 0.6 percentage points.,CONTRADICTED,CONTRADICTED,True
+three,Nebraska-points,The uninsured rate rose by over 0.5 percentage points.,SUPPORTED,SUPPORTED,False
+three,Minnesota-points,The uninsured share rose by more than 0.45 percentage points.,SUPPORTED,SUPPORTED,True
+three,Nevada-relative,The share without coverage rose by more than 2.78%.,SUPPORTED,CONTRADICTED,False
+three,Maryland-relative,The uninsured rate rose by more than 0.1%.,CONTRADICTED,INVALID,False
+three,Missouri-points,The share without coverage rose by more than 0.1 percentage points.,SUPPORTED,SUPPORTED,False
+three,Arkansas-count,More people were uninsured.,INSUFFICIENT,CONTRADICTED,False
+three,Indiana-count,The uninsured population shrank.,INSUFFICIENT,SUPPORTED,False
+three,Alabama-relative,The uninsured rate fell by over 1.76%.,SUPPORTED,CONTRADICTED,False
+three,Washington-points,The uninsured share rose by more than 0.1 percentage points.,SUPPORTED,SUPPORTED,True
+three,Maine-relative,The share without coverage fell by more than 10.17%.,CONTRADICTED,CONTRADICTED,False
+three,Hawaii-points,The uninsured share rose by more than 0.15 percentage points.,SUPPORTED,SUPPORTED,False
+three,Delaware-relative,The share without coverage rose by more than 9.23%.,CONTRADICTED,CONTRADICTED,False
+three,Vermont-relative,The uninsured rate rose by over 35.29%.,CONTRADICTED,CONTRADICTED,False
+three,New Hampshire-points,The uninsured share fell by more than 0.1 percentage points.,SUPPORTED,CONTRADICTED,False
+three,Illinois-relative,The share without coverage rose by more than 16.94%.,CONTRADICTED,CONTRADICTED,False
+three,Nebraska-relative,The uninsured rate rose by over 24.59%.,CONTRADICTED,CONTRADICTED,False
+three,South Dakota-points,The uninsured share fell by more than 0.1 percentage points.,SUPPORTED,CONTRADICTED,False
+three,Kentucky-relative,The uninsured share rose by more than 38.89%.,CONTRADICTED,CONTRADICTED,True
+three,Maine-count,The number of uninsured residents rose.,INSUFFICIENT,CONTRADICTED,False
+three,Louisiana-points,The uninsured rate rose by over 1.2 percentage points.,CONTRADICTED,CONTRADICTED,False
+three,Iowa-count,More people were uninsured.,INSUFFICIENT,CONTRADICTED,False
+three,District of Columbia-relative,The uninsured share rose by more than 33.33%.,SUPPORTED,SUPPORTED,True
+three,Utah-relative,The uninsured share rose by more than 1.88%.,SUPPORTED,CONTRADICTED,False
+three,Oklahoma-points,The uninsured rate rose by over 0.15 percentage points.,CONTRADICTED,INVALID,False
+three,District of Columbia-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+three,Michigan-count,The number of uninsured residents fell.,INSUFFICIENT,SUPPORTED,False
+three,District of Columbia-points,The uninsured share rose by more than 2.7 percentage points.,CONTRADICTED,CONTRADICTED,False
+three,New York-points,The uninsured share rose by more than 0.3 percentage points.,CONTRADICTED,CONTRADICTED,True
+three,Arkansas-points,The uninsured rate rose by over 0.25 percentage points.,SUPPORTED,SUPPORTED,False
+three,Florida-relative,The uninsured rate rose by over 2.8%.,CONTRADICTED,CONTRADICTED,False
+three,Alaska-points,The share without coverage rose by more than 0.3 percentage points.,SUPPORTED,SUPPORTED,False
+three,Nebraska-count,More people were uninsured.,INSUFFICIENT,CONTRADICTED,False
+three,Connecticut-points,The uninsured rate rose by over 0.15 percentage points.,CONTRADICTED,CONTRADICTED,False
+three,New Mexico-count,The number of uninsured residents rose.,INSUFFICIENT,SUPPORTED,False
+three,Idaho-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+three,Colorado-points,The uninsured share rose by more than 0.6 percentage points.,SUPPORTED,SUPPORTED,True
+three,Tennessee-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+three,Massachusetts-count,More people were uninsured.,INSUFFICIENT,CONTRADICTED,False
+three,Missouri-relative,The share without coverage rose by more than 4%.,CONTRADICTED,CONTRADICTED,False
+three,Michigan-relative,The share without coverage rose by more than 6.67%.,SUPPORTED,CONTRADICTED,False
+three,New Jersey-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+three,Georgia-points,The share without coverage rose by more than 0.9 percentage points.,CONTRADICTED,CONTRADICTED,False
+three,Arkansas-relative,The uninsured rate rose by over 8.43%.,CONTRADICTED,CONTRADICTED,False
+three,Rhode Island-relative,The uninsured rate rose by over 3.33%.,CONTRADICTED,CONTRADICTED,False
+three,Ohio-points,The uninsured share rose by more than 0.3 percentage points.,SUPPORTED,SUPPORTED,True
+three,Massachusetts-points,The uninsured rate rose by over 0.1 percentage points.,SUPPORTED,SUPPORTED,False
+three,New Jersey-relative,The uninsured rate rose by over 3.47%.,SUPPORTED,CONTRADICTED,False
+three,Illinois-points,The share without coverage rose by more than 0.35 percentage points.,SUPPORTED,SUPPORTED,True
+three,Utah-points,The uninsured share rose by more than 0.45 percentage points.,CONTRADICTED,CONTRADICTED,True
+three,Florida-points,The uninsured rate rose by over 0.1 percentage points.,SUPPORTED,SUPPORTED,False
+three,Ohio-count,The uninsured population grew.,INSUFFICIENT,CONTRADICTED,False
+three,Nevada-points,The share without coverage rose by more than 0.9 percentage points.,CONTRADICTED,CONTRADICTED,False
+three,Mississippi-points,The uninsured rate fell by over 0.9 percentage points.,CONTRADICTED,CONTRADICTED,False
+three,Montana-points,The uninsured share rose by more than 0.6 percentage points.,CONTRADICTED,CONTRADICTED,True
+three,Texas-points,The share without coverage rose by more than 0.15 percentage points.,SUPPORTED,SUPPORTED,False
+three,North Carolina-relative,The uninsured rate fell by over 9.78%.,CONTRADICTED,CONTRADICTED,False
+three,Louisiana-relative,The uninsured rate rose by over 5.8%.,SUPPORTED,CONTRADICTED,False
+three,Iowa-points,The uninsured rate rose by over 0.2 percentage points.,SUPPORTED,SUPPORTED,False
+three,Oregon-count,The number of uninsured residents rose.,INSUFFICIENT,CONTRADICTED,False
+three,Michigan-points,The share without coverage rose by more than 0.9 percentage points.,CONTRADICTED,CONTRADICTED,True
+three,Arizona-points,The uninsured share rose by more than 0.6 percentage points.,CONTRADICTED,CONTRADICTED,True
+three,Missouri-count,The number of uninsured residents rose.,INSUFFICIENT,SUPPORTED,False
+three,Tennessee-relative,The uninsured rate rose by over 2.15%.,SUPPORTED,CONTRADICTED,False
+three,New Hampshire-count,The uninsured population grew.,INSUFFICIENT,INVALID,False
+three,Minnesota-relative,The uninsured share rose by more than 32.14%.,CONTRADICTED,CONTRADICTED,True
+three,Iowa-relative,The uninsured rate rose by over 12%.,CONTRADICTED,CONTRADICTED,False
+three,Colorado-relative,The uninsured share rose by more than 26.87%.,CONTRADICTED,CONTRADICTED,False
+three,Alaska-count,The number of uninsured residents rose.,INSUFFICIENT,SUPPORTED,False
+three,North Carolina-count,More people were uninsured.,INSUFFICIENT,INVALID,False
+three,Indiana-points,The uninsured share rose by more than 0.9 percentage points.,CONTRADICTED,CONTRADICTED,True
+three,Alabama-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+three,Illinois-count,The number of uninsured residents rose.,INSUFFICIENT,SUPPORTED,False
+three,Wisconsin-points,The share without coverage rose by more than 0.2 percentage points.,SUPPORTED,SUPPORTED,False
+three,California-count,The number of uninsured residents fell.,INSUFFICIENT,INSUFFICIENT,True
+three,Texas-count,The number of uninsured residents rose.,INSUFFICIENT,SUPPORTED,False
+three,South Carolina-count,The number of uninsured residents fell.,INSUFFICIENT,INSUFFICIENT,True
+three,New Mexico-relative,The share without coverage rose by more than 16.48%.,CONTRADICTED,CONTRADICTED,False
+three,Florida-count,More people were uninsured.,INSUFFICIENT,CONTRADICTED,False
+three,Louisiana-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+three,Kansas-points,The share without coverage rose by more than 0.15 percentage points.,CONTRADICTED,CONTRADICTED,False
+three,Rhode Island-count,More people were uninsured.,INSUFFICIENT,CONTRADICTED,False
+three,Georgia-count,The number of uninsured residents fell.,INSUFFICIENT,CONTRADICTED,False
+three,California-relative,The share without coverage fell by more than 3.91%.,SUPPORTED,CONTRADICTED,False
+three,West Virginia-points,The uninsured rate fell by over 0.15 percentage points.,CONTRADICTED,CONTRADICTED,False
+three,Virginia-points,The share without coverage rose by more than 0.75 percentage points.,CONTRADICTED,CONTRADICTED,True
+three,Alabama-points,The uninsured rate fell by over 0.45 percentage points.,CONTRADICTED,CONTRADICTED,False
+three,South Carolina-relative,The share without coverage fell by more than 0.55%.,SUPPORTED,CONTRADICTED,False
+three,Oklahoma-relative,The uninsured rate rose by over 0.44%.,SUPPORTED,CONTRADICTED,False
+three,Colorado-count,The uninsured population grew.,INSUFFICIENT,SUPPORTED,False
+three,Tennessee-points,The uninsured rate rose by over 0.6 percentage points.,CONTRADICTED,CONTRADICTED,False
+three,Wisconsin-count,The number of uninsured residents rose.,INSUFFICIENT,SUPPORTED,False
+three,Alaska-relative,The share without coverage rose by more than 8.65%.,CONTRADICTED,CONTRADICTED,False
+three,North Dakota-points,The share without coverage rose by more than 2.4 percentage points.,CONTRADICTED,CONTRADICTED,True
+three,Delaware-count,The number of uninsured residents rose.,INSUFFICIENT,SUPPORTED,False
+three,New York-count,The uninsured population shrank.,INSUFFICIENT,SUPPORTED,False
+three,Ohio-relative,The uninsured share rose by more than 14.75%.,CONTRADICTED,CONTRADICTED,False
+three,West Virginia-relative,The uninsured rate fell by over 0.85%.,SUPPORTED,CONTRADICTED,False
+three,South Carolina-points,The share without coverage fell by more than 0.15 percentage points.,CONTRADICTED,CONTRADICTED,False
+three,Mississippi-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+three,Arizona-relative,The uninsured share rose by more than 2.02%.,SUPPORTED,INVALID,False
+three,Wisconsin-relative,The share without coverage rose by more than 12.24%.,CONTRADICTED,CONTRADICTED,False
+three,Texas-relative,The share without coverage rose by more than 2.74%.,CONTRADICTED,CONTRADICTED,False
+three,West Virginia-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+specialist,Nevada-count,The number of uninsured residents fell.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Hawaii-count,The uninsured population grew.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Montana-relative,The uninsured share rose by more than 2.38%.,SUPPORTED,SUPPORTED,True
+specialist,Washington-relative,The uninsured share rose by more than 4.76%.,CONTRADICTED,CONTRADICTED,True
+specialist,Wyoming-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+specialist,Arizona-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+specialist,Kentucky-points,The uninsured share rose by more than 0.7 percentage points.,SUPPORTED,INVALID,False
+specialist,Virginia-relative,The share without coverage rose by more than 3.91%.,SUPPORTED,SUPPORTED,True
+specialist,Vermont-count,More people were uninsured.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Indiana-relative,The uninsured share rose by more than 4.35%.,SUPPORTED,SUPPORTED,True
+specialist,Kansas-count,The number of uninsured residents fell.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Rhode Island-points,The uninsured rate rose by over 0.05 percentage points.,SUPPORTED,INVALID,False
+specialist,Mississippi-relative,The uninsured rate fell by over 2.91%.,SUPPORTED,SUPPORTED,True
+specialist,Massachusetts-relative,The uninsured rate rose by over 11.54%.,CONTRADICTED,CONTRADICTED,True
+specialist,North Dakota-count,The number of uninsured residents fell.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Connecticut-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+specialist,Oregon-relative,The share without coverage fell by more than 8.18%.,CONTRADICTED,CONTRADICTED,True
+specialist,Maryland-points,The change was exactly 0 percentage points.,SUPPORTED,SUPPORTED,True
+specialist,Virginia-count,The number of uninsured residents fell.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Maryland-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+specialist,North Carolina-points,The uninsured rate fell by over 0.3 percentage points.,SUPPORTED,SUPPORTED,False
+specialist,Washington-count,The uninsured population grew.,INSUFFICIENT,INSUFFICIENT,True
+specialist,New Jersey-points,The uninsured rate rose by over 0.75 percentage points.,CONTRADICTED,INVALID,False
+specialist,Minnesota-count,The uninsured population grew.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Oregon-points,The share without coverage fell by more than 0.15 percentage points.,SUPPORTED,SUPPORTED,True
+specialist,South Dakota-relative,The uninsured share fell by more than 3.61%.,CONTRADICTED,CONTRADICTED,True
+specialist,Idaho-relative,The uninsured rate rose by over 1.69%.,SUPPORTED,SUPPORTED,True
+specialist,Utah-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+specialist,Connecticut-relative,The uninsured rate rose by over 0.88%.,SUPPORTED,SUPPORTED,True
+specialist,Montana-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+specialist,Oklahoma-count,Fewer people were uninsured.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Hawaii-relative,The uninsured share rose by more than 14.06%.,CONTRADICTED,CONTRADICTED,True
+specialist,California-points,The share without coverage fell by more than 0.75 percentage points.,CONTRADICTED,CONTRADICTED,True
+specialist,Pennsylvania-relative,The uninsured share rose by more than 3.7%.,SUPPORTED,SUPPORTED,True
+specialist,Kentucky-count,The uninsured population grew.,INSUFFICIENT,INSUFFICIENT,True
+specialist,New Hampshire-relative,The uninsured share fell by more than 6.38%.,CONTRADICTED,CONTRADICTED,True
+specialist,Georgia-relative,The share without coverage rose by more than 2.63%.,SUPPORTED,SUPPORTED,True
+specialist,New York-relative,The uninsured share rose by more than 2.08%.,SUPPORTED,SUPPORTED,True
+specialist,Vermont-points,The uninsured rate rose by over 0.4 percentage points.,SUPPORTED,INVALID,False
+specialist,North Dakota-relative,The share without coverage rose by more than 17.78%.,SUPPORTED,SUPPORTED,True
+specialist,Wyoming-relative,The uninsured share fell by more than 1.87%.,SUPPORTED,SUPPORTED,True
+specialist,Maine-points,The share without coverage fell by more than 0.2 percentage points.,SUPPORTED,SUPPORTED,True
+specialist,Idaho-points,The uninsured rate rose by over 0.45 percentage points.,CONTRADICTED,INVALID,False
+specialist,South Dakota-count,The uninsured population grew.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Pennsylvania-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+specialist,New Mexico-points,The share without coverage rose by more than 0.5 percentage points.,SUPPORTED,SUPPORTED,True
+specialist,Wyoming-points,The uninsured share fell by more than 0.6 percentage points.,CONTRADICTED,CONTRADICTED,True
+specialist,Delaware-points,The share without coverage rose by more than 0.2 percentage points.,SUPPORTED,SUPPORTED,True
+specialist,Kansas-relative,The share without coverage rose by more than 0.6%.,SUPPORTED,SUPPORTED,True
+specialist,Pennsylvania-points,The uninsured share rose by more than 0.6 percentage points.,CONTRADICTED,INVALID,False
+specialist,Nebraska-points,The uninsured rate rose by over 0.5 percentage points.,SUPPORTED,INVALID,False
+specialist,Minnesota-points,The uninsured share rose by more than 0.45 percentage points.,SUPPORTED,INVALID,False
+specialist,Nevada-relative,The share without coverage rose by more than 2.78%.,SUPPORTED,SUPPORTED,True
+specialist,Maryland-relative,The uninsured rate rose by more than 0.1%.,CONTRADICTED,CONTRADICTED,True
+specialist,Missouri-points,The share without coverage rose by more than 0.1 percentage points.,SUPPORTED,SUPPORTED,True
+specialist,Arkansas-count,More people were uninsured.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Indiana-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+specialist,Alabama-relative,The uninsured rate fell by over 1.76%.,SUPPORTED,SUPPORTED,True
+specialist,Washington-points,The uninsured share rose by more than 0.1 percentage points.,SUPPORTED,INVALID,False
+specialist,Maine-relative,The share without coverage fell by more than 10.17%.,CONTRADICTED,CONTRADICTED,True
+specialist,Hawaii-points,The uninsured share rose by more than 0.15 percentage points.,SUPPORTED,INVALID,False
+specialist,Delaware-relative,The share without coverage rose by more than 9.23%.,CONTRADICTED,CONTRADICTED,True
+specialist,Vermont-relative,The uninsured rate rose by over 35.29%.,CONTRADICTED,CONTRADICTED,True
+specialist,New Hampshire-points,The uninsured share fell by more than 0.1 percentage points.,SUPPORTED,SUPPORTED,True
+specialist,Illinois-relative,The share without coverage rose by more than 16.94%.,CONTRADICTED,CONTRADICTED,True
+specialist,Nebraska-relative,The uninsured rate rose by over 24.59%.,CONTRADICTED,CONTRADICTED,True
+specialist,South Dakota-points,The uninsured share fell by more than 0.1 percentage points.,SUPPORTED,SUPPORTED,True
+specialist,Kentucky-relative,The uninsured share rose by more than 38.89%.,CONTRADICTED,CONTRADICTED,True
+specialist,Maine-count,The number of uninsured residents rose.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Louisiana-points,The uninsured rate rose by over 1.2 percentage points.,CONTRADICTED,INVALID,False
+specialist,Iowa-count,More people were uninsured.,INSUFFICIENT,INSUFFICIENT,True
+specialist,District of Columbia-relative,The uninsured share rose by more than 33.33%.,SUPPORTED,SUPPORTED,True
+specialist,Utah-relative,The uninsured share rose by more than 1.88%.,SUPPORTED,SUPPORTED,True
+specialist,Oklahoma-points,The uninsured rate rose by over 0.15 percentage points.,CONTRADICTED,INVALID,False
+specialist,District of Columbia-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+specialist,Michigan-count,The number of uninsured residents fell.,INSUFFICIENT,INSUFFICIENT,True
+specialist,District of Columbia-points,The uninsured share rose by more than 2.7 percentage points.,CONTRADICTED,INVALID,False
+specialist,New York-points,The uninsured share rose by more than 0.3 percentage points.,CONTRADICTED,INVALID,False
+specialist,Arkansas-points,The uninsured rate rose by over 0.25 percentage points.,SUPPORTED,CONTRADICTED,False
+specialist,Florida-relative,The uninsured rate rose by over 2.8%.,CONTRADICTED,CONTRADICTED,True
+specialist,Alaska-points,The share without coverage rose by more than 0.3 percentage points.,SUPPORTED,SUPPORTED,True
+specialist,Nebraska-count,More people were uninsured.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Connecticut-points,The uninsured rate rose by over 0.15 percentage points.,CONTRADICTED,INVALID,False
+specialist,New Mexico-count,The number of uninsured residents rose.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Idaho-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+specialist,Colorado-points,The uninsured share rose by more than 0.6 percentage points.,SUPPORTED,INVALID,False
+specialist,Tennessee-count,Fewer people were uninsured.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Massachusetts-count,More people were uninsured.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Missouri-relative,The share without coverage rose by more than 4%.,CONTRADICTED,CONTRADICTED,True
+specialist,Michigan-relative,The share without coverage rose by more than 6.67%.,SUPPORTED,SUPPORTED,True
+specialist,New Jersey-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+specialist,Georgia-points,The share without coverage rose by more than 0.9 percentage points.,CONTRADICTED,INVALID,False
+specialist,Arkansas-relative,The uninsured rate rose by over 8.43%.,CONTRADICTED,CONTRADICTED,True
+specialist,Rhode Island-relative,The uninsured rate rose by over 3.33%.,CONTRADICTED,CONTRADICTED,True
+specialist,Ohio-points,The uninsured share rose by more than 0.3 percentage points.,SUPPORTED,INVALID,False
+specialist,Massachusetts-points,The uninsured rate rose by over 0.1 percentage points.,SUPPORTED,INVALID,False
+specialist,New Jersey-relative,The uninsured rate rose by over 3.47%.,SUPPORTED,SUPPORTED,True
+specialist,Illinois-points,The share without coverage rose by more than 0.35 percentage points.,SUPPORTED,SUPPORTED,True
+specialist,Utah-points,The uninsured share rose by more than 0.45 percentage points.,CONTRADICTED,INVALID,False
+specialist,Florida-points,The uninsured rate rose by over 0.1 percentage points.,SUPPORTED,INVALID,False
+specialist,Ohio-count,The uninsured population grew.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Nevada-points,The share without coverage rose by more than 0.9 percentage points.,CONTRADICTED,INVALID,False
+specialist,Mississippi-points,The uninsured rate fell by over 0.9 percentage points.,CONTRADICTED,CONTRADICTED,False
+specialist,Montana-points,The uninsured share rose by more than 0.6 percentage points.,CONTRADICTED,INVALID,False
+specialist,Texas-points,The share without coverage rose by more than 0.15 percentage points.,SUPPORTED,SUPPORTED,True
+specialist,North Carolina-relative,The uninsured rate fell by over 9.78%.,CONTRADICTED,CONTRADICTED,True
+specialist,Louisiana-relative,The uninsured rate rose by over 5.8%.,SUPPORTED,SUPPORTED,True
+specialist,Iowa-points,The uninsured rate rose by over 0.2 percentage points.,SUPPORTED,INVALID,False
+specialist,Oregon-count,The number of uninsured residents rose.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Michigan-points,The share without coverage rose by more than 0.9 percentage points.,CONTRADICTED,INVALID,False
+specialist,Arizona-points,The uninsured share rose by more than 0.6 percentage points.,CONTRADICTED,INVALID,False
+specialist,Missouri-count,The number of uninsured residents rose.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Tennessee-relative,The uninsured rate rose by over 2.15%.,SUPPORTED,SUPPORTED,True
+specialist,New Hampshire-count,The uninsured population grew.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Minnesota-relative,The uninsured share rose by more than 32.14%.,CONTRADICTED,CONTRADICTED,True
+specialist,Iowa-relative,The uninsured rate rose by over 12%.,CONTRADICTED,CONTRADICTED,True
+specialist,Colorado-relative,The uninsured share rose by more than 26.87%.,CONTRADICTED,CONTRADICTED,True
+specialist,Alaska-count,The number of uninsured residents rose.,INSUFFICIENT,INSUFFICIENT,True
+specialist,North Carolina-count,More people were uninsured.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Indiana-points,The uninsured share rose by more than 0.9 percentage points.,CONTRADICTED,INVALID,False
+specialist,Alabama-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False
+specialist,Illinois-count,The number of uninsured residents rose.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Wisconsin-points,The share without coverage rose by more than 0.2 percentage points.,SUPPORTED,SUPPORTED,True
+specialist,California-count,The number of uninsured residents fell.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Texas-count,The number of uninsured residents rose.,INSUFFICIENT,INSUFFICIENT,True
+specialist,South Carolina-count,The number of uninsured residents fell.,INSUFFICIENT,INSUFFICIENT,True
+specialist,New Mexico-relative,The share without coverage rose by more than 16.48%.,CONTRADICTED,CONTRADICTED,True
+specialist,Florida-count,More people were uninsured.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Louisiana-count,Fewer people were uninsured.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Kansas-points,The share without coverage rose by more than 0.15 percentage points.,CONTRADICTED,CONTRADICTED,True
+specialist,Rhode Island-count,More people were uninsured.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Georgia-count,The number of uninsured residents fell.,INSUFFICIENT,INSUFFICIENT,True
+specialist,California-relative,The share without coverage fell by more than 3.91%.,SUPPORTED,SUPPORTED,True
+specialist,West Virginia-points,The uninsured rate fell by over 0.15 percentage points.,CONTRADICTED,INVALID,False
+specialist,Virginia-points,The share without coverage rose by more than 0.75 percentage points.,CONTRADICTED,CONTRADICTED,True
+specialist,Alabama-points,The uninsured rate fell by over 0.45 percentage points.,CONTRADICTED,CONTRADICTED,True
+specialist,South Carolina-relative,The share without coverage fell by more than 0.55%.,SUPPORTED,SUPPORTED,True
+specialist,Oklahoma-relative,The uninsured rate rose by over 0.44%.,SUPPORTED,SUPPORTED,True
+specialist,Colorado-count,The uninsured population grew.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Tennessee-points,The uninsured rate rose by over 0.6 percentage points.,CONTRADICTED,INVALID,False
+specialist,Wisconsin-count,The number of uninsured residents rose.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Alaska-relative,The share without coverage rose by more than 8.65%.,CONTRADICTED,CONTRADICTED,True
+specialist,North Dakota-points,The share without coverage rose by more than 2.4 percentage points.,CONTRADICTED,INVALID,False
+specialist,Delaware-count,The number of uninsured residents rose.,INSUFFICIENT,INSUFFICIENT,True
+specialist,New York-count,The uninsured population shrank.,INSUFFICIENT,INVALID,False
+specialist,Ohio-relative,The uninsured share rose by more than 14.75%.,CONTRADICTED,CONTRADICTED,True
+specialist,West Virginia-relative,The uninsured rate fell by over 0.85%.,SUPPORTED,CONTRADICTED,False
+specialist,South Carolina-points,The share without coverage fell by more than 0.15 percentage points.,CONTRADICTED,CONTRADICTED,True
+specialist,Mississippi-count,Fewer people were uninsured.,INSUFFICIENT,INSUFFICIENT,True
+specialist,Arizona-relative,The uninsured share rose by more than 2.02%.,SUPPORTED,SUPPORTED,True
+specialist,Wisconsin-relative,The share without coverage rose by more than 12.24%.,CONTRADICTED,CONTRADICTED,True
+specialist,Texas-relative,The share without coverage rose by more than 2.74%.,CONTRADICTED,CONTRADICTED,True
+specialist,West Virginia-count,Fewer people were uninsured.,INSUFFICIENT,INVALID,False

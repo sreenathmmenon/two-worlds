@@ -1,0 +1,153 @@
+{"id": "Nevada-count", "output": "{\"kind\":\"count\",\"before\":10.8,\"after\":11.4,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Hawaii-count", "output": "{\"kind\":\"count\",\"before\":3.2,\"after\":3.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Montana-relative", "output": "{\"kind\":\"relative\",\"before\":8.4,\"after\":8.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":2.38}"}
+{"id": "Washington-relative", "output": "{\"kind\":\"relative\",\"before\":6.3,\"after\":6.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":4.76}"}
+{"id": "Wyoming-count", "output": "{\"kind\":\"count\",\"before\":10.7,\"after\":10.3,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.4}"}
+{"id": "Arizona-count", "output": "{\"kind\":\"count\",\"before\":9.9,\"after\":10.3,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-100.0}"}
+{"id": "Kentucky-points", "output": "{\"kind\":\"points\",\"before\":5.4,\"after\":6.8,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.7,\"kind\":\"points\",\"before\":5.4,\"after\":6.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.7}"}
+{"id": "Virginia-relative", "output": "{\"kind\":\"relative\",\"before\":6.4,\"after\":6.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":3.91}"}
+{"id": "Vermont-count", "output": "{\"kind\":\"count\",\"before\":3.4,\"after\":4.2,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Indiana-relative", "output": "{\"kind\":\"relative\",\"before\":6.9,\"after\":7.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":4.35}"}
+{"id": "Kansas-count", "output": "{\"kind\":\"count\",\"before\":8.4,\"after\":8.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Rhode Island-points", "output": "{\"kind\":\"points\",\"before\":4.5,\"after\":4.6,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.05,\"kind\":\"points\"}"}
+{"id": "Mississippi-relative", "output": "{\"kind\":\"relative\",\"before\":10.3,\"after\":9.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-2.91}"}
+{"id": "Massachusetts-relative", "output": "{\"kind\":\"relative\",\"before\":2.6,\"after\":2.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":11.54}"}
+{"id": "North Dakota-count", "output": "{\"kind\":\"count\",\"before\":4.5,\"after\":6.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Connecticut-count", "output": "{\"kind\":\"count\",\"before\":5.7,\"after\":5.8,\"early_n\":600,\"late_n\":600,\"op\":\"<\",\"value\":5.8}"}
+{"id": "Oregon-relative", "output": "{\"kind\":\"relative\",\"before\":5.5,\"after\":5.2,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-8.18}"}
+{"id": "Maryland-points", "output": "{\"kind\":\"points\",\"before\":6.3,\"after\":6.3,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.0}"}
+{"id": "Virginia-count", "output": "{\"kind\":\"count\",\"before\":6.4,\"after\":6.9,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Maryland-count", "output": "{\"kind\":\"count\",\"before\":6.3,\"after\":6.3,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-100.0}"}
+{"id": "North Carolina-points", "output": "{\"kind\":\"points\",\"before\":9.2,\"after\":8.6,\"early_n\":null,\"late_n\":null,\"op\":\"<=\",\"value\":-0.3}"}
+{"id": "Washington-count", "output": "{\"kind\":\"count\",\"before\":6.3,\"after\":6.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "New Jersey-points", "output": "{\"kind\":\"points\",\"before\":7.2,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.75,\"kind\":\"points\"}"}
+{"id": "Minnesota-count", "output": "{\"kind\":\"count\",\"before\":4.2,\"after\":5.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Oregon-points", "output": "{\"kind\":\"points\",\"before\":5.5,\"after\":5.2,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.15}"}
+{"id": "South Dakota-relative", "output": "{\"kind\":\"relative\",\"before\":8.3,\"after\":8.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-3.61}"}
+{"id": "Idaho-relative", "output": "{\"kind\":\"relative\",\"before\":8.9,\"after\":9.2,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":1.69}"}
+{"id": "Utah-count", "output": "{\"kind\":\"count\",\"before\":8.0,\"after\":8.3,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.3}"}
+{"id": "Connecticut-relative", "output": "{\"kind\":\"relative\",\"before\":5.7,\"after\":5.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.88}"}
+{"id": "Montana-count", "output": "{\"kind\":\"count\",\"before\":8.4,\"after\":8.8,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.4}"}
+{"id": "Oklahoma-count", "output": "{\"kind\":\"count\",\"before\":11.4,\"after\":11.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Hawaii-relative", "output": "{\"kind\":\"relative\",\"before\":3.2,\"after\":3.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":14.06}"}
+{"id": "California-points", "output": "{\"kind\":\"points\",\"before\":6.4,\"after\":5.9,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.75}"}
+{"id": "Pennsylvania-relative", "output": "{\"kind\":\"relative\",\"before\":5.4,\"after\":5.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":3.7}"}
+{"id": "Kentucky-count", "output": "{\"kind\":\"count\",\"before\":5.4,\"after\":6.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "New Hampshire-relative", "output": "{\"kind\":\"relative\",\"before\":4.7,\"after\":4.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-6.38}"}
+{"id": "Georgia-relative", "output": "{\"kind\":\"relative\",\"before\":11.4,\"after\":12.0,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":2.63}"}
+{"id": "New York-relative", "output": "{\"kind\":\"relative\",\"before\":4.8,\"after\":5.0,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":2.08}"}
+{"id": "Vermont-points", "output": "{\"kind\":\"points\",\"before\":3.4,\"after\":4.2,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.4,\"kind\":\"points\",\"before\":3.4,\"after\":4.2,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.4}"}
+{"id": "North Dakota-relative", "output": "{\"kind\":\"relative\",\"before\":4.5,\"after\":6.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":17.78}"}
+{"id": "Wyoming-relative", "output": "{\"kind\":\"relative\",\"before\":10.7,\"after\":10.3,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-1.87}"}
+{"id": "Maine-points", "output": "{\"kind\":\"points\",\"before\":5.9,\"after\":5.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.2}"}
+{"id": "Idaho-points", "output": "{\"kind\":\"points\",\"before\":8.9,\"after\":9.2,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.45,\"kind\":\"points\"}"}
+{"id": "South Dakota-count", "output": "{\"kind\":\"count\",\"before\":8.3,\"after\":8.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Pennsylvania-count", "output": "{\"kind\":\"count\",\"before\":5.4,\"after\":5.8,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.4}"}
+{"id": "New Mexico-points", "output": "{\"kind\":\"points\",\"before\":9.1,\"after\":10.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.5}"}
+{"id": "Wyoming-points", "output": "{\"kind\":\"points\",\"before\":10.7,\"after\":10.3,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.6}"}
+{"id": "Delaware-points", "output": "{\"kind\":\"points\",\"before\":6.5,\"after\":6.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.2}"}
+{"id": "Kansas-relative", "output": "{\"kind\":\"relative\",\"before\":8.4,\"after\":8.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.6}"}
+{"id": "Pennsylvania-points", "output": "{\"kind\":\"points\",\"before\":5.4,\"after\":5.8,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.6,\"kind\":\"points\",\"before\":5.4,\"after\":5.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.6}"}
+{"id": "Nebraska-points", "output": "{\"kind\":\"points\",\"before\":6.1,\"after\":7.1,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.5,\"kind\":\"points\",\"before\":6.1,\"after\":7.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.5}"}
+{"id": "Minnesota-points", "output": "{\"kind\":\"points\",\"before\":4.2,\"after\":5.1,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.45,\"kind\":\"points\",\"before\":4.2,\"after\":5.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.45}"}
+{"id": "Nevada-relative", "output": "{\"kind\":\"relative\",\"before\":10.8,\"after\":11.4,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":2.78}"}
+{"id": "Maryland-relative", "output": "{\"kind\":\"relative\",\"before\":6.3,\"after\":6.3,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.1}"}
+{"id": "Missouri-points", "output": "{\"kind\":\"points\",\"before\":7.5,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.1}"}
+{"id": "Arkansas-count", "output": "{\"kind\":\"count\",\"before\":8.9,\"after\":9.4,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Indiana-count", "output": "{\"kind\":\"count\",\"before\":6.9,\"after\":7.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.6}"}
+{"id": "Alabama-relative", "output": "{\"kind\":\"relative\",\"before\":8.5,\"after\":8.2,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-1.76}"}
+{"id": "Washington-points", "output": "{\"kind\":\"points\",\"before\":6.3,\"after\":6.5,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.1,\"op\":\">\",\"value\":null}"}
+{"id": "Maine-relative", "output": "{\"kind\":\"relative\",\"before\":5.9,\"after\":5.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-10.17}"}
+{"id": "Hawaii-points", "output": "{\"kind\":\"points\",\"before\":3.2,\"after\":3.5,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.15,\"kind\":\"points\",\"before\":3.2,\"after\":3.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.15}"}
+{"id": "Delaware-relative", "output": "{\"kind\":\"relative\",\"before\":6.5,\"after\":6.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":9.23}"}
+{"id": "Vermont-relative", "output": "{\"kind\":\"relative\",\"before\":3.4,\"after\":4.2,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":35.29}"}
+{"id": "New Hampshire-points", "output": "{\"kind\":\"points\",\"before\":4.7,\"after\":4.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.1}"}
+{"id": "Illinois-relative", "output": "{\"kind\":\"relative\",\"before\":6.2,\"after\":6.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":16.94}"}
+{"id": "Nebraska-relative", "output": "{\"kind\":\"relative\",\"before\":6.1,\"after\":7.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":24.59}"}
+{"id": "South Dakota-points", "output": "{\"kind\":\"points\",\"before\":8.3,\"after\":8.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.1}"}
+{"id": "Kentucky-relative", "output": "{\"kind\":\"relative\",\"before\":5.4,\"after\":6.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":38.89}"}
+{"id": "Maine-count", "output": "{\"kind\":\"count\",\"before\":5.9,\"after\":5.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Louisiana-points", "output": "{\"kind\":\"points\",\"before\":6.9,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":1.2,\"kind\":\"points\"}"}
+{"id": "Iowa-count", "output": "{\"kind\":\"count\",\"before\":5.0,\"after\":5.4,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "District of Columbia-relative", "output": "{\"kind\":\"relative\",\"before\":2.7,\"after\":4.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":33.33}"}
+{"id": "Utah-relative", "output": "{\"kind\":\"relative\",\"before\":8.0,\"after\":8.3,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":1.88}"}
+{"id": "Oklahoma-points", "output": "{\"kind\":\"points\",\"before\":11.4,\"after\":11.5,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.15,\"kind\":\"points\"}"}
+{"id": "District of Columbia-count", "output": "{\"kind\":\"count\",\"before\":2.7,\"after\":4.5,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.0}"}
+{"id": "Michigan-count", "output": "{\"kind\":\"count\",\"before\":4.5,\"after\":5.1,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "District of Columbia-points", "output": "{\"kind\":\"points\",\"before\":2.7,\"after\":4.5,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":2.7,\"kind\":\"points\",\"before\":2.7,\"after\":4.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":2.7}"}
+{"id": "New York-points", "output": "{\"kind\":\"points\",\"before\":4.8,\"after\":5.0,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.3,\"kind\":\"points\",\"before\":4.8,\"after\":5.0,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.3}"}
+{"id": "Arkansas-points", "output": "{\"kind\":\"points\",\"before\":8.9,\"after\":9.4,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.25}"}
+{"id": "Florida-relative", "output": "{\"kind\":\"relative\",\"before\":10.7,\"after\":10.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":2.8}"}
+{"id": "Alaska-points", "output": "{\"kind\":\"points\",\"before\":10.4,\"after\":11.0,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.3}"}
+{"id": "Nebraska-count", "output": "{\"kind\":\"count\",\"before\":6.1,\"after\":7.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Connecticut-points", "output": "{\"kind\":\"points\",\"before\":5.7,\"after\":5.8,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.15,\"op\":\">\",\"value\":0.15}"}
+{"id": "New Mexico-count", "output": "{\"kind\":\"count\",\"before\":9.1,\"after\":10.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Idaho-count", "output": "{\"kind\":\"count\",\"before\":8.9,\"after\":9.2,\"early_n\":1,\"late_n\":1,\"op\":\"<\",\"value\":-9.2}"}
+{"id": "Colorado-points", "output": "{\"kind\":\"points\",\"before\":6.7,\"after\":7.9,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.6,\"kind\":\"points\",\"before\":6.7,\"after\":7.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.6}"}
+{"id": "Tennessee-count", "output": "{\"kind\":\"count\",\"before\":9.3,\"after\":9.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Massachusetts-count", "output": "{\"kind\":\"count\",\"before\":2.6,\"after\":2.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Missouri-relative", "output": "{\"kind\":\"relative\",\"before\":7.5,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":4.0}"}
+{"id": "Michigan-relative", "output": "{\"kind\":\"relative\",\"before\":4.5,\"after\":5.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":6.67}"}
+{"id": "New Jersey-count", "output": "{\"kind\":\"count\",\"before\":7.2,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-1.0}"}
+{"id": "Georgia-points", "output": "{\"kind\":\"points\",\"before\":11.4,\"after\":12.0,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.9,\"kind\":\"points\",\"before\":11.4,\"after\":12.0,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.9}"}
+{"id": "Arkansas-relative", "output": "{\"kind\":\"relative\",\"before\":8.9,\"after\":9.4,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":8.43}"}
+{"id": "Rhode Island-relative", "output": "{\"kind\":\"relative\",\"before\":4.5,\"after\":4.6,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":3.33}"}
+{"id": "Ohio-points", "output": "{\"kind\":\"points\",\"before\":6.1,\"after\":6.7,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.3,\"kind\":\"points\",\"before\":6.1,\"after\":6.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.3}"}
+{"id": "Massachusetts-points", "output": "{\"kind\":\"points\",\"before\":2.6,\"after\":2.8,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.1,\"op\":\">\",\"value\":0.1}"}
+{"id": "New Jersey-relative", "output": "{\"kind\":\"relative\",\"before\":7.2,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":3.47}"}
+{"id": "Illinois-points", "output": "{\"kind\":\"points\",\"before\":6.2,\"after\":6.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.35}"}
+{"id": "Utah-points", "output": "{\"kind\":\"points\",\"before\":8.0,\"after\":8.3,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.45,\"kind\":\"points\",\"before\":8.0,\"after\":8.3,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.45}"}
+{"id": "Florida-points", "output": "{\"kind\":\"points\",\"before\":10.7,\"after\":10.9,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.1,\"op\":\">\",\"value\":0.1}"}
+{"id": "Ohio-count", "output": "{\"kind\":\"count\",\"before\":6.1,\"after\":6.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Nevada-points", "output": "{\"kind\":\"points\",\"before\":10.8,\"after\":11.4,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.9,\"kind\":\"points\",\"before\":10.8,\"after\":11.4,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.9}"}
+{"id": "Mississippi-points", "output": "{\"kind\":\"points\",\"before\":10.3,\"after\":9.7,\"early_n\":null,\"late_n\":null,\"op\":\"<=\",\"value\":-0.9}"}
+{"id": "Montana-points", "output": "{\"kind\":\"points\",\"before\":8.4,\"after\":8.8,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.6,\"kind\":\"points\",\"before\":8.4,\"after\":8.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.6}"}
+{"id": "Texas-points", "output": "{\"kind\":\"points\",\"before\":16.4,\"after\":16.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.15}"}
+{"id": "North Carolina-relative", "output": "{\"kind\":\"relative\",\"before\":9.2,\"after\":8.6,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-9.78}"}
+{"id": "Louisiana-relative", "output": "{\"kind\":\"relative\",\"before\":6.9,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":5.8}"}
+{"id": "Iowa-points", "output": "{\"kind\":\"points\",\"before\":5.0,\"after\":5.4,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.2,\"kind\":\"points\",\"before\":5.0,\"after\":5.4,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.2}"}
+{"id": "Oregon-count", "output": "{\"kind\":\"count\",\"before\":5.5,\"after\":5.2,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Michigan-points", "output": "{\"kind\":\"points\",\"before\":4.5,\"after\":5.1,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.9,\"kind\":\"points\",\"before\":4.5,\"after\":5.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.9}"}
+{"id": "Arizona-points", "output": "{\"kind\":\"points\",\"before\":9.9,\"after\":10.3,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.6,\"op\":\">\",\"value\":null}"}
+{"id": "Missouri-count", "output": "{\"kind\":\"count\",\"before\":7.5,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Tennessee-relative", "output": "{\"kind\":\"relative\",\"before\":9.3,\"after\":9.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":2.15}"}
+{"id": "New Hampshire-count", "output": "{\"kind\":\"count\",\"before\":4.7,\"after\":4.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Minnesota-relative", "output": "{\"kind\":\"relative\",\"before\":4.2,\"after\":5.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":32.14}"}
+{"id": "Iowa-relative", "output": "{\"kind\":\"relative\",\"before\":5.0,\"after\":5.4,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":12.0}"}
+{"id": "Colorado-relative", "output": "{\"kind\":\"relative\",\"before\":6.7,\"after\":7.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":26.87}"}
+{"id": "Alaska-count", "output": "{\"kind\":\"count\",\"before\":10.4,\"after\":11.0,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "North Carolina-count", "output": "{\"kind\":\"count\",\"before\":9.2,\"after\":8.6,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Indiana-points", "output": "{\"kind\":\"points\",\"before\":6.9,\"after\":7.5,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.9,\"kind\":\"points\",\"before\":6.9,\"after\":7.5,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.9}"}
+{"id": "Alabama-count", "output": "{\"kind\":\"count\",\"before\":8.5,\"after\":8.2,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.3}"}
+{"id": "Illinois-count", "output": "{\"kind\":\"count\",\"before\":6.2,\"after\":6.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Wisconsin-points", "output": "{\"kind\":\"points\",\"before\":4.9,\"after\":5.3,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.2}"}
+{"id": "California-count", "output": "{\"kind\":\"count\",\"before\":6.4,\"after\":5.9,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Texas-count", "output": "{\"kind\":\"count\",\"before\":16.4,\"after\":16.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "South Carolina-count", "output": "{\"kind\":\"count\",\"before\":9.1,\"after\":9.0,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "New Mexico-relative", "output": "{\"kind\":\"relative\",\"before\":9.1,\"after\":10.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":16.48}"}
+{"id": "Florida-count", "output": "{\"kind\":\"count\",\"before\":10.7,\"after\":10.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Louisiana-count", "output": "{\"kind\":\"count\",\"before\":6.9,\"after\":7.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Kansas-points", "output": "{\"kind\":\"points\",\"before\":8.4,\"after\":8.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.15}"}
+{"id": "Rhode Island-count", "output": "{\"kind\":\"count\",\"before\":4.5,\"after\":4.6,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Georgia-count", "output": "{\"kind\":\"count\",\"before\":11.4,\"after\":12.0,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "California-relative", "output": "{\"kind\":\"relative\",\"before\":6.4,\"after\":5.9,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-3.91}"}
+{"id": "West Virginia-points", "output": "{\"kind\":\"points\",\"before\":5.9,\"after\":5.8,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":-0.15,\"kind\":\"points\",\"before\":5.9,\"after\":5.8,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":-0.15,\"kind\":\"points\",\"before\":5.9,\"after\":5.8,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":-0.15,\"kind\":\"points\",\"before\":5.9,\"after\":5.8,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":-0.15,\"kind\":\"points\",\"before\":5.9,\"after"}
+{"id": "Virginia-points", "output": "{\"kind\":\"points\",\"before\":6.4,\"after\":6.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.75}"}
+{"id": "Alabama-points", "output": "{\"kind\":\"points\",\"before\":8.5,\"after\":8.2,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.45}"}
+{"id": "South Carolina-relative", "output": "{\"kind\":\"relative\",\"before\":9.1,\"after\":9.0,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.55}"}
+{"id": "Oklahoma-relative", "output": "{\"kind\":\"relative\",\"before\":11.4,\"after\":11.5,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.44}"}
+{"id": "Colorado-count", "output": "{\"kind\":\"count\",\"before\":6.7,\"after\":7.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Tennessee-points", "output": "{\"kind\":\"points\",\"before\":9.3,\"after\":9.7,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":0.6,\"kind\":\"points\",\"before\":9.3,\"after\":9.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":0.6}"}
+{"id": "Wisconsin-count", "output": "{\"kind\":\"count\",\"before\":4.9,\"after\":5.3,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "Alaska-relative", "output": "{\"kind\":\"relative\",\"before\":10.4,\"after\":11.0,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":8.65}"}
+{"id": "North Dakota-points", "output": "{\"kind\":\"points\",\"before\":4.5,\"after\":6.1,\"early_n\":null,\"late_n\":null,\"op\":\"=\",\"value\":2.4,\"kind\":\"points\",\"before\":4.5,\"after\":6.1,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":2.4}"}
+{"id": "Delaware-count", "output": "{\"kind\":\"count\",\"before\":6.5,\"after\":6.9,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":null}"}
+{"id": "New York-count", "output": "{\"kind\":\"count\",\"before\":4.8,\"after\":5.0,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-5.0}"}
+{"id": "Ohio-relative", "output": "{\"kind\":\"relative\",\"before\":6.1,\"after\":6.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":14.75}"}
+{"id": "West Virginia-relative", "output": "{\"kind\":\"relative\",\"before\":5.9,\"after\":5.8,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":-0.85}"}
+{"id": "South Carolina-points", "output": "{\"kind\":\"points\",\"before\":9.1,\"after\":9.0,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.15}"}
+{"id": "Mississippi-count", "output": "{\"kind\":\"count\",\"before\":10.3,\"after\":9.7,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":null}"}
+{"id": "Arizona-relative", "output": "{\"kind\":\"relative\",\"before\":9.9,\"after\":10.3,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":2.02}"}
+{"id": "Wisconsin-relative", "output": "{\"kind\":\"relative\",\"before\":4.9,\"after\":5.3,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":12.24}"}
+{"id": "Texas-relative", "output": "{\"kind\":\"relative\",\"before\":16.4,\"after\":16.7,\"early_n\":null,\"late_n\":null,\"op\":\">\",\"value\":2.74}"}
+{"id": "West Virginia-count", "output": "{\"kind\":\"count\",\"before\":5.9,\"after\":5.8,\"early_n\":null,\"late_n\":null,\"op\":\"<\",\"value\":-0.1}"}

@@ -192,7 +192,7 @@ def score():
         dist = sorted(sum(rng.choices(diff, k=51)) for _ in range(10000))
         summary["gain_over_" + tag] = dict(
             net=sum(diff),
-            percentile_interval_net=[dist[249], dist[974]],
+            percentile_interval_net=[dist[249], dist[9749]],
             jurisdictions_ahead=sum(d > 0 for d in diff),
             tied=diff.count(0),
             behind=sum(d < 0 for d in diff),

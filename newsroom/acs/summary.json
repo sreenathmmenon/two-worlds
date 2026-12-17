@@ -1,0 +1,65 @@
+{
+  "training_rate_pair_overlap": [],
+  "plain": {
+    "correct": 12,
+    "exact": 3,
+    "invalid": 117,
+    "false_approval": 13,
+    "supported_approved": 8,
+    "complete": 0,
+    "exact_proofs": 0,
+    "correct_by_task": {
+      "count": 0,
+      "points": 5,
+      "relative": 7
+    }
+  },
+  "three": {
+    "correct": 73,
+    "exact": 21,
+    "invalid": 18,
+    "false_approval": 21,
+    "supported_approved": 23,
+    "complete": 0,
+    "exact_proofs": 2,
+    "correct_by_task": {
+      "count": 3,
+      "points": 44,
+      "relative": 26
+    }
+  },
+  "specialist": {
+    "correct": 107,
+    "exact": 105,
+    "invalid": 44,
+    "false_approval": 0,
+    "supported_approved": 37,
+    "complete": 17,
+    "exact_proofs": 37,
+    "correct_by_task": {
+      "count": 37,
+      "points": 20,
+      "relative": 50
+    }
+  },
+  "gain_over_plain": {
+    "net": 95,
+    "percentile_interval_net": [
+      83,
+      107
+    ],
+    "jurisdictions_ahead": 48,
+    "tied": 2,
+    "behind": 1
+  },
+  "gain_over_three": {
+    "net": 34,
+    "percentile_interval_net": [
+      23,
+      46
+    ],
+    "jurisdictions_ahead": 27,
+    "tied": 22,
+    "behind": 2
+  }
+}
