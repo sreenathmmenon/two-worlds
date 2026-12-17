@@ -1,0 +1,5 @@
+# Secondary check of the released workflow
+
+Decision to run this comparison followed inspection of C’s first-pass mistakes. It is separate from [the locked study](../acs/Protocol.md). The review logic, prompt and adapter already existed at [the pre-test commit](https://github.com/sreenathmmenon/two-worlds/tree/d628847308a76370854b9e5d38e12de06dd66fb7/newsroom).
+
+Use the previously released standalone review path unchanged for each of the three systems. The first response is retained. Only an unusable program triggers one generation with the original training instruction and the same demonstration budget. Do not supply gold fields, decisions or alternative model outputs. Retain the existing count, direction and rate checks. Count every unresolved hold as a miss. Changes and retries require human review even when the proposal is correct. Use the same MLX configuration and batches as the primary run. Report the workload and all outcomes, including regressions. The result measures proposed decisions before any human review.
