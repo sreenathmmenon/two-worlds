@@ -19,34 +19,38 @@ Move the workforce slider, then reveal the published counts. No sign-in or downl
 
 **5× as many exact readings on Census data.** On the first attempt, Two Worlds extracted every field correctly on **105 of 153** drafts. The same Qwen3.5-4B model got 21 with three examples and 3 without them. That puts Two Worlds **54.9 percentage points ahead** of the prompted baseline.
 
-I wrote and scored the following tests using figures from three external publishers. All three models received the same evidence and used the same arithmetic checker.
+I wrote and scored these challenges using figures from the US Census Bureau, the Bureau of Labor Statistics (BLS) and Our World in Data. **Base** is the plain 4B model. **3-shot** gives it three examples. All three readers use the same arithmetic checker.
 
-| Challenge | What earned credit | Two Worlds | With 3 examples | Plain 4B |
-| :--- | :--- | ---: | ---: | ---: |
-| [US Census Bureau](https://sreenathmenon.com/two-worlds/#census) | Exact readings on 153 drafts about uninsured rates, first attempt | **105** | 21 | 3 |
-| [Bureau of Labor Statistics](https://sreenathmenon.com/two-worlds/#states) | Exact fields and two verified counterexamples on 51 cases, first attempt | **38** | 14 | 0 |
-| [BLS follow-up](https://sreenathmenon.com/two-worlds/#approvals) | Correct verdicts on 51 later-year claims, first attempt | **42** | 24 | 14 |
-| [Our World in Data](https://sreenathmenon.com/two-worlds/review.html#energy) | Exact fields on 48 electricity claims, after identical review | **48** | 39 | 36 |
+### First attempts
+
+| Test | Two Worlds | 3-shot | Base |
+| :--- | ---: | ---: | ---: |
+| [Census](https://sreenathmenon.com/two-worlds/#census) · exact readings out of 153 | **105** | 21 | 3 |
+| [BLS](https://sreenathmenon.com/two-worlds/#states) · complete proofs out of 51 | **38** | 14 | 0 |
+| [BLS follow-up](https://sreenathmenon.com/two-worlds/#approvals) · correct verdicts out of 51 | **42** | 24 | 14 |
 
 ### Which headlines would an editor approve?
 
 - **Health insurance.** Two Worlds approved 37 of 51 supported drafts and **0 of 102 unsupported drafts**. The prompted baseline approved 23 supported and 21 unsupported drafts. [Inspect all 459 first responses](newsroom/acs/decisions.csv).
 - **Union membership.** Two Worlds and the prompted baseline each approved 13 headlines. **All 13 specialist approvals** had support, compared with **5 of 13** for the baseline. Two specialist approvals had a correct verdict despite an incorrect field. [Compare the headlines side by side](https://sreenathmenon.com/two-worlds/#approvals).
-- **Renewable electricity.** On 36 percentage-point claims, correct specialist verdicts rose from **19 to 36** when I changed the review rules. The specialist used two retries across the full 48 cases. The [review lab](https://sreenathmenon.com/two-worlds/review.html#energy) flags 38 verdicts that could change with rounding.
+
+### Renewable electricity with the same review rules
+
+**48 geographies, 48 exact readings.** I locked the electricity test locally before generation. With identical review, Two Worlds matched all 48 readings, versus 39 for the prompted model and 36 for the plain base. The specialist used two retries. [Explore the electricity challenge](https://sreenathmenon.com/two-worlds/review.html#energy).
 
 <details>
 <summary><strong>Study design and full first-attempt results</strong></summary>
 
 I [published the Census test before inference](https://github.com/sreenathmmenon/two-worlds/commit/d628847308a76370854b9e5d38e12de06dd66fb7). For each state and D.C., I wrote three claims using [Census Bureau uninsured rates](https://www2.census.gov/library/publications/2025/demo/acsbr-024.pdf#page=8). None of the 51 rate pairs appeared in adapter training. The three systems ran in the same 4-bit MLX environment. An exact reading had to match all seven fields, including the direction and threshold.
 
-| Census first attempt | Two Worlds | With 3 examples | Plain 4B |
+| Census | Two Worlds | 3-shot | Base |
 | :--- | ---: | ---: | ---: |
 | All fields exact out of 153 | **105** | 21 | 3 |
 | Correct verdicts out of 153 | **107** | 73 | 12 |
 | All three verdicts correct out of 51 groups | **17** | 0 | 0 |
-| Supported claims approved out of 51 | **37** | 23 | 8 |
+| Valid approvals out of 51 | **37** | 23 | 8 |
 | False approvals out of 102 | **0** | 21 | 13 |
-| Invalid responses counted as misses | 44 | **18** | 117 |
+| Invalid, scored as misses | 44 | **18** | 117 |
 
 The prompted model did better on percentage-point verdicts, 44 to 20. Two Worlds did better on relative changes, 50 to 26. The model missed 46 verdicts overall, including 44 invalid outputs and two wrong decisions.
 
@@ -80,13 +84,13 @@ In a separate rewrite audit, Adaption Visualize exposed **55 changed verdicts** 
 
 I then tested new electricity and synthetic claims using the same review rules for all three readers. None of the 108 new rate pairs appeared in training.
 
-| Exact readings after review | Two Worlds | With 3 examples | Plain 4B |
+| Reviewed | Two Worlds | 3-shot | Base |
 | :--- | ---: | ---: | ---: |
-| [Electricity across 48 geographies](https://sreenathmenon.com/two-worlds/review.html#energy) | **48 / 48** | 39 | 36 |
-| [60 synthetic boundary cases](https://sreenathmenon.com/two-worlds/review.html#fresh) | **60 / 60** | 36 | 34 |
-| Census development replay | **153 / 153** | 58 | 71 |
+| [Energy](https://sreenathmenon.com/two-worlds/review.html#energy) | **48 / 48** | 39 | 36 |
+| [Synthetic](https://sreenathmenon.com/two-worlds/review.html#fresh) | **60 / 60** | 36 | 34 |
+| Census replay | **153 / 153** | 58 | 71 |
 
-The synthetic replay used one specialist retry. I locked the electricity test locally before generation. [Review the methods, retries and individual decisions](Review.md).
+The synthetic replay used one specialist retry. On 36 electricity claims about percentage points, correct specialist verdicts rose from **19 to 36** under the new review rules. The review lab flags 38 of 48 electricity verdicts that could change with rounding. [Review the methods, retries and individual decisions](Review.md).
 
 <details>
 <summary><strong>Other comparisons and limits</strong></summary>
