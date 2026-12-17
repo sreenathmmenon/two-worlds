@@ -13,7 +13,11 @@ def build():
     rows = [
         dict(
             r,
-            link=source[r["group"]]["link"],
+            link=source[r["group"]]["source"],
+            observation={
+                key: source[r["group"]][key]
+                for key in ("country", "from_year", "earlier", "to_year", "later")
+            },
             runs={
                 k: {a: items[i][a] for a in ("raw", "correct", "predicted", "exact")}
                 for k, items in outputs.items()

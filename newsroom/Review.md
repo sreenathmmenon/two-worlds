@@ -1,8 +1,14 @@
 # Two Worlds for the numbers desk
 
-## Try the live models
+## Start with the released model
 
-On the configured Apple Silicon Mac, open **Open Two Worlds.command**. Keep its terminal open and use [the local page](http://127.0.0.1:8746/). Stop the server with Control-C in the terminal. This launcher serves a local address on port 8746 and loads the two Adaption adapters and an optional independent fallback into memory. It never forwards the pasted excerpt to an external API. Downloaded receipts include the pasted text, both raw generations, the interpreted fields, the computed answer, any review flags and the loaded adapter hashes.
+[Try the investigation](https://sreenathmenon.com/two-worlds/) to inspect recorded responses without downloading a model. For a fresh claim, download the [specialist adapter and inference code](https://huggingface.co/sreenathmmenon/Two-Worlds-Qwen3.5-4B) and follow its model card. Run `python3 -S verify_results.py` from the [source repository](https://github.com/sreenathmmenon/two-worlds) with Python 3.12 or newer to reproduce the published scores offline.
+
+## Earlier multi-model desk
+
+This local research setup also requires the original auditor checkpoint. The public specialist download alone runs the standalone instructions above.
+
+On the configured Apple Silicon Mac, open **Open Two Worlds.command**. Keep its terminal open and use the address it prints, `http://127.0.0.1:8746/`. Stop the server with Control-C in the terminal. This launcher serves a local address on port 8746 and loads the two Adaption adapters and an optional independent fallback into memory. It never forwards the pasted excerpt to an external API. Downloaded receipts include the pasted text, both raw generations, the interpreted fields, the computed answer, any review flags and the loaded adapter hashes.
 
 Choose Census. Ask whether fewer households owned homes. Reveal the actual counts **after** the proof. The [census release](https://www.ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/housingenglandandwales/census2021) gives the rounded totals for England and Wales. Choose Unit trap to contrast a fall of 1.8 percentage points with about 2.8% relative to the initial share. Library tests the decision with both totals present. A decline tests a strict signed comparison.
 
@@ -37,7 +43,7 @@ To regenerate the smaller Direction 120 predictions in a separate copy, move its
 
 ## Data and limits
 
-The rates come from [World Development Indicators](https://data.worldbank.org/) through the [Indicators API](https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures). Retain the original series attribution and [World Bank data terms](https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets). The supplied API responses are dated snapshots. Each source record identifies the indicator, country, dates, original values, API URL and snapshot checksum. The country samples and language templates were selected for controlled arithmetic exercises. Only the rates are sourced. The claims are generated and the hypothetical populations are not estimates. The two locked evaluations differ in question types, wording and precision. Do not pool their scores.
+The rates come from World Development Indicators through the [Indicators API](https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures). Retain the original series attribution and [World Bank data terms](https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets). The [source snapshots](raw/) preserve the data used for scoring. The [claim viewer](<field500/Read the evidence.html>) shows the original values and links to the live API. Historical chart URLs in the locked source records are retained for reproducibility. Each source record identifies the indicator, country, dates, original values, API URL and snapshot checksum. The country samples and language templates were selected for controlled arithmetic exercises. Only the rates are sourced. The claims are generated and the hypothetical populations are not estimates. The two locked evaluations differ in question types, wording and precision. Do not pool their scores.
 
 See the release LICENSE and NOTICE for the original software and specialist adapter. Base-model, library and source-data terms remain separate.
 

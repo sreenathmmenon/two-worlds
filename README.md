@@ -2,13 +2,13 @@
 
 **Would you print “Fewer workers belonged to a union” if the membership rate fell from 10.3% to 10.1%?** In the [US release](https://www.bls.gov/news.release/archives/union2_01192023.htm), estimated membership actually grew by 273,000. Two Worlds shows why the rates alone cannot settle the headline.
 
-[**Try the interactive investigation**](https://sreenathmmenon.github.io/two-worlds/) · [Hugging Face weights](https://huggingface.co/sreenathmenon/Two-Worlds-Qwen3.5-4B) · [Kaggle weights](https://www.kaggle.com/models/sreenathmenon/two-worlds) · [Audit individual responses](https://sreenathmmenon.github.io/two-worlds/newsroom/specialist77/Judge%20walkthrough.html) · [Scorecard](scorecard.json)
+[**Try the interactive investigation**](https://sreenathmenon.com/two-worlds/) · [Hugging Face weights](https://huggingface.co/sreenathmmenon/Two-Worlds-Qwen3.5-4B) · [Kaggle weights](https://www.kaggle.com/models/sreenathmenon/two-worlds) · [Audit individual responses](https://sreenathmenon.com/two-worlds/newsroom/specialist77/Judge%20walkthrough.html) · [Scorecard](scorecard.json)
 
 Choose an answer, switch the second workforce from 10,000 to 11,000 and reveal the published estimates. The interactive report uses recorded model responses. All of its calculations run in the browser.
 
 ## What changed after training?
 
-Adaption AutoScientist fine-tuned Qwen3.5-4B on [1,069 verified training examples](newsroom/Two-Worlds-Translator.csv). The LoRA adapter translates a source excerpt and a draft into numbers, units, totals and a comparison. The same arithmetic checker evaluates all three models. If the facts permit opposite outcomes, it constructs two populations and verifies both. Editors can see the assumptions, the missing evidence and a narrower rewrite.
+Adaption AutoScientist fine-tuned Qwen3.5-4B on [1,069 verified training examples](newsroom/Two-Worlds-Translator.csv). The LoRA adapter translates a source excerpt and a draft into numbers, units, totals and a comparison. The same arithmetic checker evaluates the plain base model, the base model prompted with three examples and the trained specialist. If the facts permit opposite outcomes, it constructs two populations and verifies both. Editors can see the assumptions, the missing evidence and a narrower rewrite.
 
 | First response, same 4-bit MLX runtime | Base | Base + 3 examples | Two Worlds C |
 | --- | ---: | ---: | ---: |
@@ -38,10 +38,10 @@ This checks SHA-256 hashes and recomputes scores from stored responses in a temp
 
 ## Run a new claim
 
-Use the [model repository](https://huggingface.co/sreenathmenon/Two-Worlds-Qwen3.5-4B) for the full inference code and adapter. The supplied loader maps Adaption's tensor names. On Apple Silicon with Python 3.12 and the Hugging Face CLI, use a fresh environment.
+Use the [model repository](https://huggingface.co/sreenathmmenon/Two-Worlds-Qwen3.5-4B) for the full inference code and adapter. The supplied loader maps Adaption's tensor names. On Apple Silicon with Python 3.12 and the Hugging Face CLI, use a fresh environment.
 
 ```sh
-hf download sreenathmenon/Two-Worlds-Qwen3.5-4B --local-dir two-worlds-model
+hf download sreenathmmenon/Two-Worlds-Qwen3.5-4B --local-dir two-worlds-model
 cd two-worlds-model
 python3 -m pip install -r requirements-mlx.txt
 python3 fetch_model.py

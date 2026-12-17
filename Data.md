@@ -10,7 +10,13 @@ A library reports that returning readers rose from 20% to 30% of readership. Hol
 
 A shortcut that always withholds judgment on missing totals will fail. When the earlier share is zero and the later share is positive, the later count must be greater for any compatible positive whole populations. The zero-rate pairs test this directly.
 
-## Records
+## Released specialist
+
+The [1,069 training pairs](newsroom/Two-Worlds-Translator.csv) contain a prompt and its verified structured answer. The specialist learned to extract fields. A shared arithmetic checker evaluates the translated claims. The 204 synthetic questions were excluded from training and reused during development.
+
+The [first state study](newsroom/bls51/Protocol.md) asks for two possible outcomes when totals are missing. The [later study](newsroom/forward51/Protocol.md) tests 17 supported, 17 contradicted and 17 undecidable claims. Both use published rates as exact inputs for arithmetic exercises.
+
+## Earlier records
 
 | File | Rows | Role |
 |---|---:|---|

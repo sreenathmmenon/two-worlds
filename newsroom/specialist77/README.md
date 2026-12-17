@@ -18,7 +18,7 @@ tags:
 
 A return rate rises from 20% to 30%. Did more readers come back? With 100 readers each year, 20 becomes 30. With 1,000 then 100 readers, 200 becomes 30. Both answers fit. Two Worlds shows the editor what to ask for next.
 
-**Use the included loader.** This is an adapter with the original Adaption tensor names. Download the full repository with `hf download sreenathmenon/Two-Worlds-Qwen3.5-4B --local-dir two-worlds-model`, then run the commands below inside that directory. The interactive report uses recorded outputs and runs without downloading weights.
+**Use the included loader.** This is an adapter with the original Adaption tensor names. Download the full repository with `hf download sreenathmmenon/Two-Worlds-Qwen3.5-4B --local-dir two-worlds-model`, then run the commands below inside that directory. The interactive report uses recorded outputs and runs without downloading weights.
 
 When a draft claims that more people returned, the crucial question is whether the evidence supplies two counts or just two rates. This adapter translates a short English excerpt and a draft claim into a typed arithmetic problem. The supplied checker can construct two hypothetical populations when either outcome is possible.
 

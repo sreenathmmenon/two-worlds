@@ -12,7 +12,7 @@
 </section><section><h2>Inspect any decision</h2>
 <div class="row"><select id="model" aria-label="Model"></select><select id="domain" aria-label="Domain"><option value="">All domains</option></select><select id="filter" aria-label="Filter by outcome"><option value="">Every claim</option><option value="error">Errors</option><option value="false">False approvals</option><option value="win">Fixed vs three examples</option><option value="loss">Regressed vs three examples</option><option value="mismatch">Right label, wrong program</option></select></div>
 <div class="row"><button id="prev">← Previous</button><button id="next">Next →</button><span id="count" aria-live="polite"></span></div>
-<div id="item"><small id="slug"></small><h3 id="claim"></h3><p id="case"></p><p><a id="source" target="_blank" rel="noreferrer">World Bank indicator ↗</a></p>
+<div id="item"><small id="slug"></small><h3 id="claim"></h3><p id="case"></p><p><span id="observed"></span> <a id="source" target="_blank" rel="noreferrer">World Bank series (JSON) ↗</a></p>
 <div class="double"><article><small>Reference arithmetic</small><h3 id="expected"></h3><p id="proof"></p><details><summary>Expected fields</summary><pre id="fields"></pre></details></article>
 <article><small id="name"></small><h3 id="predicted"></h3><p id="explain" class="sub"></p><pre id="raw"></pre></article></div>
 <details><summary>All outputs on this question</summary><pre id="all"></pre></details></div>
@@ -50,6 +50,8 @@ function show(){
  let r=subset[n];$('count').textContent=r?(n+1)+' of '+subset.length:'No matching claims';$('prev').disabled=n===0;$('next').disabled=n>=subset.length-1;$('item').hidden=!r;if(!r)return
  let k=$('model').value,a=r.runs[k]
  for(let [id,value] of Object.entries({slug:r.domain+' / '+r.group+' / '+r.id,claim:r.claim,case:r.evidence,expected:r.answer.verdict,proof:r.answer.check,fields:JSON.stringify(r.program,null,2),name:friendly(k)+' · raw output below',predicted:a.predicted,explain:mode==='short'?'Direct label':a.exact?'All fields match the reference.':'The program differs from the reference or is invalid.',raw:a.raw,all:Object.entries(r.runs).map(([key,x])=>friendly(key)+' · '+key.split('-')[1]+'\n'+x.raw).join('\n\n')}))$(id).textContent=value
+ const o=r.observation
+ $('observed').textContent=o.country+' · '+o.from_year+' ('+o.earlier+'%) → '+o.to_year+' ('+o.later+'%).'
  $('source').href=r.link;$('predicted').className=a.correct?'':'error'
 }
 for(let mode of ['short','translate'])$(mode).onclick=()=>change(mode)
