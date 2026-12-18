@@ -1,0 +1,57 @@
+Two Worlds   /   Colab T4   /   18 December 2026
+
+Notebook SHA-256   cca52190d1da81baa1009b759cd45a5696798703289b774af1839d59e8a17839
+Adapter revision  4c8b7e33238fc7bd6af11c021c3c9deb9e4cc733
+
+Standard output from the four code cells. Progress widgets and library diagnostics omitted.
+The four fixed inputs and one editable example are a demonstration, not a benchmark.
+
+Tesla T4 2.14.1+cu130
+Ready for inference 5.24.1 0.22.0
+
+Verified 16 files including adapter d487227bce74abf34c9bec69ceff91d98fe1152754aa8811514bec636475e8ae
+{'name': 'Qwen/Qwen3.5-4B', 'revision': '851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a', 'gpu': 'Tesla T4', 'precision': 'torch.bfloat16', 'torch': '2.14.1+cu130', 'transformers': '5.24.1', 'thinking': False, 'sampling': False}
+Loaded model 7.83 GiB
+Verified every loaded adapter tensor.
+Ready · 256 tensors · Tesla T4 torch.bfloat16
+
+
+employment increased  ·  8.41 s
+Evidence Australia, employment-to-population ratio. Earlier: 64.2%. Later: 64.2%.
+Model {"kind":"count","before":64.2,"after":64.2,"early_n":null,"late_n":null,"op":">","value":null}
+
+Checker INSUFFICIENT With totals 1000 and 10000, counts go from 642 to 6420. With totals 1000 and 1000, they go from 642 to 642. Both preserve the rates.
+Two possible worlds [[1000, 10000, 642, 6420], [1000, 1000, 642, 642]]
+
+The uninsured share fell by more than 3.61%.  ·  5.08 s
+Evidence In 2023, 8.3% of people in South Dakota lacked health insurance. In 2024, the figure was 8.1%.
+Model {"kind":"relative","before":8.3,"after":8.1,"early_n":null,"late_n":null,"op":"<","value":-3.61}
+
+Checker CONTRADICTED The signed difference is -0.2 percentage points. Dividing by 8.3 and multiplying by 100 gives -200/83%.
+
+More readers returned.  ·  4.27 s
+Evidence In year one, 20% of 100 readers returned. In year two, 30% of 100 readers returned.
+Model {"kind":"count","before":20,"after":30,"early_n":100,"late_n":100,"op":">","value":null}
+
+Checker SUPPORTED Earlier = 20% of 100 = 20. Later = 30% of 100 = 30. Compare 30 > 20.
+
+More readers returned.  ·  4.3 s
+Evidence In year one, 20% of 1,000 readers returned. In year two, 30% of 100 readers returned.
+Model {"kind":"count","before":20,"after":30,"early_n":1000,"late_n":100,"op":">","value":null}
+
+Checker CONTRADICTED Earlier = 20% of 1000 = 200. Later = 30% of 100 = 30. Compare 30 > 200.
+
+First-response verdicts 4 of 4 correct
+Expected INSUFFICIENT · observed INSUFFICIENT
+Expected CONTRADICTED · observed CONTRADICTED
+Expected SUPPORTED · observed SUPPORTED
+Expected CONTRADICTED · observed CONTRADICTED
+
+
+More readers returned.  ·  4.51 s
+Evidence The share rose from 20% to 30%. The two totals are unknown.
+Model {"kind":"count","before":20,"after":30,"early_n":null,"late_n":null,"op":">","value":null}
+
+Checker INSUFFICIENT With totals 100 and 100, counts go from 20 to 30. With totals 1000 and 100, they go from 200 to 30. Both preserve the rates.
+Two possible worlds [[100, 100, 20, 30], [1000, 100, 200, 30]]
+Session recorded in two-worlds-session.json on this runtime.

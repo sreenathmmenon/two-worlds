@@ -6,6 +6,8 @@ Two Worlds checks statistical headlines and shows editors which missing fact cou
 <p align="center"><strong>Live demo → <a href="https://sreenathmenon.com/two-worlds/">https://sreenathmenon.com/two-worlds/</a></strong><br>
 Move the workforce slider, then reveal the published counts. No sign-in or download required.</p>
 
+**[Watch the 60-second demo](https://sreenathmenon.com/two-worlds/film/Two-Worlds-60s.mp4)** · **[Run a new claim on a Colab GPU](https://colab.research.google.com/github/sreenathmmenon/two-worlds/blob/main/Two-Worlds-Live.ipynb)** · [See the T4 outputs](film/T4-run.txt)
+
 ## 63 justified approvals. Zero unsupported.
 
 **[98.5% exact on the first attempt · Explore the evidence →](https://sreenathmenon.com/two-worlds/external.html)**
@@ -44,6 +46,25 @@ On a new Canadian exercise both readers got all 110 rate comparisons right. With
 *Post-submission evaluation · 17 December 2026. This descriptive comparison combines an internally scored Statistics Canada exercise with two earlier US studies. The released model and checker are unchanged.*
 
 ## External challenges
+
+### Would another training run still beat prompting?
+
+[Compare all five trained checkpoints](https://sreenathmenon.com/two-worlds/field-check.html#repeats) on 335 US and Canadian exercises. All five beat the three-example baseline on exact first readings.
+
+| All seven fields exact | First readings out of 335 |
+| --- | ---: |
+| Qwen with three examples | 136 |
+| Two additional Adaption runs | 219 and 210 |
+| Two separate Colab training seeds | 219 and 246 |
+| Released Two Worlds | **269** |
+
+Every row used the same four-bit evaluation setup. Training settings differed. These are follow-up comparisons on the same 335 cases, including Census. [Inspect each answer](field-check.csv).
+
+### What did the adapter learn?
+
+On 68 relative-change exercises from the Census and BLS sets, Two Worlds extracted all seven fields on **67**, compared with **4** for prompted Qwen. Correct verdicts were 67 versus 36. On the 68 US percentage-point exercises, prompted Qwen gave more correct verdicts, 55 versus 30. These are retrospective slices of the 335 cases. In the [South Dakota example](newsroom/acs/gold.jsonl#L26), [prompted Qwen](newsroom/acs/three.jsonl#L26) checked a change in points. [Two Worlds](newsroom/acs/specialist.jsonl#L26) recognized a relative change and prevented an unsupported approval.
+
+**When are rules enough?** A parser written after seeing the formats matched 334/335 on the US and Canadian exercises and 136/136 on the latest structured test. Its reach narrowed on different formats. On the 84 transfer cases, Two Worlds matched 74 readings and the parser matched 24. On the 36 evidence switches the counts were 33 and 7. These are retrospective diagnostics. The parser handles a limited vocabulary and schema. [See all ten comparisons](Format-check.md).
 
 **5× as many exact readings on Census data.** On the first attempt, Two Worlds extracted every field correctly on **105 of 153** drafts. The same Qwen3.5-4B model got 21 with three examples and 3 without them. That puts Two Worlds **54.9 percentage points ahead** of the prompted baseline.
 
@@ -168,7 +189,7 @@ python3 predict.py \
 
 Expected verdict **INSUFFICIENT**. With 100 readers in both periods, 20 becomes 30. With 1,000 readers followed by 100, 200 becomes 30. Ask for both totals and inspect the extracted fields.
 
-The public checkpoint is Adaption C. The CUDA loader has been syntax-checked only. The historical multi-model desk requires separate local checkpoints. You can replay its saved outputs without downloading those weights.
+The public checkpoint is Adaption C. The [GPU notebook](https://colab.research.google.com/github/sreenathmmenon/two-worlds/blob/main/Two-Worlds-Live.ipynb) loaded the pinned public base and adapter on a Tesla T4. It verified all 256 adapter tensors before generating. All four demonstration verdicts matched their references. The editable fifth example also produced the expected two worlds. [Read the actual output](film/T4-run.txt). These examples exercise the loader and arithmetic checker. The scored studies use the separate four-bit MLX configuration. The historical multi-model desk requires separate local checkpoints. You can replay its saved outputs without downloading those weights.
 
 Adapter SHA-256 `d487227bce74abf34c9bec69ceff91d98fe1152754aa8811514bec636475e8ae`
 

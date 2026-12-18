@@ -89,6 +89,12 @@ nav a[href="https://github.com/sreenathmmenon/two-worlds/tree/6a5a0d082023844255
 .tw-latest .reviewed{display:block;text-align:center;font-size:12px;margin-top:7px;color:#cbe8d4}
 @media(max-width:925px){.tw-latest{grid-template-columns:1fr 1fr;gap:13px 20px;padding:18px 20px}.tw-latest .third{grid-column:1/-1;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.tw-latest a{padding:9px 15px}.tw-latest .reviewed{margin:0}}
 @media(max-width:610px){.tw-latest{display:block;padding:16px;font-size:13px;margin-top:12px}.tw-latest b{font-size:23px;display:block}.tw-latest .second{padding:0;border:0;margin:12px 0}.tw-latest .third{gap:8px 12px}.tw-latest a{padding:9px 12px}.tw-latest .reviewed{text-align:left}}
+
+.tw-run{display:flex;gap:12px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px 3px 15px;border-bottom:1px solid #c8d7c9;font:600 14px/1.45 system-ui,sans-serif}
+.tw-run a{display:inline-flex;align-items:center;gap:9px;color:#135642;text-decoration:underline;text-underline-offset:4px}
+.tw-run a:hover,.tw-run a:focus-visible{color:#102f2a;text-decoration-thickness:2px}
+.tw-run span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#deecd0;color:#104232;font-size:13px}
+@media(max-width:610px){.tw-run{font-size:13px;gap:8px 14px}.tw-run a{min-height:34px}}
 </style></head>
 <body>
 <nav aria-label="Investigation"><div class="brand"><span class="mark" aria-hidden="true"></span>Two Worlds</div><div><a href="#prooflab">Source tests</a><a href="#lab">Try your rates</a><a href="#results">Results</a><a href="https://github.com/sreenathmmenon/two-worlds/tree/6a5a0d082023844255f82a642f9fe88485783d49">Original ↗</a><a href="review.html">Review lab ↗</a></div></nav>
@@ -98,7 +104,11 @@ nav a[href="https://github.com/sreenathmmenon/two-worlds/tree/6a5a0d082023844255
 <div class="second"><b>63 justified approvals.<br>Zero unsupported.</b>Prompted Qwen approved the same 63, plus 11 the evidence could not justify.</div>
 <div class="third"><a href="external.html">Inspect the 136 cases ↗</a><span class="reviewed">136/136 after review · No retries</span></div>
 </aside>
-
+<div class="tw-run" role="group" aria-label="Watch, run and compare">
+<a href="film/Two-Worlds-60s.mp4"><span aria-hidden="true">▶</span>Watch in 60 seconds</a>
+<a href="https://colab.research.google.com/github/sreenathmmenon/two-worlds/blob/main/Two-Worlds-Live.ipynb"><span aria-hidden="true">↗</span>Run a fresh claim in Colab</a>
+<a href="field-check.html#repeats"><span aria-hidden="true">↗</span>Compare 5 training runs on 335 cases</a>
+</div>
 <section class="split lead">
 <div><small>Newsroom &nbsp; / &nbsp; Adaption · Qwen3.5-4B</small>
 <h1>The rate fell.<br><em>Did the count?</em></h1>
