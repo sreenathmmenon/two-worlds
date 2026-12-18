@@ -6,10 +6,18 @@ Two Worlds checks statistical headlines and shows editors which missing fact cou
 <p align="center"><strong>Live demo → <a href="https://sreenathmenon.com/two-worlds/">https://sreenathmenon.com/two-worlds/</a></strong><br>
 Move the workforce slider, then reveal the published counts. No sign-in or download required.</p>
 
-**Post-submission results · 18 December 2026 · Same model**
+## 63 justified approvals. Zero unsupported.
 
-- **[12 of 16 reversals](https://sreenathmenon.com/two-worlds/field-check.html#matches)** · In 16 Premier League match pairs, shot accuracy and the number of shots on target moved in opposite directions. Two Worlds judged 12 pairs correctly both before and after seeing the totals. Both baselines scored 0/16.
-- **[41 ahead · 10 tied · 0 behind](https://sreenathmenon.com/two-worlds/field-check.html#jurisdictions)** · Two Worlds matched all seven fields more often than the three-example baseline in 41 of 51 Census jurisdictions. They tied in the other 10.
+**[98.5% exact on the first attempt · Explore the evidence →](https://sreenathmenon.com/two-worlds/external.html)**
+
+On 136 distinct questions built from Australian, UK and Eurostat releases, Two Worlds recovered all seven fields on **134**. The same Qwen3.5-4B model got **115** with three examples and **47** without. Two Worlds kept every exact reading the prompted model got right and added **19**.
+
+| First attempt | Two Worlds | Three examples | Plain Qwen |
+| --- | ---: | ---: | ---: |
+| Supported claims approved | **63/63** | 63/63 | 33/63 |
+| Unsupported claims approved | **0/73** | 11/73 | 15/73 |
+
+**[136/136 after review](https://sreenathmenon.com/two-worlds/external.html#review)** · The existing reviewer fixed both invalid count readings without a retry. Both count as misses above. [Replay all 534 responses](https://github.com/sreenathmmenon/two-worlds/tree/main/external) across this test and a separate UK inflation check.
 
 <a href="https://sreenathmenon.com/two-worlds/">
   <picture>
@@ -19,6 +27,11 @@ Move the workforce slider, then reveal the published counts. No sign-in or downl
 </a>
 
 **What actually happened?** In 2022, US union membership [grew by an estimated 273,000](https://www.bls.gov/news.release/archives/union2_01192023.htm) as the rate fell. The workforce grew faster. Both hypothetical examples above fit the rates, so an editor needs both workforce totals to check a claim about the count.
+
+**More external challenges · 18 December 2026 · Same adapter**
+
+- **[12 of 16 reversals](https://sreenathmenon.com/two-worlds/field-check.html#matches)** · In 16 Premier League match pairs, shot accuracy and the number of shots on target moved in opposite directions. Two Worlds judged 12 pairs correctly both before and after seeing the totals. Both baselines scored 0/16.
+- **[41 ahead · 10 tied · 0 behind](https://sreenathmenon.com/two-worlds/field-check.html#jurisdictions)** · Two Worlds matched all seven fields more often than the three-example baseline in 41 of 51 Census jurisdictions. They tied in the other 10.
 
 ## What would an editor approve?
 

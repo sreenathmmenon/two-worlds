@@ -1,0 +1,7 @@
+# Separate stress test with complete published evidence
+
+Designed after seeing the first main adapter results. Exclude from every primary estimate. Lock before reading any response to these new prompts.
+
+Take the first monthly CPI and CPIH summary bullet from each UK ONS Consumer price inflation release for Jan–Dec 2025. Require two distinct explicit annual rates in the same bullet and the two month names, excluding three unchanged single-rate cases. Use all 21 qualifying texts. Test each original sentence (whitespace normalized, latest first) and a controlled earlier-to-later restatement with the same figures and claim. Claims are constructed. For CPI odd months and CPIH even months use the displayed signed difference, otherwise increase its magnitude by 0.1 percentage point. Read displayed rates as exact. The wording, dates, formatting and order change together, so no single cause can be inferred. No training-rate pair overlap in either direction in the released 1,069 rows.
+
+For each evidence format measure exact seven-field recovery as the primary stress outcome and report valid verdicts, unsupported approvals, invalid JSON or schema and both exact within each pair. Identical reader and inference settings to the main study, including three fixed demonstrations for the prompted condition, 12 prompts per batch, no reviewer, no retries. Count every failure and do not tune a rule on this test. Local file lock only.

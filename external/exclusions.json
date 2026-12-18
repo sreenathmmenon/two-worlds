@@ -1,0 +1,230 @@
+[
+ [
+  "ABS01",
+  "underemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS02",
+  "unemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS02",
+  "participation rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS02",
+  "employment-to-population ratio",
+  "phrase vs displayed values",
+  "the employment-to-population ratio fell 0.4 percentage points",
+  "-0.3"
+ ],
+ [
+  "ABS03",
+  "unemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS03",
+  "underemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS03",
+  "participation rate",
+  "phrase vs displayed values",
+  "the participation rate fell by 0.1 percentage point",
+  "0.1"
+ ],
+ [
+  "ABS03",
+  "employment-to-population ratio",
+  "no matching change phrase"
+ ],
+ [
+  "ABS04",
+  "unemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS04",
+  "employment-to-population ratio",
+  "no matching change phrase"
+ ],
+ [
+  "ABS05",
+  "unemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS06",
+  "participation rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS06",
+  "employment-to-population ratio",
+  "no matching change phrase"
+ ],
+ [
+  "ABS07",
+  "participation rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS07",
+  "employment-to-population ratio",
+  "no matching change phrase"
+ ],
+ [
+  "ABS08",
+  "unemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS08",
+  "participation rate",
+  "phrase vs displayed values",
+  "the participation rate fell by 0.1 percentage points",
+  "-0.2"
+ ],
+ [
+  "ABS09",
+  "unemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS09",
+  "employment-to-population ratio",
+  "no matching change phrase"
+ ],
+ [
+  "ABS10",
+  "unemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS10",
+  "participation rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS10",
+  "employment-to-population ratio",
+  "no matching change phrase"
+ ],
+ [
+  "ABS11",
+  "unemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS11",
+  "underemployment rate",
+  "phrase vs displayed values",
+  "The underemployment rate rose by 0.4 percentage points",
+  "0.5"
+ ],
+ [
+  "ABS12",
+  "unemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS12",
+  "participation rate",
+  "no matching change phrase"
+ ],
+ [
+  "ABS12",
+  "employment-to-population ratio",
+  "no matching change phrase"
+ ],
+ [
+  "ONS01",
+  "employment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ONS01",
+  "unemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ONS01",
+  "economic inactivity rate",
+  "no matching change phrase"
+ ],
+ [
+  "ONS02",
+  "employment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ONS02",
+  "unemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ONS02",
+  "economic inactivity rate",
+  "no matching change phrase"
+ ],
+ [
+  "ONS03",
+  "employment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ONS03",
+  "unemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ONS03",
+  "economic inactivity rate",
+  "no matching change phrase"
+ ],
+ [
+  "ONS04",
+  "employment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ONS04",
+  "unemployment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ONS04",
+  "economic inactivity rate",
+  "no matching change phrase"
+ ],
+ [
+  "ONS05",
+  "employment rate",
+  "no matching change phrase"
+ ],
+ [
+  "ONS10",
+  "economic inactivity rate",
+  "no matching change phrase"
+ ],
+ [
+  "ONS11",
+  "economic inactivity rate",
+  "no matching change phrase"
+ ],
+ [
+  "EU12",
+  "Latvia",
+  "unchanged annual rate"
+ ],
+ [
+  "EU12",
+  "Malta",
+  "unchanged annual rate"
+ ]
+]

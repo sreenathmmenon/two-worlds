@@ -1,0 +1,12 @@
+First attempts,Two Worlds,Qwen + three examples,Plain Qwen
+All seven fields,134 / 136,115 / 136,47 / 136
+Correct verdict,134 / 136,121 / 136,74 / 136
+Invalid outputs,2 / 136,0 / 136,17 / 136
+Justified approvals,63 / 63,63 / 63,33 / 63
+Unsupported approvals,0 / 73,11 / 73,15 / 73
+UK and Australia · exact,73 / 73,67 / 73,21 / 73
+Eurostat countries · exact,50 / 50,48 / 50,26 / 50
+Hidden counts · exact,11 / 13,0 / 13,0 / 13
+Published phrase pairs · both exact,42 / 42,36 / 42,9 / 42
+Country pairs · both exact,25 / 25,23 / 25,8 / 25
+Source cases incl. repeats · exact,146 / 148,126 / 148,52 / 148
