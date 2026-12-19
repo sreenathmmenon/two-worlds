@@ -1,0 +1,3 @@
+# Exploratory stability check
+
+Added after generation began on the released adapter, before evaluating any of the four repeat checkpoints on this task. The original registered comparison stands separately. Use every existing follow-up from the [335-question study](https://sreenathmenon.com/two-worlds/field-check.html#repeats). No new training, checkpoint selection or substitutions. See [file hashes](repeats.json). Run all 72 fixed questions from the original lock, the same 4-bit MLX runtime and the same metrics. Include all failures and all four first-response files. The repeat weights remain private. Raw outputs allow checking their scores, not reproducing those training runs exactly.
