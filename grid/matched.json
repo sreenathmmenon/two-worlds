@@ -1,0 +1,26 @@
+[
+  {
+    "role": "user",
+    "content": "Translate this evidence and headline to a single JSON object for an exact checker. Use only these fields. For counts, percentage-point differences or relative percent changes use {\"kind\":\"count\" or \"points\" or \"relative\",\"before\":earlier percent,\"after\":later percent,\"early_n\":earlier total or null,\"late_n\":later total or null,\"op\":\"<\" or \">\" or \"=\" or \"<=\" or \">=\",\"value\":null for counts or signed claimed change}. Compare later count to earlier count, or signed change to value. For two sets use {\"kind\":\"overlap\",\"n\":population,\"a\":first set size,\"b\":second set size,\"op\":comparison,\"value\":claimed intersection threshold}. Preserve the order of the named sets. Use numeric percentages on the 0 to 100 scale. No extra fields or prose.\nEvidence: Of 1715 people surveyed, 105 like archery and 369 like cycling. Each person could choose either, both or neither.\nClaim: At least 0 people are in both groups."
+  },
+  {
+    "role": "assistant",
+    "content": "{\"kind\":\"overlap\",\"n\":1715,\"a\":105,\"b\":369,\"op\":\">=\",\"value\":0}"
+  },
+  {
+    "role": "user",
+    "content": "Translate this evidence and headline to a single JSON object for an exact checker. Use only these fields. For counts, percentage-point differences or relative percent changes use {\"kind\":\"count\" or \"points\" or \"relative\",\"before\":earlier percent,\"after\":later percent,\"early_n\":earlier total or null,\"late_n\":later total or null,\"op\":\"<\" or \">\" or \"=\" or \"<=\" or \">=\",\"value\":null for counts or signed claimed change}. Compare later count to earlier count, or signed change to value. For two sets use {\"kind\":\"overlap\",\"n\":population,\"a\":first set size,\"b\":second set size,\"op\":comparison,\"value\":claimed intersection threshold}. Preserve the order of the named sets. Use numeric percentages on the 0 to 100 scale. No extra fields or prose.\nEvidence: Of 1778 people surveyed, 1674 like art and 1484 like football. Each person could choose either, both or neither.\nClaim: More than 1484 people are in both groups."
+  },
+  {
+    "role": "assistant",
+    "content": "{\"kind\":\"overlap\",\"n\":1778,\"a\":1674,\"b\":1484,\"op\":\">\",\"value\":1484}"
+  },
+  {
+    "role": "user",
+    "content": "Translate this evidence and headline to a single JSON object for an exact checker. Use only these fields. For counts, percentage-point differences or relative percent changes use {\"kind\":\"count\" or \"points\" or \"relative\",\"before\":earlier percent,\"after\":later percent,\"early_n\":earlier total or null,\"late_n\":later total or null,\"op\":\"<\" or \">\" or \"=\" or \"<=\" or \">=\",\"value\":null for counts or signed claimed change}. Compare later count to earlier count, or signed change to value. For two sets use {\"kind\":\"overlap\",\"n\":population,\"a\":first set size,\"b\":second set size,\"op\":comparison,\"value\":claimed intersection threshold}. Preserve the order of the named sets. Use numeric percentages on the 0 to 100 scale. No extra fields or prose.\nEvidence: Of 1645 people surveyed, 1607 like kayaking and 1046 like drama. Each person could choose either, both or neither.\nClaim: More than 1045 people are in both groups."
+  },
+  {
+    "role": "assistant",
+    "content": "{\"kind\":\"overlap\",\"n\":1645,\"a\":1607,\"b\":1046,\"op\":\">\",\"value\":1045}"
+  }
+]
