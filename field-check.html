@@ -163,6 +163,26 @@ li{margin-bottom:8px}
 <tr><th scope="row">Colab seed 17122</th><td>110</td><td>104</td><td>32</td><td>246</td></tr>
 </tbody></table></div>
 <p>All seven rows use the same Qwen3.5-4B four-bit MLX base, the same prompts and arithmetic checker, and greedy decoding with a 160-token limit. Every trained condition used the same 1,069 original pairs. The US base answers come from the archived studies. All Canadian readings and all trained-model readings were run anew.</p>
+<div class="card" id="agreement">
+<span class="tag">Same question · five training runs</span>
+<h3>What survived every rerun?</h3>
+<div class="split">
+<div><b class="big">50</b>All five readers extracted every field correctly where three-example Qwen missed at least one.</div>
+<div><b class="big">26</b>Of those 50 readings, 26 also changed the verdict, including two unsupported approvals stopped.</div>
+<div><b class="big">0</b>Cases where prompted Qwen got every field right and all five trained readers missed.</div>
+</div>
+<p>In Kentucky, the union membership rate stayed at <b>8.8%</b>. Did membership increase? Prompted Qwen approved the draft. All five trained readers recognized that the counts could move either way.</p>
+<details><summary>What each run gained and lost</summary>
+<p class="note">Compare the same 335 questions one by one. Gains are exact readings missed by prompting. Losses are prompted successes the trained reader missed. Individual runs still made errors.</p>
+<div class="scroll"><table><thead><tr><th scope="col">Run</th><th scope="col">Gained</th><th scope="col">Lost</th><th scope="col">Net</th></tr></thead>
+<tbody><tr class="chosen"><th scope="row">Two Worlds</th><td>147</td><td>14</td><td>+133</td></tr>
+<tr><th scope="row">Adaption rerun 1</th><td>88</td><td>5</td><td>+83</td></tr>
+<tr><th scope="row">Adaption rerun 2</th><td>91</td><td>17</td><td>+74</td></tr>
+<tr><th scope="row">Colab seed 17121</th><td>97</td><td>14</td><td>+83</td></tr>
+<tr><th scope="row">Colab seed 17122</th><td>115</td><td>5</td><td>+110</td></tr></tbody></table></div>
+<p class="note">Retrospective comparison. The 50 shared gains include 44 relative changes and six count claims. Of the 26 decision changes, 19 claims were supported, six lacked evidence and one was contradicted. These checkpoints share training data. <a href="field-check.csv">All 335 records</a> · <a href="https://github.com/sreenathmmenon/two-worlds/blob/main/grid/stability.py">Recompute this comparison</a></p>
+</details>
+</div>
 <details><summary>How the four checkpoints were trained</summary>
 <p><b>Adaption AutoScientist.</b> Three launch requests yielded two identifiable new exports. Both have the same 18 reported settings and 66 training steps. All 256 adapter tensors differed between the two exports. AutoScientist selected a peak learning rate of 0.00005 and zero dropout. The submitted run used 0.0001 and 0.05. These are repeats of the selected recipe. The platform did not expose a seed control.</p>
 <p><b>Controlled seed test.</b> On an A100 we held a separate training implementation fixed and varied the seed. Both runs used rank 64, alpha 128, dropout 0.05, peak learning rate 0.0001, three epochs and 66 updates. These exploratory runs cannot establish the platform’s internal training order or reproduce every implementation choice.</p>

@@ -1,0 +1,10 @@
+reader,exact,correct,complete,invalid,justified,unsupported,uncertain
+Two Worlds,72,72,24,0,24,0,24
+Plain Qwen,28,34,6,29,13,6,14
+Qwen · 3 mixed examples,69,71,23,0,24,1,24
+Qwen · 3 overlap examples,72,72,24,0,24,0,24
+Purpose-built parser,72,72,24,0,24,0,24
+Adaption rerun 1,72,72,24,0,24,0,24
+Adaption rerun 2,72,72,24,0,24,0,24
+Colab seed 17121,72,72,24,0,24,0,24
+Colab seed 17122,72,72,24,0,24,0,24

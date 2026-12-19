@@ -8,6 +8,8 @@ Move the workforce slider, then reveal the published counts. No sign-in or downl
 
 **[Watch the 60-second demo](https://sreenathmenon.com/two-worlds/film/Two-Worlds-60s.mp4)** · **[Run a new claim on a Colab GPU](https://colab.research.google.com/github/sreenathmmenon/two-worlds/blob/main/Two-Worlds-Live.ipynb)** · [See the T4 outputs](film/T4-run.txt)
 
+**[Play the 24-race challenge →](https://sreenathmenon.com/two-worlds/grid.html)** · Australia and Saudi Arabia had the same totals. A headline was true in one race and false in the other. Can you tell which?
+
 ## 63 justified approvals. Zero unsupported.
 
 **[98.5% exact on the first attempt · Explore the evidence →](https://sreenathmenon.com/two-worlds/external.html)**
@@ -30,7 +32,23 @@ On 136 distinct questions built from Australian, UK and Eurostat releases, Two W
 
 **What actually happened?** In 2022, US union membership [grew by an estimated 273,000](https://www.bls.gov/news.release/archives/union2_01192023.htm) as the rate fell. The workforce grew faster. Both hypothetical examples above fit the rates, so an editor needs both workforce totals to check a claim about the count.
 
-**More external challenges · 18 December 2026 · Same adapter**
+## Same totals, opposite headlines
+
+Ten of twenty drivers had a top-ten grid position. Fourteen completed the full distance. **Did at least nine do both?** The totals allow four to ten. The records show nine in Australia and eight in Saudi Arabia.
+
+[**Explore the two races**](https://sreenathmenon.com/two-worlds/grid.html) · [Protocol committed before inference](https://github.com/sreenathmmenon/two-worlds/commit/2b0064b3dc95691ed0fbcf13a909640a28334677) · [First responses and local replay](grid/README.md)
+
+| 2025 season · 24 races | Complete races /24 | Exact readings /72 | Input tokens |
+|---|---:|---:|---:|
+| **Two Worlds, no examples** | **24** | **72** | **17,266** |
+| Plain Qwen | 6 | 28 | 17,266 |
+| Qwen with three mixed examples | 23 | 69 | 76,666 |
+| Qwen with three overlap examples | 24 | 72 | 75,730 |
+| Dedicated rules | 24 | 72 | — |
+
+All five trained checkpoints got all three decisions right in all 24 races. **Two Worlds matched task-specific prompting with 77% fewer input tokens.** Prompt length excludes generation, caching and training. We constructed 72 headlines from 479 driver results using four repeated formats. Of 24 headlines that needed more evidence, 13 turned out true and 11 false. Two Worlds held all 24. [Check the sources, including two missing lap counts in Las Vegas](https://sreenathmenon.com/two-worlds/grid.html#method).
+
+**More external challenges · Same adapter**
 
 - **[12 of 16 reversals](https://sreenathmenon.com/two-worlds/field-check.html#matches)** · In 16 Premier League match pairs, shot accuracy and the number of shots on target moved in opposite directions. Two Worlds judged 12 pairs correctly both before and after seeing the totals. Both baselines scored 0/16.
 - **[41 ahead · 10 tied · 0 behind](https://sreenathmenon.com/two-worlds/field-check.html#jurisdictions)** · Two Worlds matched all seven fields more often than the three-example baseline in 41 of 51 Census jurisdictions. They tied in the other 10.
@@ -51,6 +69,8 @@ On a new Canadian exercise both readers got all 110 rate comparisons right. With
 
 [Compare all five trained checkpoints](https://sreenathmenon.com/two-worlds/field-check.html#repeats) on 335 US and Canadian exercises. All five beat the three-example baseline on exact first readings.
 
+**[50 gains that survived all five runs](https://sreenathmenon.com/two-worlds/field-check.html#agreement)** · All five trained readers got the same 50 questions exactly right where prompting missed a field. In 26 the verdict changed too. Across all 335, the released reader gained 147 exact readings and lost 14 against prompting. [Recheck the pairs](grid/stability.py).
+
 | All seven fields exact | First readings out of 335 |
 | --- | ---: |
 | Qwen with three examples | 136 |
@@ -64,7 +84,7 @@ Every row used the same four-bit evaluation setup. Training settings differed. T
 
 On 68 relative-change exercises from the Census and BLS sets, Two Worlds extracted all seven fields on **67**, compared with **4** for prompted Qwen. Correct verdicts were 67 versus 36. On the 68 US percentage-point exercises, prompted Qwen gave more correct verdicts, 55 versus 30. These are retrospective slices of the 335 cases. In the [South Dakota example](newsroom/acs/gold.jsonl#L26), [prompted Qwen](newsroom/acs/three.jsonl#L26) checked a change in points. [Two Worlds](newsroom/acs/specialist.jsonl#L26) recognized a relative change and prevented an unsupported approval.
 
-**When are rules enough?** A parser written after seeing the formats matched 334/335 on the US and Canadian exercises and 136/136 on the latest structured test. Its reach narrowed on different formats. On the 84 transfer cases, Two Worlds matched 74 readings and the parser matched 24. On the 36 evidence switches the counts were 33 and 7. These are retrospective diagnostics. The parser handles a limited vocabulary and schema. [See all ten comparisons](Format-check.md).
+**When are rules enough?** A parser written after seeing the formats matched 334/335 on the US and Canadian exercises and 136/136 on the structured labour test. Its reach narrowed on different formats. On the 84 transfer cases, Two Worlds matched 74 readings and the parser matched 24. On the 36 evidence switches the counts were 33 and 7. After we added support for these layouts, the extended parser got all 84 and all 36 right. Both comparisons are retrospective. [See which rules changed the outcome](Format-check.md).
 
 **5× as many exact readings on Census data.** On the first attempt, Two Worlds extracted every field correctly on **105 of 153** drafts. The same Qwen3.5-4B model got 21 with three examples and 3 without them. That puts Two Worlds **54.9 percentage points ahead** of the prompted baseline.
 

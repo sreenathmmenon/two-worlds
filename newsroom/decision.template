@@ -99,15 +99,16 @@ nav a[href="https://github.com/sreenathmmenon/two-worlds/tree/6a5a0d082023844255
 <body>
 <nav aria-label="Investigation"><div class="brand"><span class="mark" aria-hidden="true"></span>Two Worlds</div><div><a href="#prooflab">Source tests</a><a href="#lab">Try your rates</a><a href="#results">Results</a><a href="https://github.com/sreenathmmenon/two-worlds/tree/6a5a0d082023844255f82a642f9fe88485783d49">Original ↗</a><a href="review.html">Review lab ↗</a></div></nav>
 <main>
-<aside class="tw-latest" aria-label="Latest external evaluation">
+<aside class="tw-latest" aria-label="External evaluation on 136 questions">
 <div><span class="flag">External test · UK, Australia, EU</span><b>98.5% exact on the first try</b>All seven fields right on 134 of 136 questions. Qwen got 115 with three examples and 47 without.</div>
 <div class="second"><b>63 justified approvals.<br>Zero unsupported.</b>Prompted Qwen approved the same 63, plus 11 the evidence could not justify.</div>
 <div class="third"><a href="external.html">Inspect the 136 cases ↗</a><span class="reviewed">136/136 after review · No retries</span></div>
 </aside>
 <div class="tw-run" role="group" aria-label="Watch, run and compare">
-<a href="film/Two-Worlds-60s.mp4"><span aria-hidden="true">▶</span>Watch in 60 seconds</a>
-<a href="https://colab.research.google.com/github/sreenathmmenon/two-worlds/blob/main/Two-Worlds-Live.ipynb"><span aria-hidden="true">↗</span>Run a fresh claim in Colab</a>
-<a href="field-check.html#repeats"><span aria-hidden="true">↗</span>Compare 5 training runs on 335 cases</a>
+<a href="film/Two-Worlds-60s.mp4"><span aria-hidden="true">▶</span>60-second demo</a>
+<a href="https://colab.research.google.com/github/sreenathmmenon/two-worlds/blob/main/Two-Worlds-Live.ipynb"><span aria-hidden="true">↗</span>Try a claim in Colab</a>
+<a href="field-check.html#repeats"><span aria-hidden="true">↗</span>5 runs · 335 cases</a>
+<a href="grid.html"><span aria-hidden="true">⚑</span>Play the 24-race challenge</a>
 </div>
 <section class="split lead">
 <div><small>Newsroom &nbsp; / &nbsp; Adaption · Qwen3.5-4B</small>
